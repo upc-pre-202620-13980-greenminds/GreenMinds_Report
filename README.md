@@ -11563,7 +11563,7 @@ Link: https://trello.com/invite/b/6aab0c88ceb4dbbd587813e8/ATTI7a418a77844bbcbb6
 
 #### 4.2.3.4. Development Evidence for Sprint Review
 
-La implementación se encuentra en el repositorio [EcoMind_Flutter](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter), en la rama develop. Los commits del periodo incorporan las funciones familiares y comunitarias, amplían la integración de aprendizaje y monetización y actualizan las vistas de gamificación. Los aportes de Katty incorporan el flujo de amigos e invitaciones, y el módulo de comunidad añade la creación y participación en metas. La revisión de referencia del Sprint 3 es [f4abc39](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/f4abc3968af1747aef4b3d41c311da5f0a93e574).
+La implementación del Sprint 3 se encuentra en los repositorios [EcoMind_Flutter](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter), en la rama main, y [EcoMind_Backend](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Backend), en la rama develop. Los commits del periodo incorporan las funciones familiares y comunitarias, amplían la integración de aprendizaje y monetización y actualizan las vistas de gamificación. Los aportes de Katty incorporan el flujo de amigos e invitaciones, las preferencias de idioma y tema, la ayuda y las notificaciones. El módulo de comunidad añade la creación y participación en metas, los eventos con chat temporal y la persistencia de localidad. El backend expone la consulta del próximo bono semanal de racha. La revisión de referencia utilizada en las pruebas del Sprint 3 es [f4abc39](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/f4abc3968af1747aef4b3d41c311da5f0a93e574).
 
 **Tabla 248**
 
@@ -11606,8 +11606,23 @@ La implementación se encuentra en el repositorio [EcoMind_Flutter](https://gith
 | EcoMind_Flutter | [544793b](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/544793b30882bcf1b1a1b15ad300d039ff13dc70) | feat: community goal | Leotens | 2026-12-02 |
 | EcoMind_Flutter | [c20612f](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/c20612f9082f24da9a45f60b3007a3581994d230) | feat(users): share the profile with the invitation code | kattyph | 2026-12-02 |
 | EcoMind_Flutter | [e8f8ee5](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/e8f8ee5e35a75819ef2a13bc4cee829b87c72e7b) | fix: make minor fixes | Leotens | 2026-12-02 |
+| EcoMind_Flutter | [580fde1](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/580fde19a10c08058cbc85edf89ed2082c229786) | feat: create events and temporal chat | Leotens | 2026-12-02 |
+| EcoMind_Flutter | [1bec676](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/1bec676b921b9987d6014b5fec8448982a61dcb7) | feat(iam): apply the chosen language and theme to the application | kattyph | 2026-12-02 |
+| EcoMind_Flutter | [25f39a3](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/25f39a32e0bed292f7c4890d6f6bd66762231bf3) | feat(iam): add the settings, language and theme screens | kattyph | 2026-12-02 |
+| EcoMind_Flutter | [6def2eb](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/6def2eb4fb78836e980e6c277b6d1ad0e12b5024) | feat(iam): add help and frequently asked questions to settings | kattyph | 2026-12-02 |
+| EcoMind_Flutter | [b63949f](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/b63949f113ed234f6357688cca9faa597ea7de0a) | feat(users): show new notifications as phone alerts | kattyph | 2026-12-02 |
+| EcoMind_Flutter | [d591665](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/d5916659e4f75006b666b10f95930a9da7d269f3) | fix(settings): refresh unread notifications and add support guidance | Mauricio Pajes | 2026-12-02 |
+| EcoMind_Flutter | [f0a7926](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/f0a7926a218518654a7b4936ae1f43a65a459076) | fix(settings): keep navigation and preference saves consistent | Mauricio Pajes | 2026-12-02 |
+| EcoMind_Flutter | [8632f8f](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/8632f8fbaa68c7701183f339f75abf0b3eb8c8c3) | refactor(settings): use async await for ordered updates | Mauricio Pajes | 2026-12-02 |
+| EcoMind_Flutter | [0b7946c](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/0b7946cebce8c1e2fbb78ea7fdb3c91da1e304c9) | feat: locality persistence | Leotens | 2026-12-02 |
+| EcoMind_Flutter | [ab4b53f](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/ab4b53f7e34e6674bb4f876ed5af51290990b144) | fix(settings): preserve preference errors and stop stale session alerts | Mauricio Pajes | 2026-12-02 |
+| EcoMind_Flutter | [09bd33b](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/09bd33bb59688d4b0e5e303e9aba857c09dddf9a) | feat(settings): open the original EcoMind support contacts | Mauricio Pajes | 2026-12-02 |
+| EcoMind_Flutter | [08c429a](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/08c429ab75277a84b7a4a8868ed9cdc3eb8f097b) | refactor: align community structure | Leotens | 2026-12-02 |
+| EcoMind_Flutter | [b902b8a](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/b902b8a76c567e35ed45a8a830d87b14dd1116c8) | fix: improve event modal | Leotens | 2026-12-02 |
+| EcoMind_Backend | [565fff1](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Backend/commit/565fff1d6f0edcb6505e9a7fa59ad5a3dcec03d2) | fix(payments): validate PayPal order amount | IsabelAponte234 | 2026-11-30 |
+| EcoMind_Backend | [ab13da5](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Backend/commit/ab13da53be265a11cbd6ac46e45065afad67fe42) | feat(gamification): expose the next weekly streak bonus | Mauricio Pajes | 2026-12-02 |
 
-El periodo contiene 35 commits de implementación, excluyendo commits de fusión.
+La tabla reúne 50 commits de implementación: 48 de Flutter y 2 del backend excluyendo los commits de fusión.
 
 #### 4.2.3.5. Testing Suite Evidence for Sprint Review
 
