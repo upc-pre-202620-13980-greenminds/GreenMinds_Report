@@ -3025,7 +3025,7 @@ Las user stories detallan las necesidades de los usuarios y del sistema en unida
 
 **Tabla 70**
 
-*HU-029 – Avatares y comesticos personalizables.*
+*HU-029 – Avatares y comésticos personalizables.*
 
 <table align="center">
   <tr>
@@ -4199,7 +4199,7 @@ Las user stories detallan las necesidades de los usuarios y del sistema en unida
   </tr>
   <tr>
     <td><b>Descripción</b></td>
-    <td colspan="3">Como usuario registrado, quiero autenticarme en el sistema mediante la validación de mis credenciales únicas (correo electrónico y contraseña), para establecer una sesión segua.</td>
+    <td colspan="3">Como usuario registrado, quiero autenticarme en el sistema mediante la validación de mis credenciales únicas (correo electrónico y contraseña), para establecer una sesión segura.</td>
   </tr>
   <tr>
     <td colspan="4">
@@ -4592,7 +4592,7 @@ Para establecer el orden de prioridad de las historias de usuario planteadas par
 | 29 | TS-006 | Endpoint de insignias y sistema de recompensas | Como desarrollador backend, quiero implementar el sistema de insignias. | 5 |
 | 30 | HU-008 | Animaciones de logro | Como estudiante, quiero ver animaciones motivadoras al aprobar una actividad, para sentir satisfacción por mi esfuerzo. | 3 |
 | 31 | HU-046 | Seguridad | Como estudiante, quiero que mis datos personales estén protegidos mediante cifrado para evitar filtraciones o mal uso. | 5 |
-| 32 | HU-056 | Registro de usuario | Como usuario, quiero crear una cuenta y seleccionar mi rol dentro de la plataform como estudiante o padre, para acceder a funcionalidades personalizadas de la aplicación. | 7 |
+| 32 | HU-056 | Registro de usuario | Como usuario, quiero crear una cuenta y seleccionar mi rol dentro de la plataforma como estudiante o padre, para acceder a funcionalidades personalizadas de la aplicación. | 7 |
 | 33 | HU-057 | Inicio de sesión | Como usuario registrado, quiero autenticarme en el sistema mediante la validación de mis credenciales únicas (correo electrónico y contraseña), para establecer una sesión segua. | 7 |
 | 34 | HU-059 | Cierre de sesión | Como usuario, quiero ejecutar la finalización de mi sesión activa mediante la opción de "Log out, para proteger mi información personal en la plataforma. | 7 |
 | 35 | HU-058 | Recuperación de contraseña | Como usuario, quiero iniciar el protocolo de recuperación de credenciales mediante mi dirección de correo electrónico vinculada, para volver a acceder a mi cuenta. | 7 |
@@ -11711,7 +11711,7 @@ Esta sección presenta las evidencias de ejecución de EcoMind en Flutter corres
 </table>
 </div>
 
-**Bounded Context Quest:** Esta el recorrido para realizar actividades, minujuegos, y más según las preferencias del usuario. Además tras culminar alguno se brinda las recompensas especificadas al usuario.
+**Bounded Context Quest:** Esta el recorrido para realizar actividades, minijuegos, y más según las preferencias del usuario. Además tras culminar alguno se brinda las recompensas especificadas al usuario.
 
 <div style="break-inside: avoid; page-break-inside: avoid;">
 <table align="center" style="break-inside: avoid; page-break-inside: avoid;">
@@ -11754,7 +11754,7 @@ Esta sección presenta las evidencias de ejecución de EcoMind en Flutter corres
 </table>
 </div>
 
-**Bounded Context Gamification:** Tenemos 4 tipos de ranking especificos (local, global, amigos y familia), dentro de cada uno se puede filtrar por un apartado de tiempo, de forma que los usuarios tengas distintas posibilidades de motivación con una competencia sana. Además de el manejo de logros, progreso y ajustes.
+**Bounded Context Gamification:** Tenemos 4 tipos de ranking especificos (local, global, amigos y familia), dentro de cada uno se puede filtrar por un apartado de tiempo, de forma que los usuarios tengan distintas posibilidades de motivación con una competencia sana. Además de el manejo de logros, progreso y ajustes.
 
 <div style="break-inside: avoid; page-break-inside: avoid;">
 <table align="center" style="break-inside: avoid; page-break-inside: avoid;">
@@ -11831,7 +11831,7 @@ Esta sección presenta las evidencias de ejecución de EcoMind en Flutter corres
 </table>
 </div>
 
-**Bounded Context Monetization:** En monetizacion hay 3 vistas donde el usuario puede adquirir distintos articulos, la primera para la compra cósmeticos, la segunda de mutiplicadores o beneficios a la cuenta y la tercera para adquisición de gemas.
+**Bounded Context Monetization:** En monetizacion hay 3 vistas donde el usuario puede adquirir distintos articulos, la primera para la compra cosméticos, la segunda de multiplicadores o beneficios a la cuenta y la tercera para adquisición de gemas.
 
 <div style="break-inside: avoid; page-break-inside: avoid;">
 <table align="center" style="break-inside: avoid; page-break-inside: avoid;">
