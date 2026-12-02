@@ -310,6 +310,16 @@ Asimismo, los integrantes revisaron y complementaron las secciones del informe p
 4.2.2.7. [Services Documentation Evidence for Sprint Review](https://github.com/upc-pre-202620-13980-greenminds/GreenMinds_Report/blob/develop/README.md#4227-services-documentation-evidence-for-sprint-review)<br>
 4.2.2.8. [Software Deployment Evidence for Sprint Review](https://github.com/upc-pre-202620-13980-greenminds/GreenMinds_Report/blob/develop/README.md#4228-software-deployment-evidence-for-sprint-review)<br>
 4.2.2.9. [Team Collaboration Insights during Sprint](https://github.com/upc-pre-202620-13980-greenminds/GreenMinds_Report/blob/develop/README.md#4229-team-collaboration-insights-during-sprint)<br>
+4.2.3. [Sprint 3](#423-sprint-3)<br>
+4.2.3.1. [Sprint Planning 3](#4231-sprint-planning-3)<br>
+4.2.3.2. [Aspects Leaders and Collaborators](#4232-aspects-leaders-and-collaborators)<br>
+4.2.3.3. [Sprint Backlog 3](#4233-sprint-backlog-3)<br>
+4.2.3.4. [Development Evidence for Sprint Review](#4234-development-evidence-for-sprint-review)<br>
+4.2.3.5. [Testing Suite Evidence for Sprint Review](#4235-testing-suite-evidence-for-sprint-review)<br>
+4.2.3.6. [Execution Evidence for Sprint Review](#4236-execution-evidence-for-sprint-review)<br>
+4.2.3.7. [Services Documentation Evidence for Sprint Review](#4237-services-documentation-evidence-for-sprint-review)<br>
+4.2.3.8. [Software Deployment Evidence for Sprint Review](#4238-software-deployment-evidence-for-sprint-review)<br>
+4.2.3.9. [Team Collaboration Insights during Sprint](#4239-team-collaboration-insights-during-sprint)<br>
 4.3. [Validation Interviews](https://github.com/upc-pre-202620-13980-greenminds/GreenMinds_Report/blob/develop/README.md#43-validation-interviews)<br>
 4.3.1. [Diseño de Entrevistas](https://github.com/upc-pre-202620-13980-greenminds/GreenMinds_Report/blob/develop/README.md#431-diseño-de-entrevistas)<br>
 4.3.2. [Registro de Entrevistas](https://github.com/upc-pre-202620-13980-greenminds/GreenMinds_Report/blob/develop/README.md#432-registro-de-entrevistas)<br>
@@ -11396,23 +11406,191 @@ En esta sección se muestran los aportes de cada integrante en los repositorios 
 
 ### 4.2.3. Sprint 3
 
+El Sprint 3 se enfocó en ampliar EcoMind en Flutter para el segmento de padres de familia. El trabajo comprendió la planificación y ejecución de retos familiares, la participación colaborativa, la persistencia offline, el aprendizaje, la tienda, las comunidades y la consulta de progreso y recompensas.
+
 #### 4.2.3.1. Sprint Planning 3
+
+La planificación prioriza la integración de las funciones de Flutter con los servicios existentes de EcoMind y la continuidad de los recorridos familiares iniciados en el Sprint 2.
+
+**Tabla 245**
+
+*Objetivo y estimación del Sprint 3.*
+
+| **Sprint #** | 3 |
+|---|---|
+| **Date** | 2026-11-27 |
+| **Time** | 5:00 PM |
+| **Location** | Reunión virtual |
+| **Prepared By** | Alejandra Isabel Astocondor Bazan |
+| **Attendees** | Alejandra Isabel Astocondor Bazan, Leo César Dulanto Espino, Isabel Luisa Aponte Pablo, Mauricio Luis Pajes Leon y Katty Yolanda Philco Mota |
+| **Sprint 2 Review Summary** | The team completed the main native Android flows and delivered Flutter access, quest search, execution and progress views. Both clients shared the EcoMind backend contracts. |
+| **Sprint 2 Retrospective Summary** | The team identified the value of coordinating mobile features with backend contracts, preserving session state and checking complete user journeys across the application layers. |
+| **Sprint 3 Goal** | Our focus is on extending the Flutter application for parents so they can organize family activities, participate in collaborative quests, consult learning materials, personalize their avatar, interact with communities and review rankings and rewards through the existing EcoMind services. |
+| **Capacidad estimada del Sprint 3** | 100 SP |
+| **Sum of Story Points** | 93 SP |
 
 #### 4.2.3.2. Aspects Leaders and Collaborators
 
+Se conserva la organización por aspectos utilizada en el Sprint 2. El equipo distribuye el trabajo entre acceso y gamificación, retos, comunidad, monetización, aprendizaje y perfil. La tabla identifica el liderazgo (L) y la colaboración (C) por aspecto.
+
+**Tabla 246**
+
+*Distribución de responsabilidades por aspecto en el Sprint 3.*
+
+| Team Member (Last Name, First Name) | GitHub Username | IAM | Quest | Community | Monetization | Profile | Gamification | Learning |
+|---|---|---|---|---|---|---|---|---|
+| Astocondor Bazan, Alejandra Isabel | AleeAsto | C | L | C | C | C | C | C |
+| Dulanto Espino, Leo César | Leotens | C | C | L | C | C | C | C |
+| Aponte Pablo, Isabel Luisa | IsabelAponte234 | C | C | C | L | C | C | L |
+| Pajes Leon, Mauricio Luis | mauricio-pajes | L | C | C | C | C | L | C |
+| Philco Mota, Katty Yolanda | kattyph | C | C | C | C | L | C | C |
+
 #### 4.2.3.3. Sprint Backlog 3
+
+El backlog organiza la implementación de Flutter por historia y tarea técnica. Los planes familiares y los retos colaborativos articulan la participación del hogar, mientras que la sincronización conserva el progreso y los módulos de comunidad, aprendizaje y gamificación complementan el recorrido.
+
+**Tabla 247**
+
+*Sprint Backlog 3.*
+
+<table border="1" cellspacing="0" cellpadding="6">
+  <thead>
+    <tr><th colspan="2">User Story</th><th colspan="6">Work-Item / Task</th></tr>
+    <tr><th>Id</th><th>Title</th><th>Id</th><th>Title</th><th>Description</th><th>Estimation (Hours)</th><th>Assigned To</th><th>Status</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>HU-017</td><td>Planificación de retos familiares</td><td>TO01</td><td>Crear y ordenar planes familiares</td><td>Seleccionar retos, guardar borradores y reorganizar la secuencia de actividades.</td><td>6</td><td>Alejandra Isabel Astocondor Bazan</td><td>Completed</td></tr>
+    <tr><td>HU-017</td><td>Planificación de retos familiares</td><td>TO02</td><td>Activar y completar planes</td><td>Consultar planes guardados, iniciar su ejecución y actualizar su estado y progreso.</td><td>6</td><td>Alejandra Isabel Astocondor Bazan</td><td>Completed</td></tr>
+    <tr><td>HU-013</td><td>Reto familiar en casa</td><td>TO03</td><td>Integrar sesiones colaborativas</td><td>Crear sesiones, invitar integrantes y gestionar aceptación, inicio y participación.</td><td>6</td><td>Alejandra Isabel Astocondor Bazan</td><td>Completed</td></tr>
+    <tr><td>HU-013</td><td>Reto familiar en casa</td><td>TO04</td><td>Mostrar participantes y progreso compartido</td><td>Representar el estado de la sesión y actualizar el avance de las actividades.</td><td>5</td><td>Alejandra Isabel Astocondor Bazan</td><td>Completed</td></tr>
+    <tr><td>HU-049</td><td>Sincronización automática</td><td>TO05</td><td>Sincronizar cambios de retos</td><td>Reenviar cambios locales y reconciliar finalizaciones interrumpidas con la asignación del servidor.</td><td>6</td><td>Alejandra Isabel Astocondor Bazan</td><td>Completed</td></tr>
+    <tr><td>HU-049</td><td>Sincronización automática</td><td>TO06</td><td>Coordinar reintentos por cuenta</td><td>Sincronizar al recuperar conexión o reanudar la aplicación y conservar el aislamiento de cada sesión.</td><td>4</td><td>Alejandra Isabel Astocondor Bazan</td><td>Completed</td></tr>
+    <tr><td>HU-068</td><td>Modo offline</td><td>TO07</td><td>Conservar ejecuciones y materiales</td><td>Persistir retos descargados y progreso de checklist; disponer de materiales descargados y sincronizar favoritos.</td><td>6</td><td>Alejandra Isabel Astocondor Bazan e Isabel Luisa Aponte Pablo</td><td>Completed</td></tr>
+    <tr><td>HU-041</td><td>Puntaje de minijuegos</td><td>TO08</td><td>Integrar Collect Waste</td><td>Iniciar y finalizar intentos, consultar la recompensa confirmada y presentar la animación de cierre.</td><td>6</td><td>Alejandra Isabel Astocondor Bazan</td><td>Completed</td></tr>
+    <tr><td>HU-029</td><td>Avatares y cosméticos</td><td>TO09</td><td>Equipar cosméticos y reflejarlos en el perfil</td><td>Vincular inventario, controles de equipamiento y representación de accesorios en el avatar.</td><td>5</td><td>Isabel Luisa Aponte Pablo</td><td>Completed</td></tr>
+    <tr><td>HU-035</td><td>Compra y obtención de gemas</td><td>TO10</td><td>Integrar compra de paquetes de gemas</td><td>Consultar paquetes, iniciar la compra y presentar el checkout conectado al contrato del backend.</td><td>6</td><td>Isabel Luisa Aponte Pablo</td><td>Completed</td></tr>
+    <tr><td>HU-024</td><td>Tutorial paso a paso</td><td>TO11</td><td>Actualizar el recorrido del tutorial</td><td>Ajustar la presentación de pasos y el contador de progreso del tutorial.</td><td>3</td><td>Isabel Luisa Aponte Pablo</td><td>Completed</td></tr>
+    <tr><td>HU-023</td><td>Materiales de aprendizaje</td><td>TO12</td><td>Integrar catálogo y filtros</td><td>Consultar materiales, abrir su detalle y filtrar el contenido por sus características.</td><td>5</td><td>Isabel Luisa Aponte Pablo</td><td>Completed</td></tr>
+    <tr><td>HU-009</td><td>Ranking educativo</td><td>TO13</td><td>Integrar ranking y posición personal</td><td>Consultar clasificaciones, periodos y posición del usuario, manteniendo los resultados al cambiar de vista.</td><td>5</td><td>Mauricio Luis Pajes Leon</td><td>Completed</td></tr>
+    <tr><td>HU-022</td><td>Ranking de familias</td><td>TO14</td><td>Agregar clasificación familiar</td><td>Consultar el ranking familiar y combinar sus páginas conservando la posición de la propia familia.</td><td>4</td><td>Mauricio Luis Pajes Leon</td><td>Completed</td></tr>
+    <tr><td>HU-015</td><td>Logros familiares</td><td>TO15</td><td>Consultar logros y recompensas</td><td>Mostrar logros familiares, catálogo, detalle, resumen de progreso e historial de recompensas.</td><td>6</td><td>Mauricio Luis Pajes Leon</td><td>Completed</td></tr>
+    <tr><td>HU-061</td><td>Comunidades personalizadas</td><td>TO16</td><td>Crear comunidades por tópico</td><td>Presentar el formulario, cargar imagen y enviar los datos de la comunidad al backend.</td><td>5</td><td>Leo César Dulanto Espino</td><td>Completed</td></tr>
+    <tr><td>HU-060</td><td>Comunidad local cercana</td><td>TO17</td><td>Detectar localidad y mostrar comunidades</td><td>Solicitar ubicación, resolver la localidad y consultar las comunidades cercanas.</td><td>5</td><td>Leo César Dulanto Espino</td><td>Completed</td></tr>
+    <tr><td>HU-062</td><td>Inscripción a comunidades</td><td>TO18</td><td>Gestionar ingreso y salida</td><td>Inscribir al usuario en una comunidad y permitir abandonar una comunidad desde su interfaz.</td><td>4</td><td>Leo César Dulanto Espino</td><td>Completed</td></tr>
+    <tr><td>HU-066</td><td>Comunidad de preferencia</td><td>TO19</td><td>Organizar la consulta de comunidades</td><td>Presentar comunidades locales y por tópico y mantener el acceso al contenido seleccionado.</td><td>4</td><td>Leo César Dulanto Espino</td><td>Completed</td></tr>
+    <tr><td>HU-034</td><td>Reacciones a publicaciones</td><td>TO20</td><td>Agregar y retirar reacciones</td><td>Mostrar el selector y el resumen de reacciones, actualizar sus totales y proteger operaciones durante cambios de cuenta.</td><td>5</td><td>Leo César Dulanto Espino</td><td>Completed</td></tr>
+    <tr><td>HU-043</td><td>Navegación y carga</td><td>TO21</td><td>Conservar datos entre vistas</td><td>Reutilizar consultas recientes y estados de carga mediante caché y actualización controlada.</td><td>4</td><td>Alejandra Isabel Astocondor Bazan</td><td>Completed</td></tr>
+    <tr><td>HU-007</td><td>Seguimiento de progreso</td><td>TO22</td><td>Actualizar el avance después de una actividad</td><td>Refrescar las vistas de retos y los datos de progreso al regresar de la ejecución.</td><td>4</td><td>Alejandra Isabel Astocondor Bazan</td><td>Completed</td></tr>
+  </tbody>
+</table>
 
 #### 4.2.3.4. Development Evidence for Sprint Review
 
+La implementación se encuentra en el repositorio [EcoMind_Flutter](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter), en la rama develop. Los commits del periodo incorporan las funciones familiares y comunitarias, amplían la integración de aprendizaje y monetización y actualizan las vistas de gamificación. La revisión de referencia del Sprint 3 es [ad91bd6](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/ad91bd6bd9f20f416e8d7e8d421c9d8cfb3cdce1).
+
+**Tabla 248**
+
+*Commits de implementación del Sprint 3.*
+
+| Repository | Commit | Message | Author | Date |
+|---|---|---|---|---|
+| EcoMind_Flutter | [cd1c0ad](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/cd1c0ad247accd11f860b7dffa30c172c7a0ef92) | feat(monetization): add payments and equipment controls | IsabelAponte234 | 2026-11-30 |
+| EcoMind_Flutter | [d9f7528](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/d9f7528c8635b4df5ab9b3012c3cb6567dcae25f) | feat(profile): show equipped cosmetics on avatar | IsabelAponte234 | 2026-11-30 |
+| EcoMind_Flutter | [daa4cbd](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/daa4cbdc52e7e3ca1f0e061301dc5a6b421d808f) | feat(learning): add materials and filters | IsabelAponte234 | 2026-11-30 |
+| EcoMind_Flutter | [2f84564](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/2f8456464ff0d69deebb10ba388a8fc5b3d56388) | feat(learning): add offline materials and favorite sync | IsabelAponte234 | 2026-11-30 |
+| EcoMind_Flutter | [e18d549](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/e18d54936a780bd0c86651a0d739453145c2e4c6) | style(learning): improve tutorial design | IsabelAponte234 | 2026-11-30 |
+| EcoMind_Flutter | [764bbd4](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/764bbd4a9bab2a5b0faf6ffe13137649e2f3b804) | fix(flutter): correct tutorial counter and gem package images | ialuisa-lab | 2026-11-30 |
+| EcoMind_Flutter | [da540d7](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/da540d723dd149613f09bfb9ce10c4e2a9f78cf7) | feat: create topic communities by parents | Leotens | 2026-11-30 |
+| EcoMind_Flutter | [0bc5aa5](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/0bc5aa5461fdb39c597cac18e2ab268deca6b7d5) | feat: collaborative quests | AleeAsto | 2026-12-01 |
+| EcoMind_Flutter | [5190b86](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/5190b86ef4f88a0c412c8cd84b1d94e1ec168a3b) | feat: family plan | AleeAsto | 2026-12-01 |
+| EcoMind_Flutter | [a836aa0](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/a836aa03af126518df472c87cd632f5c284511b2) | fix: reduce repeated loading and adjust home layout | AleeAsto | 2026-12-01 |
+| EcoMind_Flutter | [aefbf60](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/aefbf60dca4c3e18d6319b597490a02d121a4e33) | refactor(l10n): remove redundant es_419 translations | AleeAsto | 2026-12-01 |
+| EcoMind_Flutter | [28cecd5](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/28cecd511e7c6529e1800ae63a35da34ae47ed9b) | feat: minigame | AleeAsto | 2026-12-01 |
+| EcoMind_Flutter | [349e543](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/349e5430ff90edd0e89ef781d2b2896acb548460) | refactor(quests): align feature with layered architecture | AleeAsto | 2026-12-01 |
+| EcoMind_Flutter | [76ac07e](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/76ac07ee1001b1849391e8a3454b4125038de507) | feat: minigame end animation | AleeAsto | 2026-12-01 |
+| EcoMind_Flutter | [6e8099f](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/6e8099fc3e4c3a3819215c04ea86b87ce21ddd8e) | fix: refresh data | AleeAsto | 2026-12-01 |
+| EcoMind_Flutter | [6abc958](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/6abc9589275cc5d075eb16500807930f2226c861) | fix: change ecopoints data for streak | AleeAsto | 2026-12-01 |
+| EcoMind_Flutter | [f0b773d](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/f0b773d2e681a94463efea4070a84abfba6c89da) | feat: views on community | Leotens | 2026-12-02 |
+| EcoMind_Flutter | [465518e](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/465518e9a01f99c681103ff475e2f1d3c2ffd191) | refactor: improve create community form | Leotens | 2026-12-02 |
+| EcoMind_Flutter | [0a8f22a](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/0a8f22a5df45eb0b4853cb94d12c1487828adb57) | feat(quests): add offline support and quest synchronization | AleeAsto | 2026-12-02 |
+| EcoMind_Flutter | [27a0591](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/27a059199f5bc0ab0e8e20f66960e8e9107f7252) | refactor: improve community lists | Leotens | 2026-12-02 |
+| EcoMind_Flutter | [6ca8f0b](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/6ca8f0b3be9f47d922a34047e1f4706ec6fd813b) | feat: join community | Leotens | 2026-12-02 |
+| EcoMind_Flutter | [2cd2034](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/2cd203475251fb0a7684e4e3ccafbd1470b59563) | feat(gamification): add rankings and achievements | Mauricio Pajes | 2026-12-02 |
+| EcoMind_Flutter | [2419375](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/24193757fae20d2f7548ac5d2e2a0b14a82b420c) | fix(gamification): address ranking and rewards review findings | Mauricio Pajes | 2026-12-02 |
+| EcoMind_Flutter | [fffd1b5](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/fffd1b57b436691234a1af9a8ba63b7e1ff2e9e1) | feat: leave communities | Leotens | 2026-12-02 |
+| EcoMind_Flutter | [0203f35](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/0203f351f0ad81e5fcf34f77c99e8f7700b56cd7) | refactor: improve communitycontainers | Leotens | 2026-12-02 |
+| EcoMind_Flutter | [65e147b](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/65e147b9985a813f546c4e176b9806e49e38f59a) | feat: post reactions | Leotens | 2026-12-02 |
+| EcoMind_Flutter | [504b030](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/504b0305a0744dc364349d26752d1c6373680a46) | feat: detect locality for communities | Leotens | 2026-12-02 |
+
+El periodo contiene 27 commits de implementación, excluyendo commits de fusión.
+
 #### 4.2.3.5. Testing Suite Evidence for Sprint Review
+
+Las pruebas del Sprint 3 se ejecutaron sobre Flutter ad91bd6, con Flutter 3.47.7 y Dart 3.13.5 en Windows. La ejecución específica comprende los módulos Core, Quests, Community, Gamification y Users, con pruebas unitarias, de contrato HTTP y de widgets.
+
+**Tabla 249**
+
+*Pruebas por funcionalidad del Sprint 3.*
+
+| Funcionalidad | Pruebas | Comportamiento comprobado |
+|---|---|---|
+| Planes familiares | [family_plan_repository_test.dart](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/blob/ad91bd6bd9f20f416e8d7e8d421c9d8cfb3cdce1/test/features/quests/family_plan_repository_test.dart), [family_plan_pages_test.dart](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/blob/ad91bd6bd9f20f416e8d7e8d421c9d8cfb3cdce1/test/features/quests/family_plan_pages_test.dart) | Selección, orden, guardado y activación de planes; conservación de la selección ante un guardado fallido y adaptación a pantallas estrechas. |
+| Retos colaborativos | [collaborative_quest_repository_test.dart](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/blob/ad91bd6bd9f20f416e8d7e8d421c9d8cfb3cdce1/test/features/quests/collaborative_quest_repository_test.dart), [quest_party_panel_test.dart](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/blob/ad91bd6bd9f20f416e8d7e8d421c9d8cfb3cdce1/test/features/quests/quest_party_panel_test.dart) | Contratos de sesiones e invitaciones y presentación de participantes y estados. |
+| Progreso offline y sincronización | [offline_quest_repository_test.dart](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/blob/ad91bd6bd9f20f416e8d7e8d421c9d8cfb3cdce1/test/features/quests/offline_quest_repository_test.dart), [quest_sync_coordinator_test.dart](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/blob/ad91bd6bd9f20f416e8d7e8d421c9d8cfb3cdce1/test/features/quests/quest_sync_coordinator_test.dart) | Persistencia tras recrear el repositorio, reconciliación de una finalización interrumpida, consolidación de cambios de checklist y coordinación de reintentos. |
+| Minijuego y recompensas | [collect_waste_test.dart](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/blob/ad91bd6bd9f20f416e8d7e8d421c9d8cfb3cdce1/test/features/quests/collect_waste_test.dart), [minigame_repository_test.dart](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/blob/ad91bd6bd9f20f416e8d7e8d421c9d8cfb3cdce1/test/features/quests/minigame_repository_test.dart) | Ejecución de Collect Waste, gestión del intento y consulta de su recompensa. |
+| Comunidades y ubicación | [create_topic_community_test.dart](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/blob/ad91bd6bd9f20f416e8d7e8d421c9d8cfb3cdce1/test/features/community/create_topic_community_test.dart), [device_community_location_repository_test.dart](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/blob/ad91bd6bd9f20f416e8d7e8d421c9d8cfb3cdce1/test/features/community/device_community_location_repository_test.dart), [community_directory_errors_test.dart](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/blob/ad91bd6bd9f20f416e8d7e8d421c9d8cfb3cdce1/test/features/community/community_directory_errors_test.dart) | Creación por tópico, resolución de localidad y manejo de respuestas del directorio. |
+| Reacciones a publicaciones | [post_reactions_test.dart](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/blob/ad91bd6bd9f20f416e8d7e8d421c9d8cfb3cdce1/test/features/community/post_reactions_test.dart) | Cambio y eliminación de reacciones, actualización de totales y rechazo de respuestas recibidas después de cambiar de cuenta. |
+| Ranking y progreso | [ranking_repository_test.dart](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/blob/ad91bd6bd9f20f416e8d7e8d421c9d8cfb3cdce1/test/features/gamification/ranking_repository_test.dart), [ranking_page_test.dart](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/blob/ad91bd6bd9f20f416e8d7e8d421c9d8cfb3cdce1/test/features/gamification/ranking_page_test.dart), [gamification_summary_view_model_test.dart](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/blob/ad91bd6bd9f20f416e8d7e8d421c9d8cfb3cdce1/test/features/gamification/progress/gamification_summary_view_model_test.dart) | Acceso al ranking según actividad, consulta de periodos, paginación familiar y actualización del resumen de progreso. |
+| Logros familiares e historial | [family_group_achievements_repository_test.dart](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/blob/ad91bd6bd9f20f416e8d7e8d421c9d8cfb3cdce1/test/features/users/group_achievements/family_group_achievements_repository_test.dart), [reward_history_repository_test.dart](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/blob/ad91bd6bd9f20f416e8d7e8d421c9d8cfb3cdce1/test/features/gamification/rewards/reward_history_repository_test.dart) | Consulta de logros familiares y recuperación del historial de recompensas mediante sus contratos. |
+
+**Tabla 250**
+
+*Resultados de la ejecución específica del Sprint 3, realizada el 2 de diciembre de 2026.*
+
+| Módulo | Pruebas aprobadas | Entorno |
+|---|---|---|
+| Core | 3 | Flutter test runner en Windows |
+| Quests | 94 | Pruebas unitarias, contratos y widgets |
+| Community | 31 | Pruebas de repositorios y widgets |
+| Gamification | 44 | Pruebas de contratos, estado y widgets |
+| Users | 30 | Pruebas de repositorios, estado y widgets |
+| **Total de la ejecución específica** | **202** | **Finalización satisfactoria** |
+
+Comando de ejecución: <code>flutter test test/core test/features/quests test/features/community test/features/gamification test/features/users --machine</code>.
 
 #### 4.2.3.6. Execution Evidence for Sprint Review
 
+Esta sección presenta las evidencias de ejecución de EcoMind en Flutter correspondientes al Sprint 3. El recorrido se centra en las funciones dirigidas a padres de familia: planificación y participación en retos, consulta de aprendizaje, personalización del avatar, interacción con comunidades y seguimiento del progreso, los rankings y las recompensas.
+
 #### 4.2.3.7. Services Documentation Evidence for Sprint Review
+
+Flutter utiliza los servicios de EcoMind mediante solicitudes HTTP autenticadas con JWT. Los repositorios de cada módulo traducen las respuestas de la API a sus modelos de dominio y coordinan el estado presentado en las pantallas.
+
+**Tabla 251**
+
+*Servicios consumidos por Flutter en el Sprint 3.*
+
+| Módulo | Servicio o ruta | Operación integrada | Evidencia en Flutter |
+|---|---|---|---|
+| Planes familiares | /api/v1/family-plans; /api/v1/family-plans/{id}; acciones /activate y /complete | Crear, consultar, editar, activar, completar y eliminar planes. | [FamilyPlanRepositoryImpl](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/blob/ad91bd6bd9f20f416e8d7e8d421c9d8cfb3cdce1/lib/features/quests/infrastructure/family_plan_repository_impl.dart) |
+| Retos colaborativos | /api/v1/collaborative-quests; /api/v1/collaborative-quest-members | Crear y consultar sesiones, invitar participantes y responder invitaciones. | [CollaborativeQuestRepositoryImpl](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/blob/ad91bd6bd9f20f416e8d7e8d421c9d8cfb3cdce1/lib/features/quests/infrastructure/collaborative_quest_repository_impl.dart) |
+| Materiales y tutorial | /api/v1/educational-materials; /api/v1/tutorials/progress | Consultar catálogo y detalle, gestionar favoritos y registrar los pasos del tutorial. | [LearningApi](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/blob/ad91bd6bd9f20f416e8d7e8d421c9d8cfb3cdce1/lib/features/learning/infrastructure/remote/learning_api.dart) |
+| Tienda e inventario | /api/v1/monetization/store; /api/v1/monetization/me/inventory; /api/v1/monetization/me/wallet | Recuperar catálogo, inventario y saldo de gemas. | [MonetizationApi](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/blob/ad91bd6bd9f20f416e8d7e8d421c9d8cfb3cdce1/lib/features/monetization/infrastructure/remote/monetization_api.dart) |
+| Compra y equipamiento | /api/v1/monetization/me/gem-purchases; /api/v1/monetization/me/cosmetics/{id}/equipped | Iniciar el checkout, enviar el pago y equipar o retirar cosméticos. | [MonetizationApi](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/blob/ad91bd6bd9f20f416e8d7e8d421c9d8cfb3cdce1/lib/features/monetization/infrastructure/remote/monetization_api.dart) |
+| Comunidades | /api/v1/Community/Communities; /api/v1/Community/Memberships | Consultar y crear comunidades y gestionar membresías. | [CommunityRepository](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/blob/ad91bd6bd9f20f416e8d7e8d421c9d8cfb3cdce1/lib/features/community/infrastructure/community_repository.dart) |
+| Publicaciones y reacciones | /api/v1/Community/Posts; /api/v1/Community/Post-Reactions | Consultar publicaciones, agregar reacciones y recuperar sus totales. | [CommunityRepository](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/blob/ad91bd6bd9f20f416e8d7e8d421c9d8cfb3cdce1/lib/features/community/infrastructure/community_repository.dart) |
+| Rankings | /api/v1/gamification/rankings/{type} | Consultar clasificaciones y la posición personal o familiar según periodo. | [RankingRepository](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/blob/ad91bd6bd9f20f416e8d7e8d421c9d8cfb3cdce1/lib/features/gamification/infrastructure/ranking_repository.dart) |
+| Progreso y logros familiares | /api/v1/gamification/me/progress; /api/v1/gamification/families/{familyId}/achievements | Recuperar el resumen de progreso y los logros de la familia. | [GamificationProgressApi](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/blob/ad91bd6bd9f20f416e8d7e8d421c9d8cfb3cdce1/lib/features/gamification/progress/infrastructure/remote/gamification_progress_api.dart), [FamilyGroupAchievementsApi](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/blob/ad91bd6bd9f20f416e8d7e8d421c9d8cfb3cdce1/lib/features/users/infrastructure/group_achievements/family_group_achievements_api.dart) |
+
+Los contratos del backend mantienen como referencia la documentación de servicios del [Sprint 2](#4227-services-documentation-evidence-for-sprint-review). Las implementaciones de Flutter se agrupan en [lib/features](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/tree/ad91bd6bd9f20f416e8d7e8d421c9d8cfb3cdce1/lib/features) por módulo y capa.
 
 #### 4.2.3.8. Software Deployment Evidence for Sprint Review
 
+Durante el Sprint 3 se mantiene el entorno de despliegue utilizado en el [Sprint 2](#4228-software-deployment-evidence-for-sprint-review): Backend API en Azure Container Apps, persistencia en Azure Database for PostgreSQL y publicación del backend mediante GitHub Actions. Flutter consume el mismo servicio HTTPS configurado en [ApiConfig](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/blob/ad91bd6bd9f20f416e8d7e8d421c9d8cfb3cdce1/lib/core/api_config.dart): https://ca-ecomind-api.icybush-bd135296.westus2.azurecontainerapps.io. La aplicación conserva el identificador pe.greenminds.ecomind_parents y la versión 0.1.0+1.
+
 #### 4.2.3.9. Team Collaboration Insights during Sprint
+
+Esta sección reúne los aportes del equipo durante el Sprint 3 en la aplicación Flutter de EcoMind. La colaboración se organiza por los aspectos de retos, comunidad, gamificación, monetización, aprendizaje y perfil, manteniendo la distribución de responsabilidades y la integración con los servicios compartidos del proyecto.
 
 ## 4.3. Validation Interviews
 
@@ -11521,7 +11699,7 @@ En el Sprint 3, la validación se centró en el segmento de padres de familia, a
 #### Segmento: Padres de Familia
 <br>
 
-**Tabla 245**
+**Tabla 252**
  
 *Entrevista de validación 1 del segmento de padres de familia.*
  
@@ -11531,7 +11709,7 @@ En el Sprint 3, la validación se centró en el segmento de padres de familia, a
 | **Entrevistada N°1:** Yolanda Nely Mota Granados<br>**Edad:** 52 años<br>**Ubicación:** Surquillo, Lima<br>**Entrevistadora:** Katty Philco<br>**Fecha de la entrevista:** 09/10/2026<br><br>**Entrevista:** [Video de la entrevista de validación Nro. 1 - Yolanda Nely Mota Granados](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202416107_upc_edu_pe/IQD6MW-bHvTgTLIvTWB1yt1yAdBEq5G0st9w9zk0MEyuoXs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=BSMdpw)<br>**Instante del que inicia:** 00:58<br>**Duración:** 05:48<br><br>**Resumen:**<br><br>La entrevistada es Yolanda Nely Mota Granados, una madre de familia de 52 años que vive en Surquillo. Tras explorar el Landing Page, comprendió con claridad que EcoMind busca enseñar a los niños y a la familia a adoptar hábitos de cuidado del medio ambiente.<br><br>Al usar la aplicación, identificó sin dificultad la información familiar y el perfil de su hijo, y valoró positivamente la variedad de contenidos, retos, reuniones y comunidades. Indicó que el seguimiento al aprendizaje de su hija necesita mejoras para ser más efectivo. En comunidad logró crear comunidades, pero no comprendió el flujo para inscribir a su familia en los eventos del mapa.<br><br>Respecto a la gamificación, encontró con facilidad su posición en el ranking y señaló que ver los puestos la motiva a seguir participando. Le pareció atractiva la dinámica de la tienda y las gemas, aunque manifestó desconfianza ante el uso de tarjetas de crédito o pagos de dinero dentro de la plataforma.<br><br>Consideró que la aplicación es relevante tanto para los padres como para los niños, pero sintió confusión al navegar para encontrar secciones específicas. Por ello sugirió simplificar la interfaz para que los adultos aprendan a usarla más rápido. Propuso además incluir una función de comunicación familiar que permita enviarse recordatorios directos sobre acciones sostenibles en el hogar, como apagar las luces o cerrar los caños.<br><br>Calificó con 5 sobre 5 la probabilidad de usar EcoMind con regularidad junto a su familia, por su interés en promover la conservación ambiental y por el ahorro práctico de recursos en su hogar. |
 
  
-**Tabla 246**
+**Tabla 253**
  
 *Entrevista de validación 2 del segmento de padres de familia.*
  
@@ -11541,7 +11719,7 @@ En el Sprint 3, la validación se centró en el segmento de padres de familia, a
 | **Entrevistada N°2:** Victoria Margarita Espino Huatay<br>**Edad:** 48 años<br>**Ubicación:** Cercado de Lima, Lima<br>**Entrevistador:** Leo Dulanto<br>**Fecha de la entrevista:** 10/10/2026<br><br>**Entrevista:** [Video de la entrevista de validación Nro. 2 - Victoria Margarita Espino Huatay](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410254_upc_edu_pe/IQC9SgS6nYfDTp7hD7eLSh_MAc0A8W4XPyXCXk_WpS7A6EA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=CaeIDB)<br>**Instante del que inicia:** 00:00<br>**Duración:** 07:13<br><br>**Resumen:**<br><br>La participante Margarita Espino, residente del Cercado de Lima, consideró que la aplicación promueve el trabajo en equipo, la competencia sana y la participación de toda la familia. Le pareció intuitivo y gráfico el seguimiento del progreso y las actividades, y valoró que los eventos permitan inscripciones individuales o familiares. También señaló que el ranking podría motivar a los niños a participar en actividades ambientales y alejarse un poco de los videojuegos. Calificó con 5 de 5 su probabilidad de usar la aplicación con su familia y dijo que estaría dispuesta a realizar compras dentro de ella. Como principal mejora, recomendó añadir etiquetas o indicaciones a algunos botones e íconos para que los nuevos usuarios comprendan su función; en general, considera que la aplicación está bien orientada y no cambiaría su enfoque. |
 
 
-**Tabla 247**
+**Tabla 254**
  
 *Entrevista de validación 3 del segmento de padres de familia.*
  
@@ -11553,7 +11731,7 @@ En el Sprint 3, la validación se centró en el segmento de padres de familia, a
 #### Segmento: Niños de primaria
 <br>
 
-**Tabla 248**
+**Tabla 255**
  
 *Entrevista de validación 1 del segmento de niños de primaria.*
  
@@ -11564,7 +11742,7 @@ En el Sprint 3, la validación se centró en el segmento de padres de familia, a
 
 **Entrevista de validación - Sprint 2**
 
-**Tabla 249**
+**Tabla 256**
 
 *Entrevista de validación 2 del segmento de niños de primaria. (SPRINT 2)*
  
@@ -11610,7 +11788,7 @@ No están incluidas en esta versión de la evaluación las siguientes tareas:
 **ESCALA DE SEVERIDAD:**
 Los errores serán puntuados tomando en cuenta la siguiente escala de severidad
 
-**Tabla 250**
+**Tabla 257**
 
 *Escala de severidad de los problemas de usabilidad.*
 
@@ -11624,7 +11802,7 @@ Los errores serán puntuados tomando en cuenta la siguiente escala de severidad
 
 **TABLA RESUMEN:**
 
-**Tabla 251**
+**Tabla 258**
 
 *Resumen de hallazgos de la evaluación heurística.*
 
@@ -11807,7 +11985,7 @@ El video comienza mostrando la Landing Page y sus principales secciones informat
 
 Los intervalos corresponden a la secuencia de contenido del guion.
 
-**Tabla 252**
+**Tabla 259**
 
 *Secuencia del video About the Product.*
 
@@ -11848,7 +12026,7 @@ Posteriormente, los integrantes presentan sus testimonios individuales, en los q
 
 ### Secuencia de contenido
 
-**Tabla 253**
+**Tabla 260**
 
 *Secuencia del video About the Team.*
 
@@ -11875,7 +12053,7 @@ Posteriormente, los integrantes presentan sus testimonios individuales, en los q
 
 En esta sección se presentan los principales términos técnicos, metodológicos y de negocio utilizados durante el desarrollo de EcoMind. Su propósito es facilitar la comprensión del documento y mantener una terminología común entre el equipo, los usuarios y demás stakeholders.
 
-**Tabla 254**
+**Tabla 261**
 
 | Término | Definición |
 |---|---|
