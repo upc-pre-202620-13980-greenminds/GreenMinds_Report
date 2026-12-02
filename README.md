@@ -739,24 +739,25 @@ En términos de funcionamiento, se espera que la plataforma sea ágil, responsiv
 
 #### *1.2.2.3. Lean UX Hypothesis Statements*
 
-Esta subsección formula las hipótesis que relacionan las necesidades de los usuarios con las funcionalidades y resultados esperados de EcoMind.
+Esta subsección presenta las hipótesis de EcoMind y los criterios propuestos para comprobarlas.
 
 **Hypothesis Statement 1**
 
-Creemos que la implementación de actividades didácticas y gamificadas captará el interés de los niños para su contribución hacia el medio ambiente. Sabremos que lo hemos logrado, cuando al menos un 30% de los niños/estudiantes completen los mini-retos de forma semanal.
+Creemos que las actividades didácticas y gamificadas favorecerán la participación de los niños en EcoMind. Sabremos que lo hemos logrado cuando, durante una semana, al menos el 30 % de los estudiantes con una cuenta habilitada al inicio de esa semana complete al menos un mini-reto.
 
 **Hypothesis Statement 2**
 
-Creemos que añadir un modo offline permitirá acceso desde cualquier lugar y atraerá a nuevos usuarios de sectores o zonas de menos recursos. Sabremos que lo hemos logrado, cuando haya un incremento de 15% de usuarios que sean de zonas rurales o baja conectividad.
+Creemos que el modo offline facilitará el acceso de usuarios de zonas rurales o con baja conectividad. Sabremos que lo hemos logrado cuando el número de nuevos usuarios que declaren pertenecer a estas zonas aumente al menos un 15 % durante los 30 días posteriores a su habilitación, respecto de los 30 días anteriores. El número registrado en el primer periodo será el valor inicial para calcular el incremento.
 
 **Hypothesis Statement 3**
 
-Creemos que incentivar a padres e hijos con actividades/mini-retos conjuntos harán que agreguen actividades eco-amigables dentro del hogar. Sabremos que lo hemos logrado, cuando al menos un 40% de las familias registradas complete/publique las actividades conjuntas que realizaron
+Creemos que los mini-retos conjuntos favorecerán la participación de padres e hijos en actividades ambientales. Sabremos que lo hemos logrado cuando, durante un periodo de 30 días, al menos el 40 % de las familias registradas al inicio del periodo registre una actividad conjunta completada. Este indicador permitirá conocer la participación registrada en EcoMind; para comprobar que las actividades se realizaron en casa se necesitará evidencia adicional de las familias.
 
 **Hypothesis Statement 4**
 
-Creemos que integrar un sistema de ranking motivara a los niños a una participación constante en las actividades. Sabremos que lo hemos logrado,cuando los niños aumenten en un 5% en tiempo/días de uso de la aplicación de forma mensual.
+Creemos que el ranking animará a los niños a participar con mayor frecuencia. Sabremos que lo hemos logrado cuando el promedio de días de uso por estudiante aumente al menos un 5 % entre dos periodos consecutivos de 30 días. Compararemos al mismo grupo de estudiantes y calcularemos el promedio dividiendo la suma de sus días de uso entre el número de integrantes del grupo. El promedio del primer periodo será el valor inicial de comparación.
 
+Los porcentajes y periodos anteriores son criterios propuestos, no resultados obtenidos. Todavía no se han registrado las mediciones ni los valores iniciales necesarios para comprobar las hipótesis. Las entrevistas aportan opiniones y observaciones de uso durante las sesiones, pero no permiten confirmar estos porcentajes ni la continuidad de hábitos ambientales en el hogar.
 
 **Plan de medición de las hipótesis**
 
@@ -799,7 +800,7 @@ Este segmento está constituido por niños y niñas en etapa escolar que se encu
 Su aprendizaje es principalmente visual y práctico; prefieren aprender jugando, viendo videos o mediante retos interactivos. Se motivan con sistemas de recompensa y reconocimiento (puntos, insignias). Suelen conocer la teoría sobre el cuidado ambiental por la escuela, pero les cuesta aplicarla de forma constante en casa sin un incentivo o recordatorio dinámico.
 
 **Información estadística de sustento:**
-Para el segmento de estudiantes de primaria, las investigaciones indican que, si bien un 65.42% manifiesta una conciencia ambiental alta a nivel teórico, existe una brecha crítica en la práctica real, donde solo el 44.86% alcanza un nivel alto de sensibilidad emocional hacia el entorno (Bendezú, 2019).
+Bendezú Arce (2019) estudió la conciencia ambiental en estudiantes de primaria de la institución educativa Luis Armando Cabello Hurtado, en Lima. La investigación reportó que el 65,42 % presentó un nivel alto de conciencia ambiental y el 44,86 % un nivel alto en la dimensión afectiva. Este antecedente corresponde a educación primaria, aunque sus resultados describen únicamente a la muestra estudiada.
 
 **Necesidad:**
 El estudiante requiere una experiencia de aprendizaje gamificada que convierta las tareas ecológicas (como reciclar o ahorrar agua) en "misiones" divertidas. Necesita una herramienta que le brinde retroalimentación inmediata sobre sus logros, permitiéndole ver el impacto real de sus acciones de manera sencilla y atractiva.
@@ -3855,7 +3856,7 @@ Las user stories detallan las necesidades de los usuarios y del sistema en unida
   </tr>
   <tr>
     <td><b>Descripción</b></td>
-    <td colspan="3">Como estudiante, quiero que la aplicación sincronice mis datos automáticamente, para no perder mi progreso.</td>
+    <td colspan="3">Como estudiante, quiero que la aplicación reenvíe automáticamente el progreso de mis retos que quedó pendiente sin conexión, para no perder los cambios confirmados al recuperar internet.</td>
   </tr>
   <tr>
     <td colspan="4">
@@ -3866,10 +3867,11 @@ Las user stories detallan las necesidades de los usuarios y del sistema en unida
         <li><b>Cuando</b> la aplicación detecta conexión a internet,</li>
         <li><b>Entonces</b> sincroniza automáticamente la información con la nube y confirma que los datos fueron guardados.</li>
       </ul>
-      <b>Escenario 2:</b> Sincronización fallida<br/>
+      <b>Escenario 2:</b> Reenvío del progreso pendiente<br/>
       <ul>
-        <li><b>Dado que</b> el estudiante usa la aplicación sin conexión,</li>
-        <li><b>Entonces</b> el sistema almacena los datos localmente y los sincroniza al restablecer la conexión.</li>
+        <li><b>Dado que</b> el estudiante marcó cambios del checklist de un reto mientras estaba sin conexión,</li>
+        <li><b>Cuando</b> vuelve la conexión y la asignación del reto sigue siendo válida,</li>
+        <li><b>Entonces</b> la aplicación reenvía los cambios pendientes y actualiza la vista con el estado confirmado por el servidor; los errores transitorios permiten reintentar.</li>
       </ul>
       <b>Escenario 3:</b> Reconciliación automática del progreso de retos individuales de checklist<br/>
       <ul>
@@ -3882,6 +3884,7 @@ Las user stories detallan las necesidades de los usuarios y del sistema en unida
     </td>
   </tr>
 </table>
+
 
 **Tabla 91**
 
@@ -10588,6 +10591,9 @@ Las pruebas automatizadas del Sprint 2 cubren los servicios web de EcoMind y su 
 | [store_and_wallet.feature](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Backend/blob/518a6fb0bfa86c5273ae7cdcfc7d6d22c91762bd/src/test/resources/features/monetization/store_and_wallet.feature) | HU-067; regresión de HU-029 y HU-035 | Consulta del catálogo y saldo. Rechaza compras de un protector con saldo insuficiente y solicitudes sin clave de idempotencia. | [MonetizationSteps.java](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Backend/blob/518a6fb0bfa86c5273ae7cdcfc7d6d22c91762bd/src/test/java/pe/greenminds/ecomind/bdd/monetization/MonetizationSteps.java), [UsersCommonSteps.java](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Backend/blob/518a6fb0bfa86c5273ae7cdcfc7d6d22c91762bd/src/test/java/pe/greenminds/ecomind/bdd/users/UsersCommonSteps.java) |
 | [ts016_notifications.feature](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Backend/blob/518a6fb0bfa86c5273ae7cdcfc7d6d22c91762bd/src/test/resources/features/notifications/ts016_notifications.feature) | TS-016, HU-018 | Bandeja, contador, lectura individual y masiva, aislamiento por destinatario y alertas de eventos para padres. Los dos escenarios HU-018 se agregaron en `2f6e6bf`. | [NotificationSteps.java](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Backend/blob/518a6fb0bfa86c5273ae7cdcfc7d6d22c91762bd/src/test/java/pe/greenminds/ecomind/bdd/notifications/NotificationSteps.java), [FriendRequestSteps.java](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Backend/blob/518a6fb0bfa86c5273ae7cdcfc7d6d22c91762bd/src/test/java/pe/greenminds/ecomind/bdd/users/FriendRequestSteps.java), [CommunitySteps.java](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Backend/blob/518a6fb0bfa86c5273ae7cdcfc7d6d22c91762bd/src/test/java/pe/greenminds/ecomind/bdd/community/CommunitySteps.java) |
 
+
+**Versiones entregadas.** La entrega del Sprint 2 corresponde a las versiones publicadas en `main`: Backend `v2.0.0` (`e04df9e`), Android `v2.0.0` (`1ad9857`) y Flutter `v1.0.0` (`3242958`). La tabla 236 identifica las revisiones de `develop` examinadas para describir las pruebas, mientras que la tabla 242 presenta los commits con resultados de ejecución registrados. A continuación de esta última se explica su relación con la entrega.
+
 **Commits relacionados con Testing**
 
 La tabla incluye los commits que modificaron archivos de prueba durante el Sprint 2. La rama corresponde a la integración identificada en el historial de `develop`. La fecha se obtuvo del campo de confirmación de Git y `—` indica que el commit tiene solo asunto.
@@ -10698,6 +10704,23 @@ La Tabla 242 presenta los resultados por proyecto, revisión y entorno de ejecuc
 | Android [`f273074`](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Android/commit/f2730742f752bb157ecf9f1cee144c4d86963a05) | Pruebas JVM e instrumentación en emulador Android API 36. | 91 pruebas JVM y 8 instrumentadas, sin fallos registrados. |
 | Flutter [`2ab1e5a`](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/2ab1e5add09b238f3a5b9c7df49d54b039b0ea37) | Suite Flutter y prueba instrumentada de pérdida de respuesta en Android. | 47 pruebas registradas y reintento completado. En Azure, el inicio de sesión devolvió `200` con la nueva contraseña y `401` con la anterior. La reutilización del token devolvió `422`, el cierre de sesión `204` y la consulta sin token `401`. |
 | Backend desplegado en Azure [`18eb479`](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Backend/commit/18eb479e59d484fc9193cf21f4f661fb74c53f9e) | Comprobación con cuenta de prueba al completar un reto. | Los ecopoints pasaron de 20 a 30, las medallas de 0 a 1 y las recompensas de 1 a 2. Repetir la finalización devolvió `200` y conservó los totales. [Pipeline de esa revisión](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Backend/actions/runs/43376286744). |
+
+**Relación entre las revisiones probadas y la versión entregada**
+
+| Proyecto | Versión entregada en main | Revisión probada | Relación con la entrega |
+|---|---|---|---|
+| Backend | `v2.0.0` · `e04df9e` | `38939f5`; comprobación en Azure: `18eb479` | Ambas comprobaciones corresponden a revisiones posteriores a la versión entregada. Por tanto, los resultados no representan una ejecución sobre el commit exacto de la entrega. |
+| Android | `v2.0.0` · `1ad9857` | `f273074` | La entrega incluye el commit probado y modificaciones posteriores que no quedan cubiertas por esa ejecución. |
+| Flutter | `v1.0.0` · `3242958` | `2ab1e5a` | La entrega incluye el commit probado y modificaciones posteriores. La revisión `5c53468`, descrita en la tabla 236, tiene el mismo contenido de archivos que la entrega `3242958`. |
+
+**Cambios posteriores sin comprobación registrada**
+
+- **Backend:** la revisión `518a6fb`, descrita en la tabla 236, incorpora cambios posteriores a la ejecución de `38939f5`: control de intentos concurrentes de registro (`1ad9ff6` y `18599e1`) y resumen semanal y mecanismos de notificación (`2f6e6bf`). Estos cambios también son posteriores a la versión entregada.
+- **Android:** después del commit probado `f273074`, la entrega incorpora cambios en notificaciones, navegación, perfil, progreso, logros, recompensas y etiquetas de bonos semanales. Además, la revisión `beabf47`, descrita en la tabla 236, añade almacenamiento y sincronización offline y ajustes relacionados; esta revisión es posterior a la entrega y no está incluida en `v2.0.0`.
+- **Flutter:** después del commit probado `2ab1e5a`, la entrega incorpora tienda e inventario, catálogo y ejecución de retos, progreso, comunidades, compromiso personal, visualización del avatar y medallas, registro por rol y cambios de notificaciones.
+
+Los resultados de la tabla 242 se atribuyen únicamente a las revisiones ejecutadas. La presencia de pruebas en commits posteriores no demuestra su ejecución. Los cambios señalados requieren una comprobación adicional documentada; esto no implica que presenten fallos de funcionamiento.
+
 
 #### 4.2.2.6. Execution Evidence for Sprint Review
 
@@ -10985,6 +11008,25 @@ En Gamification, Android consulta rankings, puntos, rachas, medallas e historial
 </table>
 </div>
 
+**Medición de rendimiento en Android**
+
+Se realizó una evaluación exploratoria de EcoMind en un dispositivo físico Xiaomi 25062RN2DL con Android 15 (API 35). La aplicación se ejecutó en una compilación depurable y se utilizó Android Studio Profiler para observar la memoria y los fotogramas durante la navegación por las pantallas principales. Los tiempos de carga se estimaron visualmente y el consumo de batería se registró durante una sesión sin el dispositivo conectado al cargador.
+
+| Aspecto evaluado | Condiciones y procedimiento | Resultado |
+|---|---|---|
+| Tiempo de navegación | Se recorrieron las pantallas de inicio, retos, perfil y tienda. | La primera carga se estimó entre 1 y 1,5 segundos. Al volver a pantallas ya cargadas, la navegación se percibió inmediata, excepto en progreso, donde se observó una espera aproximada de 1 segundo. Son estimaciones visuales, no mediciones con cronómetro. |
+| Memoria | Android Studio Profiler, durante el recorrido en el dispositivo indicado. | En el punto seleccionado de la captura, a los 42,664 segundos, se observaron 229,4 MB. |
+| Fluidez | System Trace de Android Studio Profiler durante una captura de 32,48 segundos. | Se registraron 359 fotogramas; 199 fueron clasificados como *janky frames* (55,43 %). La captura evidenció retrasos durante el recorrido. |
+| Batería | Sesión de uso de EcoMind entre las 17:13 y las 17:24, con el Xiaomi desconectado del cargador. | El indicador pasó de 90 % a 89 %, una disminución de 1 punto porcentual. Es el consumo total observado en el dispositivo durante la sesión y no se atribuye exclusivamente a EcoMind. |
+
+Los resultados corresponden al dispositivo, la versión y las condiciones descritas. La compilación depurable y el uso del Profiler pueden influir en las mediciones. Por ello, los tiempos de navegación y el dato de batería se presentan como observaciones de esta sesión y no como resultados generalizables a otros dispositivos.
+
+**Figura 203**
+
+*Captura de Android Studio Profiler utilizada para observar la fluidez y la memoria.*
+
+<img src="assets/img/figures/sprint-2/evidencia_rendimiento.jpeg" alt="Evidencia de rendimiento de EcoMind Android" width="500">
+
 #### 4.2.2.7. Services Documentation Evidence for Sprint Review
 
 Durante el Sprint 2 se consolidó la documentación de los Web Services del Backend API de EcoMind mediante OpenAPI y Swagger UI, organizada por bounded context. Se amplió la relación de servicios presentada en el Sprint 1 con operaciones de autenticación y recuperación de cuentas, gestión de usuarios y familias, retos, comunidades, eventos y chat, gamificación, monetización, aprendizaje y notificaciones.
@@ -11164,7 +11206,7 @@ Los endpoints protegidos reciben `Authorization: Bearer <token>`. Son públicos 
 
 El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta la creación de una comunidad y evento dentro de ella. Para ello vamos a utilizar endpoints dentro de dos bounded context: Iam y Community.
 
-**Figura 203**
+**Figura 204**
 
 *Documentación de los endpoints de Iam en Swagger UI*
 
@@ -11174,7 +11216,7 @@ El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta 
 
 *Nota. Captura de Swagger UI.*
 
-**Figura 204**
+**Figura 205**
 
 *Body Sign Up POST endpoint*
 
@@ -11184,7 +11226,7 @@ El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta 
 
 *Nota. Captura de Swagger UI.*
 
-**Figura 205**
+**Figura 206**
 
 *Response Sign Up POST endpoint*
 
@@ -11194,7 +11236,7 @@ El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta 
 
 *Nota. Captura de Swagger UI.*
 
-**Figura 206**
+**Figura 207**
 
 *Body Verify Email POST endpoint*
 
@@ -11204,7 +11246,7 @@ El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta 
 
 *Nota. Captura de Swagger UI.*
 
-**Figura 207**
+**Figura 208**
 
 *Response Verify Email POST endpoint*
 
@@ -11214,7 +11256,7 @@ El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta 
 
 *Nota. Captura de Swagger UI.*
 
-**Figura 208**
+**Figura 209**
 
 *Body Sign In POST endpoint*
 
@@ -11224,7 +11266,7 @@ El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta 
 
 *Nota. Captura de Swagger UI.*
 
-**Figura 209**
+**Figura 210**
 
 *Response Sign In POST endpoint*
 
@@ -11234,7 +11276,7 @@ El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta 
 
 *Nota. Captura de Swagger UI.*
 
-**Figura 210**
+**Figura 211**
 
 *Documentación de los endpoints de Community en Swagger UI*
 
@@ -11246,7 +11288,7 @@ El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta 
 
 *Nota: Tras hacer sign in hay que usar el token brindado*
 
-**Figura 211**
+**Figura 212**
 
 *Body Topic Community POST endpoint*
 
@@ -11256,7 +11298,7 @@ El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta 
 
 *Nota. Captura de Swagger UI.*
 
-**Figura 212**
+**Figura 213**
 
 *Response Topic Community POST endpoint*
 
@@ -11266,7 +11308,7 @@ El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta 
 
 *Nota. Captura de Swagger UI.*
 
-**Figura 213**
+**Figura 214**
 
 *Body Event POST endpoint*
 
@@ -11276,7 +11318,7 @@ El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta 
 
 *Nota. Captura de Swagger UI.*
 
-**Figura 214**
+**Figura 215**
 
 *Response Event POST endpoint*
 
@@ -11303,7 +11345,7 @@ El backend se desplegó en Azure Container Apps con PostgreSQL privado. GitHub A
 | Azure Communication Services Email | Correos de verificación y recuperación de contraseña. |
 | Log Analytics | Registros de ejecución del backend. |
 
-**Figura 215**
+**Figura 216**
 
 *Pruebas y despliegue del Backend API: ejecución 43382634408, revisión 38939f5, 13 de noviembre de 2026.*
 
@@ -11311,31 +11353,31 @@ El backend se desplegó en Azure Container Apps con PostgreSQL privado. GitHub A
 
 Configuración registrada en el portal de Azure el 13 de noviembre de 2026.
 
-**Figura 216**
+**Figura 217**
 
 *Recursos de EcoMind en Azure.*
 
 ![Recursos de EcoMind en Azure](assets/img/figures/sprint-2/resource-group.png)
 
-**Figura 217**
+**Figura 218**
 
 *Backend API desplegado en Azure Container Apps.*
 
 ![Información general de la API en Azure Container Apps](assets/img/figures/sprint-2/container-app-overview.png)
 
-**Figura 218**
+**Figura 219**
 
 *Revisión activa del Backend API, asociada a la ejecución 43382634408.*
 
 ![Revisión activa del Backend API](assets/img/figures/sprint-2/container-app-revisions.png)
 
-**Figura 219**
+**Figura 220**
 
 *Servidor PostgreSQL de EcoMind en West US 2.*
 
 ![Servidor PostgreSQL de EcoMind](assets/img/figures/sprint-2/postgresql-overview.png)
 
-**Figura 220**
+**Figura 221**
 
 *Acceso privado de PostgreSQL mediante red virtual y DNS privado.*
 
@@ -11343,19 +11385,34 @@ Configuración registrada en el portal de Azure el 13 de noviembre de 2026.
 
 El [registro de CI/CD](assets/evidence/iam-account-access/azure-devops-2026-11-12.md) y la [validación del despliegue](assets/evidence/iam-account-access/azure-devops-validation-2026-11-12.json) conservan la evidencia de la automatización inicial. Las capturas de Render y Aiven del apartado 4.2.1.8 corresponden al despliegue de Sprint 1.
 
+
+**Comprobación del backend después del despliegue**
+
+El backend lleva más de siete días desplegado en Azure. En la actualización mostrada, GitHub Actions comprobó que `/v3/api-docs` respondió con código 200 en 0,447 segundos y que `/api/v1/authentication/me`, sin credenciales, devolvió el código esperado 401 en 0,322 segundos. Ambas comprobaciones fueron exitosas.
+
+*Comprobación del backend después del despliegue en Azure.*
+
+**Figura 222**
+
+![Comprobación del backend después del despliegue en Azure](https://i.postimg.cc/g2sZFBpG/disponibilidad.jpg)
+
+*Nota. Resultados de la verificación ejecutada mediante GitHub Actions.*
+
+Esta evidencia confirma la respuesta del servicio después de la actualización.
+
 #### 4.2.2.9. Team Collaboration Insights during Sprint
 
 En esta sección se muestran los aportes de cada integrante en los repositorios del Sprint 2, correspondientes a la Landing Page, la aplicación Android, la aplicación Flutter y el Backend. 
 
 **Sprint 2 - Landing page**
 
-**Figura 221**
+**Figura 223**
 
 *Contribuciones a la Landing Page durante el Sprint 2.*
 
 ![Sprint2_Contributors](assets/img/figures/LandingSprint2Contributors.png)
 
-**Figura 222**
+**Figura 224**
 
 *Actividad del repositorio de la Landing Page durante el Sprint 2.*
 
@@ -11363,13 +11420,13 @@ En esta sección se muestran los aportes de cada integrante en los repositorios 
 
 **Sprint 2 - App Android**
 
-**Figura 223**
+**Figura 225**
 
 *Contribuciones a la aplicación Android durante el Sprint 2.*
 
 ![Sprint2_Contributors](assets/img/figures/AndroidSprint2Contributors.png)
 
-**Figura 224**
+**Figura 226**
 
 *Actividad del repositorio de Android durante el Sprint 2.*
 
@@ -11378,13 +11435,13 @@ En esta sección se muestran los aportes de cada integrante en los repositorios 
 
 **Sprint 2 - App Flutter**
 
-**Figura 225**
+**Figura 227**
 
 *Contribuciones a la aplicación Flutter durante el Sprint 2.*
 
 ![Sprint2_Contributors](assets/img/figures/FlutterSprint2Contributors.png)
 
-**Figura 226**
+**Figura 228**
 
 *Actividad del repositorio de Flutter durante el Sprint 2.*
 
@@ -11392,13 +11449,13 @@ En esta sección se muestran los aportes de cada integrante en los repositorios 
 
 **Sprint 2 - Backend**
 
-**Figura 227**
+**Figura 229**
 
 *Contribuciones al Backend durante el Sprint 2.*
 
 ![Sprint2_Contributors](assets/img/figures/CollabSprint2Backend1.png)
 
-**Figura 228**
+**Figura 231**
 
 *Actividad del repositorio del Backend durante el Sprint 2.*
 
@@ -11721,55 +11778,76 @@ En el Sprint 3, la validación se centró en el segmento de padres de familia, a
 
 **Tabla 252**
  
-*Entrevista de validación 1 del segmento de padres de familia.*
- 
-| **Entrevista de validación Nro. 1** |
+*Entrevista de validación 1 del segmento de padres de familia — Octubre de 2026.*
+
+| **Entrevista de validación Nro. 1 — Octubre de 2026** |
 |---|
 | <img src="assets/img/figures/yolanda_entrevista.png" width="335" hspace="240"> |
-| **Entrevistada N°1:** Yolanda Nely Mota Granados<br>**Edad:** 52 años<br>**Ubicación:** Surquillo, Lima<br>**Entrevistadora:** Katty Philco<br>**Fecha de la entrevista:** 09/10/2026<br><br>**Entrevista:** [Video de la entrevista de validación Nro. 1 - Yolanda Nely Mota Granados](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202416107_upc_edu_pe/IQD6MW-bHvTgTLIvTWB1yt1yAdBEq5G0st9w9zk0MEyuoXs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=BSMdpw)<br>**Instante del que inicia:** 00:58<br>**Duración:** 05:48<br><br>**Resumen:**<br><br>La entrevistada es Yolanda Nely Mota Granados, una madre de familia de 52 años que vive en Surquillo. Tras explorar el Landing Page, comprendió con claridad que EcoMind busca enseñar a los niños y a la familia a adoptar hábitos de cuidado del medio ambiente.<br><br>Al usar la aplicación, identificó sin dificultad la información familiar y el perfil de su hijo, y valoró positivamente la variedad de contenidos, retos, reuniones y comunidades. Indicó que el seguimiento al aprendizaje de su hija necesita mejoras para ser más efectivo. En comunidad logró crear comunidades, pero no comprendió el flujo para inscribir a su familia en los eventos del mapa.<br><br>Respecto a la gamificación, encontró con facilidad su posición en el ranking y señaló que ver los puestos la motiva a seguir participando. Le pareció atractiva la dinámica de la tienda y las gemas, aunque manifestó desconfianza ante el uso de tarjetas de crédito o pagos de dinero dentro de la plataforma.<br><br>Consideró que la aplicación es relevante tanto para los padres como para los niños, pero sintió confusión al navegar para encontrar secciones específicas. Por ello sugirió simplificar la interfaz para que los adultos aprendan a usarla más rápido. Propuso además incluir una función de comunicación familiar que permita enviarse recordatorios directos sobre acciones sostenibles en el hogar, como apagar las luces o cerrar los caños.<br><br>Calificó con 5 sobre 5 la probabilidad de usar EcoMind con regularidad junto a su familia, por su interés en promover la conservación ambiental y por el ahorro práctico de recursos en su hogar. |
+| **Entrevistada N°1:** Yolanda Nely Mota Granados<br>**Edad:** 52 años<br>**Ubicación:** Surquillo, Lima<br>**Entrevistadora:** Katty Philco<br>**Fecha de la entrevista:** 09/10/2026<br>**Plataforma evaluada:** Android<br><br>**Entrevista:** [Video de la entrevista de validación Nro. 1 - Yolanda Nely Mota Granados](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202416107_upc_edu_pe/IQD6MW-bHvTgTLIvTWB1yt1yAdBEq5G0st9w9zk0MEyuoXs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=BSMdpw)<br>**Instante del que inicia:** 00:58<br>**Duración:** 05:48<br><br>**Resumen:**<br><br>La entrevistada es Yolanda Nely Mota Granados, una madre de familia de 52 años que vive en Surquillo. Tras explorar la Landing Page, comprendió con claridad que EcoMind busca enseñar a los niños y a la familia a adoptar hábitos de cuidado del medio ambiente.<br><br>Al usar la aplicación, identificó sin dificultad la información familiar y el perfil de su hijo, y valoró positivamente la variedad de contenidos, retos, reuniones y comunidades. Indicó que el seguimiento al aprendizaje de su hija necesita mejoras para ser más efectivo. En comunidad logró crear comunidades, pero no comprendió el flujo para inscribir a su familia en los eventos del mapa.<br><br>Respecto a la gamificación, encontró con facilidad su posición en el ranking y señaló que ver los puestos la motiva a seguir participando. Le pareció atractiva la dinámica de la tienda y las gemas, aunque manifestó desconfianza ante el uso de tarjetas de crédito o pagos de dinero dentro de la plataforma.<br><br>Consideró que la aplicación es relevante tanto para los padres como para los niños, pero sintió confusión al navegar para encontrar secciones específicas. Por ello sugirió simplificar la interfaz para que los adultos aprendan a usarla más rápido. Propuso además incluir una función de comunicación familiar que permita enviarse recordatorios directos sobre acciones sostenibles en el hogar, como apagar las luces o cerrar los caños.<br><br>Calificó con 5 sobre 5 la probabilidad de usar EcoMind con regularidad junto a su familia, por su interés en promover la conservación ambiental y por el ahorro práctico de recursos en su hogar. |
 
  
-**Tabla 253**
- 
-*Entrevista de validación 2 del segmento de padres de familia.*
- 
-| **Entrevista de validación Nro. 2** |
+**Tabla 246**
+
+*Entrevista de validación 2 del segmento de padres de familia — Victoria Margarita Espino, sesión de Octubre de 2026.*
+
+| **Entrevista de validación Nro. 2 — Octubre de 2026** |
 |---|
 | <img src="assets/img/figures/margarita_entrevista.png" width="335" hspace="240"> |
-| **Entrevistada N°2:** Victoria Margarita Espino Huatay<br>**Edad:** 48 años<br>**Ubicación:** Cercado de Lima, Lima<br>**Entrevistador:** Leo Dulanto<br>**Fecha de la entrevista:** 10/10/2026<br><br>**Entrevista:** [Video de la entrevista de validación Nro. 2 - Victoria Margarita Espino Huatay](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410254_upc_edu_pe/IQC9SgS6nYfDTp7hD7eLSh_MAc0A8W4XPyXCXk_WpS7A6EA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=CaeIDB)<br>**Instante del que inicia:** 00:00<br>**Duración:** 07:13<br><br>**Resumen:**<br><br>La participante Margarita Espino, residente del Cercado de Lima, consideró que la aplicación promueve el trabajo en equipo, la competencia sana y la participación de toda la familia. Le pareció intuitivo y gráfico el seguimiento del progreso y las actividades, y valoró que los eventos permitan inscripciones individuales o familiares. También señaló que el ranking podría motivar a los niños a participar en actividades ambientales y alejarse un poco de los videojuegos. Calificó con 5 de 5 su probabilidad de usar la aplicación con su familia y dijo que estaría dispuesta a realizar compras dentro de ella. Como principal mejora, recomendó añadir etiquetas o indicaciones a algunos botones e íconos para que los nuevos usuarios comprendan su función; en general, considera que la aplicación está bien orientada y no cambiaría su enfoque. |
+| **Entrevistada N°2:** Victoria Margarita Espino Huatay<br>**Edad:** 48 años<br>**Ubicación:** Cercado de Lima, Lima<br>**Entrevistador:** Leo Dulanto<br>**Fecha de la entrevista:** 10/10/2026<br>**Plataforma evaluada:** Android<br><br>**Entrevista:** [Video de la entrevista de validación Nro. 2 - Victoria Margarita Espino Huatay](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410254_upc_edu_pe/IQC9SgS6nYfDTp7hD7eLSh_MAc0A8W4XPyXCXk_WpS7A6EA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=CaeIDB)<br>**Instante del que inicia:** 00:00<br>**Duración:** 07:13<br><br>**Resumen:**<br><br>La participante Margarita Espino, residente del Cercado de Lima, consideró que la aplicación promueve el trabajo en equipo, la competencia sana y la participación de toda la familia. Le pareció intuitivo y gráfico el seguimiento del progreso y las actividades, y valoró que los eventos permitan inscripciones individuales o familiares. También señaló que el ranking podría motivar a los niños a participar en actividades ambientales y alejarse un poco de los videojuegos. Calificó con 5 de 5 su probabilidad de usar la aplicación con su familia y dijo que estaría dispuesta a realizar compras dentro de ella. Como principal mejora, recomendó añadir etiquetas o indicaciones a algunos botones e íconos para que los nuevos usuarios comprendan su función; en general, considera que la aplicación está bien orientada y no cambiaría su enfoque. |
 
 
-**Tabla 254**
- 
-*Entrevista de validación 3 del segmento de padres de familia.*
- 
-| **Entrevista de validación Nro. 3** |
+**Tabla 247**
+
+*Entrevista de validación 3 del segmento de padres de familia — Victoria Margarita Espino, sesión de noviembre de 2026 (Sprint 2).*
+
+| **Entrevista de validación Nro. 3 — Noviembre de 2026 (Sprint 2)** |
 |---|
 | <img src="assets/img/figures/entrevista_padres_3.png" width="335" hspace="240"> |
-| **Entrevistada N°2 (sesión P3):** Victoria Margarita Espino Huatay<br>**Edad:** 48 años<br>**Ubicación:** Cercado de Lima, Lima<br>**Entrevistador:** Leo Dulanto<br>**Fecha de la entrevista:** 13/11/2026<br><br>**Entrevista:** [Video de la entrevista de validación Nro. 3 - Victoria Margarita Espino Huatay](https://www.youtube.com/watch?v=ka64mrSBZTc)<br>**Instante del que inicia:** 00:00<br><br>**Resumen:**<br><br>La participante Margarita Espino, residente del Cercado de Lima, consideró que la aplicación se encuentra bastante completa, le gusta bastante el contenido y lo considera apropiado para los segmentos objetivos planteados. Menciona que sería bueno ampliar el rango de edad al cual queremos llegar, para tener un mejor alcance. En cuanto a las funciones de la aplicación no tuvo problema.|
+| **Entrevistada:** Victoria Margarita Espino Huatay<br>**Edad:** 48 años<br>**Ubicación:** Cercado de Lima, Lima<br>**Entrevistador:** Leo Dulanto<br>**Fecha de la entrevista:** 13/11/2026<br>**Plataforma evaluada:** Android<br><br>**Entrevista:** [Video de la entrevista de validación Nro. 3 - Victoria Margarita Espino Huatay](https://www.youtube.com/watch?v=ka64mrSBZTc)<br>**Instante del que inicia:** 00:00<br>**Duración:** 16:13.<br><br>**Resumen:**<br><br>Victoria Margarita Espino consideró que la aplicación estaba bastante completa y que sus contenidos eran apropiados para los segmentos propuestos. Sugirió ampliar el rango de edad del público objetivo para llegar a más usuarios. Durante el recorrido por las funciones de la aplicación, señaló que no tuvo dificultades. |
+
+
+**Tabla 248**
+
+*Entrevista de validación 4 del segmento de padres de familia — Pedro Eulogio Pablo, diciembre de 2026 (Sprint 3).*
+
+| **Entrevista de validación Nro. 4 — Diciembre de 2026 (Sprint 3)** |
+|---|
+| <a href="https://postimg.cc/R33fXHC7"><img src="https://i.postimg.cc/N0D4G6Wz/Validacion4.jpg" width="335" hspace="240"></a> |
+| **Entrevistado:** Pedro Eulogio Pablo<br>**Edad:** 49 años<br>**Ubicación:** Barranca, Barranca, Lima<br>**Entrevistadora:** Isabel Luisa Aponte Pablo<br>**Fecha de la entrevista:** 01/12/2026<br>**Plataforma evaluada:** Flutter<br><br>**Entrevista:** [Video de la entrevista de validación Nro. 4 - Pedro Eulogio Pablo](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241e158_upc_edu_pe/IQAGzivIcAkpQ5WKUnEu6931ASAIyQXoqzxUW1fcVKmqxc4?e=8cfd1K&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)<br>**Instante del que inicia:** 00:00<br>**Duración:** 12:03<br><br>**Resumen:**<br><br>Pedro comprendió el propósito de EcoMind y consideró útiles los consejos para padres. Encontró la información familiar y entendió cómo inscribir a su familia en un evento, aunque quisiera ver más detalles sobre el progreso de su hijo. Ubicó su posición en el ranking y consideró que podría motivar a los niños. En la tienda entendió las categorías, pero pidió más información sobre lo que recibe antes de comprar. Vio la aplicación como útil también para los padres; señaló que algunos íconos no fueron claros al principio, pero luego comprendio. Calificó 4 sobre 5 su probabilidad de usarla con su familia. |
+
 
 #### Segmento: Niños de primaria
 <br>
 
-**Tabla 255**
- 
-*Entrevista de validación 1 del segmento de niños de primaria.*
- 
-| **Entrevista de validación Nro. 1** |
+**Tabla 249**
+
+*Entrevista de validación 1 del segmento de niños de primaria — octubre de 2026.*
+
+| **Entrevista de validación Nro. 1 — Octubre de 2026** |
 |---|
 | <img src="assets/img/figures/validationPablo.png" width="335" hspace="240"> |
-| **Entrevistado N°1:** Pablo Abel Astocondor Bazan<br>**Edad:** 12 años<br>**Ubicación:** Pueblo Libre, Lima<br>**Entrevistadora:** Alejandra Astocondor <br>**Fecha de la entrevista:** 10/10/2026<br><br>**Entrevista:** [Video de la entrevista de validación Nro. 1 - Pablo Astocondor ](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410678_upc_edu_pe/IQB2Yd017FxJSLhZ88neGjwnAQdHxG3BwQITo458cL7Xk9s?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=lgMuR5)<br>**Instante del que inicia:** 00:00<br>**Duración:** 07:20<br><br>**Resumen:**<br><br>El participante Pablo Abel Astocondor Bazan, de 12 años y residente de Pueblo Libre, valoró positivamente las mejoras visuales del Landing Page y destacó la propuesta dirigida a los padres como la parte que más llamó su atención. Al probar la aplicación, comprendió el flujo para completar las actividades, aunque señaló que las instrucciones podrían ser más claras. Durante la navegación por el perfil y las secciones de progreso, amigos y familia, mencionó haberse perdido en una ocasión y observó que algunas funciones todavía no estaban disponibles; aun así, no encontró botones o pantallas cuya función desconociera por completo. Respecto al ranking, recomendó hacerlo más dinámico e incorporar ligas similares a las de Duolingo para fomentar la competencia. La prueba de personalización del avatar estuvo limitada porque los accesorios aún no se visualizaban en el perfil. En general, sus observaciones apuntan a mejorar las instrucciones, completar las funciones pendientes y ofrecer una dinámica de competencia más atractiva. |
+| **Entrevistado:** Pablo Abel Astocondor Bazan<br>**Edad:** 12 años<br>**Ubicación:** Pueblo Libre, Lima<br>**Entrevistadora:** Alejandra Astocondor<br>**Fecha de la entrevista:** 10/10/2026<br>**Plataforma evaluada:** Android<br><br>**Entrevista:** [Video de la entrevista de validación Nro. 1 - Pablo Astocondor](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410678_upc_edu_pe/IQB2Yd017FxJSLhZ88neGjwnAQdHxG3BwQITo458cL7Xk9s?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=lgMuR5)<br>**Instante del que inicia:** 00:00<br>**Duración:** 07:20<br><br>**Resumen:**<br><br>El participante Pablo Abel Astocondor Bazan, de 12 años y residente de Pueblo Libre, valoró positivamente las mejoras visuales del Landing Page y destacó la propuesta dirigida a los padres como la parte que más llamó su atención. Al probar la aplicación, comprendió el flujo para completar las actividades, aunque señaló que las instrucciones podrían ser más claras. Durante la navegación por el perfil y las secciones de progreso, amigos y familia, mencionó haberse perdido en una ocasión y observó que algunas funciones todavía no estaban disponibles; aun así, no encontró botones o pantallas cuya función desconociera por completo. Respecto al ranking, recomendó hacerlo más dinámico e incorporar ligas similares a las de Duolingo para fomentar la competencia. La prueba de personalización del avatar estuvo limitada porque los accesorios aún no se visualizaban en el perfil. En general, sus observaciones apuntan a mejorar las instrucciones, completar las funciones pendientes y ofrecer una dinámica de competencia más atractiva. |
 
-**Entrevista de validación - Sprint 2**
 
-**Tabla 256**
+**Tabla 250**
 
-*Entrevista de validación 2 del segmento de niños de primaria. (SPRINT 2)*
- 
-| **Entrevista de validación Nro. 2** |
+*Entrevista de validación 2 del segmento de niños de primaria — noviembre de 2026 (Sprint 2).*
+
+| **Entrevista de validación Nro. 2 — Noviembre de 2026 (Sprint 2)** |
 |---|
 | <img src="assets/img/figures/ValidationPablo2.png" width="335" hspace="240"> |
-| **Entrevistado N°1 (sesión N2):** Pablo Abel Astocondor Bazan<br>**Edad:** 12 años<br>**Ubicación:** Pueblo Libre, Lima<br>**Entrevistadora:** Alejandra Astocondor <br>**Fecha de la entrevista:** 13/11/2026<br><br>**Entrevista:** [Video de la entrevista de validación Nro. 2 - Pablo Astocondor ](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410678_upc_edu_pe/IQCRaA6dz4PBQbdoyu8ZJ9HlAfidwZuw9iyl_yVDDHUpxFU?e=UtUVlc&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)<br>**Instante del que inicia:** 00:00<br>**Duración:** 06:50 <br><br>**Resumen:**<br>El entrevistado exploró la tienda de EcoMind y probó la personalización de su avatar. Sugirió que se puedan equipar varios accesorios a la vez para hacer la experiencia más divertida. Indicó que pudo moverse con facilidad entre las pestañas de perfil, amigos y familia, y le pareció sencillo invitar a un amigo a un desafío grupal. Consideró útil la sección de compromiso ambiental y propuso darle mayor visibilidad. También señaló que las gemas y las rachas de los minijuegos lo motivarían a volver al día siguiente si se mostraran de forma más visible. Respecto al ranking, encontró su posición y reiteró que un sistema de ligas lo animaría a completar más actividades para subir de puesto. Durante la creación de un evento, sugirió cambiar la etiqueta «Longitud» por «Dirección». Finalmente, al preguntarle qué cambiaría de la aplicación, propuso incorporar animaciones más fluidas en algunas transiciones de la interfaz.<br> |
+| **Entrevistado:** Pablo Abel Astocondor Bazan<br>**Edad:** 12 años<br>**Ubicación:** Pueblo Libre, Lima<br>**Entrevistadora:** Alejandra Astocondor<br>**Fecha de la entrevista:** 13/11/2026<br>**Plataforma evaluada:** Android<br><br>**Entrevista:** [Video de la entrevista de validación Nro. 2 - Pablo Astocondor](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410678_upc_edu_pe/IQCRaA6dz4PBQbdoyu8ZJ9HlAfidwZuw9iyl_yVDDHUpxFU?e=UtUVlc&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)<br>**Instante del que inicia:** 00:00<br>**Duración:** 06:50<br><br>**Resumen:**<br><br>El entrevistado exploró la tienda de EcoMind y probó la personalización de su avatar. Sugirió que se puedan equipar varios accesorios a la vez para hacer la experiencia más divertida. Indicó que pudo moverse con facilidad entre las pestañas de perfil, amigos y familia, y le pareció sencillo invitar a un amigo a un desafío grupal. Consideró útil la sección de compromiso ambiental y propuso darle mayor visibilidad. También señaló que las gemas y las rachas de los minijuegos lo motivarían a volver al día siguiente si se mostraran de forma más visible. Respecto al ranking, encontró su posición y reiteró que un sistema de ligas lo animaría a completar más actividades para subir de puesto. Durante la creación de un evento, sugirió cambiar la etiqueta «Longitud» por «Dirección». Finalmente, al preguntarle qué cambiaría de la aplicación, propuso incorporar animaciones más fluidas en algunas transiciones de la interfaz. |
+
+
+
+Las entrevistas permitieron observar el uso de EcoMind y recoger las opiniones de los participantes. Los niños probaron las miniactividades y los retos, consultaron su progreso y ranking, y exploraron el perfil, la comunidad, los eventos y la personalización del avatar. Las madres y el padre entrevistado revisaron la información familiar, las actividades, los eventos y la tienda.
+
+En octubre se identificaron dificultades con las instrucciones, la navegación y la visualización de accesorios. En noviembre, durante el Sprint 2, se recogieron nuevas observaciones. En diciembre, durante el Sprint 3, Pedro Eulogio Pablo evaluó Flutter. Encontró clara la inscripción familiar a eventos y sugirió mostrar más detalles del progreso de su hijo, añadir recordatorios y explicar mejor las compras.
+
+Los adultos expresaron interés en utilizar EcoMind con sus familias; Pedro indicó una probabilidad de uso de entre 4 y 5 sobre 5. El niño señaló que las recompensas y el ranking podrían animarlo a volver. Estas respuestas reflejan interés, pero no confirman un uso regular. Las entrevistas no incluyeron seguimiento de uso ni de acciones ambientales en casa, por lo que no permiten afirmar que se hayan consolidado hábitos.
+
+Las sesiones de octubre y noviembre se realizaron con Android publicado en main: v1.0.0 y v2.0.0, respectivamente. La entrevista de diciembre se realizó con Flutter durante el Sprint 3.
+
 
 ### 4.3.3. Evaluaciones según heurísticas
 
@@ -11826,13 +11904,13 @@ Los errores serán puntuados tomando en cuenta la siguiente escala de severidad
 
 *Resumen de hallazgos de la evaluación heurística.*
 
-|# |Problema|Escala de severidad |Heurística/Principio violada(o)|
-|-----|-----------|-----|---------|
-|1 |El progreso obtenido al completar actividades no se visualiza de manera clara|2|Visibilidad del estado del sistema|
-|2 |La información de los eventos comunitarios es limitada|1|Reconocimiento antes que recuerdo|
-|3 |Los retos se presentan como cuestionarios y no comunican claramente la dinámica de un desafío|2|Correspondencia entre el sistema y el mundo real|
-|4 |Las tarjetas de miembros de familia no permiten diferenciar roles visualmente|2|Reconocimiento antes que recuerdo|
-|5 |El perfil no permite distinguir claramente la apariencia actual del avatar|1|Visibilidad del estado del sistema|
+|# |Problema|Escala de severidad |Heurística/Principio violada(o)| Estado de seguimiento |
+|-----|-----------|-----|---------|---------|
+| 1 | El progreso obtenido al completar actividades no se visualiza de manera clara | 2 | Visibilidad del estado del sistema | Abierto; la corrección sigue pendiente. |
+| 2 | La información de los eventos comunitarios es limitada | 1 | Reconocimiento antes que recuerdo | Mejora parcial implementada |
+| 3 | Los retos no comunican claramente la dinámica de un desafío | 2 | Correspondencia entre el sistema y el mundo real | Corregido  |
+| 4 | Las tarjetas de familia no permiten diferenciar roles visualmente | 2 | Reconocimiento antes que recuerdo | Abierto; la corrección sigue pendiente. |
+| 5 | Los accesorios equipados no se reflejaban en el perfil | 1 | Visibilidad del estado del sistema | Corregido|
 
 **DESCRIPCIÓN DE PROBLEMAS:**
 
@@ -11866,7 +11944,7 @@ Implementar animaciones, barras de progreso o indicadores visuales que muestren 
 
 Los eventos mostrados en la sección de comunidad presentan información resumida, lo que dificulta conocer todos los detalles relevantes antes de participar. El usuario debe inferir información o explorar más de lo necesario para comprender completamente cada evento.
 
-**Figura 230**
+**Figura 232**
 
 *Información disponible sobre eventos comunitarios.*
 
@@ -11876,6 +11954,9 @@ Los eventos mostrados en la sección de comunidad presentan información resumid
 
 Incorporar una pantalla de detalle accesible al seleccionar cada evento, donde se muestre información ampliada como descripción, objetivos, ubicación, fecha y requisitos de participación.
 
+**Seguimiento:**
+
+El commit [0fdaee6](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Android/commit/0fdaee6), del 12/11/2026, incorporó imágenes y aforo en las tarjetas de eventos. La mejora está incluida en Android `v2.0.0`.
 
 **PROBLEMA #3: Los retos se presentan como cuestionarios y no comunican claramente la dinámica de un desafío**
 
@@ -11886,7 +11967,7 @@ Incorporar una pantalla de detalle accesible al seleccionar cada evento, donde s
 
 Las actividades disponibles dentro de la aplicación se presentan principalmente como formularios o cuestionarios, sin comunicar con suficiente claridad qué acción debe realizar el usuario para cumplir el reto. Esta presentación dificulta relacionar la actividad con un desafío ambiental concreto y comprender su objetivo, más allá de responder preguntas.
 
-**Figura 231**
+**Figura 233**
 
 *Presentación de las actividades y retos.*
 
@@ -11896,6 +11977,15 @@ Las actividades disponibles dentro de la aplicación se presentan principalmente
 
 Presentar cada reto con un objetivo ambiental concreto, instrucciones en lenguaje familiar y pasos que indiquen qué acción debe realizar el usuario y cómo completar la actividad. Complementar estas indicaciones con ejemplos o ilustraciones que relacionen el reto con situaciones cotidianas, diferenciando las preguntas de conocimiento de las acciones prácticas.
 
+**Seguimiento:**
+
+En el Sprint 2 se incorporó el minijuego «Recoge residuos» mediante el commit [ee75120](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Android/commit/ee751208fd657a03a996e21b9cb888b7891373b4), del 11/11/2026, incluido en Android `v2.0.0`. El minijuego presenta instrucciones, un puntaje objetivo y un límite de tiempo, e introduce una dinámica de desafío basada en la acción.
+
+**Figura 234**
+
+*Minijuego «Recoge residuos».*
+
+<img src="assets/img/figures/sprint-2/Minijuegos.jpeg" alt="Minijuego Recoge residuos" width="300">
 
 **PROBLEMA #4: Las tarjetas de miembros de familia no permiten diferenciar roles visualmente**
 
@@ -11906,7 +11996,7 @@ Presentar cada reto con un objetivo ambiental concreto, instrucciones en lenguaj
 
 En la sección de familia, las tarjetas de los miembros se presentan con un diseño visual idéntico en cuanto a color, tamaño y estructura. Aunque incluyen una etiqueta de rol, el usuario debe leer cada tarjeta para distinguir a los padres de los hijos, lo que dificulta reconocer rápidamente los roles al revisar el grupo familiar.
 
-**Figura 232**
+**Figura 235**
 
 *Tarjetas de integrantes de la familia.*
 
@@ -11923,9 +12013,9 @@ Incorporar un distintivo visual consistente para cada rol familiar, como un íco
 
 **Problema:**
 
-Durante la entrevista de validación, la apariencia del avatar en el perfil no reflejaba los accesorios que se indicaban como equipados. Esta diferencia impide al usuario comprobar visualmente cuál es el estado actual de su avatar. La evaluación considera la visualización del perfil, sin revisar el proceso de equipamiento de accesorios.
+Durante la primera entrevista de validación, la apariencia del avatar en el perfil no reflejaba los accesorios que se indicaban como equipados. Esta diferencia impide al usuario comprobar visualmente cuál es el estado actual de su avatar. La evaluación considera la visualización del perfil, sin revisar el proceso de equipamiento de accesorios.
 
-**Figura 233**
+**Figura 236**
 
 *Visualización del avatar en el perfil.*
 
@@ -11935,9 +12025,18 @@ Durante la entrevista de validación, la apariencia del avatar en el perfil no r
 
 Mostrar en el perfil una representación coherente con la apariencia actual del avatar. Mientras la visualización de accesorios no esté disponible, incluir una indicación clara de esa limitación para evitar que el usuario interprete la falta de cambios como un error o como la pérdida de su selección.
 
+
+**Seguimiento:** La visualización de los accesorios equipados se corrigió en Android mediante el commit [bccc7ca](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Android/commit/bccc7cab81d7b9359b7134bdfee9b1960a51b73d), del 12/11/2026, incluido en la versión `v2.0.0`. El cambio permite representar en el perfil los cosméticos equipados en cabeza, cuerpo y accesorios.
+
+**Figura 237**
+
+*Perfil con los cosméticos equipados después de la corrección.*
+
+<img src="assets/img/figures/sprint-2/perfilquipado.png" alt="Perfil con cosméticos equipados" width="300">
+
 <div style="page-break-before: always;"></div>
 
-# Conclusiones y recomendaciones
+## Conclusiones y Recomendaciones
 
 ## Conclusiones
 
@@ -11949,9 +12048,7 @@ El Context Map permitió comprobar que las integraciones planteadas mantienen se
 
 Con el despliegue de la Landing Page y el Backend publicado con su documentación en Swagger, el equipo cumplió con los requisitos para el TB1, gracias a ello, ahora los usuarios pueden conocer la propuesta de EcoMind desde un sitio público.
 
-Las pantallas principales de la aplicación Android se diseñaron a partir de las entrevistas y las User Personas de ambos segmentos. Esto permitió priorizar retos y recompensas para los estudiantes y una interfaz sencilla para los padres.
-
-Gracias a la arquitectura definida con DDD, logramos separar la solución en siete Bounded Contexts. Esta organización permitió repartir el trabajo entre todos los integrantes e hizo posible que cada módulo evolucione sin afectar a los demás.
+Las pantallas principales de la aplicación Android se diseñaron a partir de las entrevistas y las User Personas de ambos segmentos. Esto permitió priorizar los retos y las recompensas para los estudiantes y una interfaz sencilla para los padres. Gracias a la arquitectura definida con DDD, logramos separar la solución en siete Bounded Contexts. Esta organización permitió repartir el trabajo entre todos los integrantes e hizo posible que cada módulo evolucione sin afectar a los demás.
 
 La integración de IAM en Android y Flutter permitió conservar el mismo contrato de registro, recuperación y cierre de sesión. Las pruebas comprobaron la actualización de contraseña, el rechazo de enlaces consumidos y la limpieza de la sesión local.
 
@@ -11979,7 +12076,7 @@ Se recomienda validar las funcionalidades del Sprint 2 en dispositivos físicos 
 
 Las grabaciones de validación con usuarios se encuentran en la sección 4.3.2. Los siguientes videos presentan el producto y al equipo y no sustituyen esas sesiones.
 
-Esta sección reúne el vídeo About the Product donde se presenta EcoMind desde su Landing Page y el uso de la aplicación móvil, dirigido a estudiantes y padres de familia interesados en la propuesta y el video About the Team donde se da a conocer al equipo GreenMinds mediante los testimonios de sus integrantes, quienes describen las actividades realizadas y su relación con el Student Outcome.
+Durante la validación de EcoMind, los participantes probaron las funcionalidades de la aplicación y comentaron las dificultades que encontraron. Las grabaciones y los resultados de estas sesiones se presentan en el apartado 4.3.2. Registro de Entrevistas. Los problemas de usabilidad identificados y su seguimiento se detallan en el apartado 4.3.3. Evaluaciones según heurísticas.
 
 ## About the Product
 
@@ -12005,9 +12102,7 @@ El video comienza mostrando la Landing Page y sus principales secciones informat
 
 ### Secuencia de contenido
 
-Los intervalos corresponden a la secuencia de contenido del guion.
-
-**Tabla 259**
+**Tabla 253**
 
 *Secuencia del video About the Product.*
 
@@ -12020,7 +12115,7 @@ Los intervalos corresponden a la secuencia de contenido del guion.
 | 00:55–01:15 | Navegación por las funcionalidades de aprendizaje y tienda virtual. |
 | 01:15–01:35 | Personalización del perfil, favoritos y progreso. |
 | 01:35–01:54 | Presentación de Comunidad y Ranking. |
-| Desde 01:54 | Testimonio de un padre de familia y cierre del video. |
+| 01:54–02:07 | Testimonio de un padre de familia y cierre del video. |
 
 ## About the Team
 
@@ -12048,7 +12143,7 @@ Posteriormente, los integrantes presentan sus testimonios individuales, en los q
 
 ### Secuencia de contenido
 
-**Tabla 260**
+**Tabla 254**
 
 *Secuencia del video About the Team.*
 
@@ -12075,7 +12170,7 @@ Posteriormente, los integrantes presentan sus testimonios individuales, en los q
 
 En esta sección se presentan los principales términos técnicos, metodológicos y de negocio utilizados durante el desarrollo de EcoMind. Su propósito es facilitar la comprensión del documento y mantener una terminología común entre el equipo, los usuarios y demás stakeholders.
 
-**Tabla 261**
+**Tabla 255**
 
 | Término | Definición |
 |---|---|
@@ -12141,15 +12236,17 @@ En esta sección se presentan los principales términos técnicos, metodológico
 
 - Adrilo, R (s.f.). Happy Little Planet App. Adrilo Rincz. https://www.adrilorincz.com/happy-little-planet-app  
 
-- Bendezú Arce, J. M. (2019). *Conciencia ambiental en los estudiantes del nivel primario de la institución educativa “Luis Armando Cabello Hurtado”, Lima – 2019* [Tesis de maestría, Universidad César Vallejo]. https://hdl.handle.net/20.500.12692/35941
+- Bendezú Arce, J. M. (2019). *Conciencia ambiental en los estudiantes del nivel primario de la institución educativa “Luis Armando Cabello Hurtado”, Lima – 2019* [Tesis de maestría, Universidad César Vallejo]. Repositorio Institucional UCV. https://hdl.handle.net/20.500.12692/35941
 
+- Cohaguila Apaza, R. E. (2019). *Comportamiento pro ambiental de los padres de familia y actitudes de conservación del medio ambiente en estudiantes del sexto grado de Educación Primaria del Colegio Adventista Americana, Juliaca 2018* [Tesis de licenciatura, Universidad Peruana Unión]. Repositorio Institucional UPeU. https://hdl.handle.net/20.500.12840/5097
+  
 - Chuliá, E. (1995). La conciencia ambiental de los españoles en los noventa. Análistas socio-políticos. https://www.asp-research.com/es/node/412  
 
 - Earth Cubs. (s.f.). Earth Cubs App. Earth Cubs. https://earthcubs.com/ 
 
-- Estrada Araoz, E. G., Huaypar Loayza, K. H., Gallegos Ramos, N. A., & Velásquez Giersch, L. (2022). Conciencia ambiental y actitudes proambientales en estudiantes de educación secundaria de Madre de Dios, Perú. Ciencia Amazónica (Iquitos), 9(2), 69-80. https://doi.org/10.22386/ca.v9i2.341
+- Estrada Araoz, E. G., Huaypar Loayza, K. H., Gallegos Ramos, N. A., & Velásquez Giersch, L. (2022). Conciencia ambiental y actitudes proambientales en estudiantes de educación secundaria de Madre de Dios, Perú. Ciencia Amazónica (Iquitos), 9(2), 69-80. https://www.researchgate.net/publication/360519918_Conciencia_ambiental_y_actitudes_proambientales_en_estudiantes_de_educacion_secundaria_de_Madre_de_Dios_Peru
 
-- Gothelf, J., & Seiden, J. (2021). *Lean UX: Designing great products with agile teams* (3.ª ed.). O’Reilly Media. https://www.oreilly.com/library/view/lean-ux-3rd/9781098116293/
+- Gothelf, J., & Seiden, J. (2021). *Lean UX* (3.ª ed.). O’Reilly Media. https://www.oreilly.com/library/view/lean-ux-3rd/9781098116293/
 
 - Martínez, R. (2010). La importancia de la educación ambiental ante la problemática actual. Revista Electrónica Educare, 14(1), 97–111.  https://www.redalyc.org/articulo.oa?id=194114419010  
 
