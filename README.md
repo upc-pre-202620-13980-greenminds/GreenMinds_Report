@@ -153,9 +153,9 @@ Asimismo, los integrantes revisaron y complementaron las secciones del informe p
 
 *TB2*
 
-Durante la entrega TB2, el equipo actualizó el informe para documentar el Sprint 3 y la ampliación de EcoMind en Flutter para padres de familia. La distribución por aspectos permitió reunir los aportes de retos, comunidad, gamificación, monetización, aprendizaje y perfil, relacionando las funcionalidades con las historias de usuario, las tareas del sprint y sus evidencias de implementación.
+Durante la entrega TB2, el equipo documentó las funciones desarrolladas en Flutter para padres de familia durante el Sprint 3. Cada integrante aportó las historias de usuario, tareas y evidencias de su área: retos, comunidad, gamificación, monetización, aprendizaje y perfil.
 
-El trabajo de documentación incorporó la planificación, el Sprint Backlog 3, las referencias a commits, las pruebas y las capturas de ejecución de Flutter. También se actualizaron el Student Outcome 7, las conclusiones, los anexos y las secciones de validación y presentación del producto y del equipo. La documentación de servicios y despliegue conserva la relación entre el cliente Flutter y el Backend API compartido en Azure.
+Se incorporaron la planificación, el Sprint Backlog 3, los commits, las pruebas y las capturas de Flutter. También se actualizaron el Student Outcome 7, las conclusiones, los anexos, la validación con usuarios y los videos de presentación. La documentación técnica describe los servicios que consume Flutter y la configuración del Backend API en Azure.
 
 **Figura 4**
 
@@ -608,7 +608,7 @@ La falta de conciencia ambiental es el resultado de un proceso en el que los apr
 
 En el Perú, la gestión de residuos sólidos evidencia serias limitaciones. Aunque la valorización de residuos municipales pasó de 17 189 toneladas en 2014 a 148 559 toneladas en 2022, este volumen representa apenas el 1,8 % del total generado a nivel nacional (Ministerio del Ambiente, 2024), lo que refleja un bajo nivel de aprovechamiento de materiales reciclables.
 
-**Figura 4**
+**Figura 5**
 *Porcentaje de residuos sólidos municipales valorizados con respecto a lo generado según departamento*
 
 <img src="assets/img/figures/image021.png" width="500">
@@ -617,7 +617,7 @@ Nota.*Adaptado de Anuario estadístico del sector Ambiente 2023, por el Minister
 
 Un estudio realizado en Madre de Dios mostró que el 35,4 % de los estudiantes tenía un nivel moderado de conciencia ambiental, el 28,7 % un nivel alto y solo el 7,2 % alcanzó un nivel muy alto, mientras que un 5,5 % se ubicó en un nivel muy bajo. Respecto a las actitudes proambientales, el 43,7 % presentó niveles parcialmente adecuados y apenas un 3,3 % logró niveles muy adecuados (Estrada Araoz et al., 2022).
 
-**Figura 5**
+**Figura 6**
 
 *Resultados descriptivos de conciencia ambiental y las actitudes proambientales de los estudiantes de la Institución Educativa Almirante Miguel Grau Seminario de Madre de Dios, Perú.*
 
@@ -792,7 +792,7 @@ Esta subsección sintetiza el problema, los usuarios, la propuesta de valor y lo
 
 Link: https://canva.link/9mzenct40v5ocok
 
-**Figura 6**
+**Figura 7**
 
 *Lean Product Canvas*
 
@@ -1061,7 +1061,7 @@ Esta subsección interpreta los hallazgos de las entrevistas y relaciona los pat
      
 **2. Nivel de confianza con tecnología (celulares/aplicaciones)**
 
-**Figura 7**
+**Figura 8**
 
 *Nivel de confianza en la tecnología - Padres*
 
@@ -1081,7 +1081,7 @@ En cuanto a las acciones ambientales realizadas en casa, todos afirmaron practic
 
 **6. Dificultades al enseñar hábitos sostenibles a los hijos**
 
-**Figura 8**
+**Figura 9**
 
 *Dificultades en las enseñanzas - Padres*
 
@@ -1109,7 +1109,7 @@ Con respecto a las expectativas de aprendizaje ambiental, los padres desean que 
 
 Respecto a sus actividades en el tiempo libre, los escolares disfrutan jugar en consola o computadora y pasar tiempo en plataformas digitales para la visualización de vídeos.
 
-**Figura 9**
+**Figura 10**
 
 Uso de aparatos tecnológicos- Escolares
 
@@ -1125,7 +1125,7 @@ Dentro de las acciones ambientales en casa practican apagar luces y ahorrar agua
 
 **5. Motivación para hacerlo:**
 
-**Figura 10**
+**Figura 11**
 
 *Motivación de escolares*
 
@@ -1133,14 +1133,14 @@ Dentro de las acciones ambientales en casa practican apagar luces y ahorrar agua
  
 **7. Aprender con juegos o retos**
 
-**Figura 11**
+**Figura 12**
 *Juegos educativos - Escolares*
 
 <img src="assets/img/figures/image048.png" width="330"> 
  
 **8. Preferencias entre lo digital o papel**
 
-**Figura 12**
+**Figura 13**
 
 *Preferencia en los escolares*
 
@@ -1167,12 +1167,12 @@ Los user personas representan a los principales perfiles de usuarios de EcoMind 
 
 **Primer Segmento Objetivo (Padres de Familia)**
 
-*Figura 13 (User Persona 1)*
+*Figura 14 (User Persona 1)*
 <img src="assets/img/figures/image054.png" width="530">
 
 **Segundo Segmento Objetivo (Escolares de primaria)**
 
-*Figura 14 (User Persona 2)*
+*Figura 15 (User Persona 2)*
 <img src="assets/img/figures/image053.png" width="530">
 
 ### 2.3.2. User Task Matrix
@@ -1180,12 +1180,12 @@ La User Task Matrix organiza las tareas principales que realizan los segmentos o
 
 **Primer Segmento Objetivo (Padres de Familia)**
 
-*Figura 15 (User Task Matrix 1)*
+*Figura 16 (User Task Matrix 1)*
 <img src="assets/img/figures/imagen083.png" width="530">
 
 **Segundo Segmento Objetivo (Escolares de primaria)**
 
-*Figura 16 (User Task Matrix 2)*
+*Figura 17 (User Task Matrix 2)*
 <img src="assets/img/figures/imagen082.png" width="530">
 
 
@@ -1194,12 +1194,12 @@ El User Journey Mapping muestra las etapas de interacción de cada segmento obje
 
 **Primer Segmento Objetivo (Padres de Familia)**
 
-*Figura 17 (User Journey Mapping 1)*
+*Figura 18 (User Journey Mapping 1)*
 <img src="assets/img/figures/image059.png" width="530">
 
 **Segundo Segmento Objetivo (Escolares de primaria)**
 
-*Figura 18 (User Journey Mapping 2)*
+*Figura 19 (User Journey Mapping 2)*
 <img src="assets/img/figures/image057.png" width="530">
 
 ### 2.3.4. Empathy Mapping
@@ -1207,12 +1207,12 @@ Los mapas de empatía sintetizan lo que los usuarios piensan, sienten, dicen y h
 
 **Primer Segmento Objetivo (Padres de Familia)**
 
-*Figura 19 (Empathy Mapping 1)*
+*Figura 20 (Empathy Mapping 1)*
 <img src="assets/img/figures/image063.png" width="530">
 
 **Segundo Segmento Objetivo (Escolares de primaria)**
 
-*Figura 20 (Empathy Mapping 2)*
+*Figura 21 (Empathy Mapping 2)*
 <img src="assets/img/figures/image062.png" width="530">
 
 ### 2.3.5. Big Picture EventStorming
@@ -1221,7 +1221,7 @@ El equipo realizó una sesión colaborativa de Big Picture EventStorming para co
 
 **Paso 1: Identificación de eventos.** Se identificaron y organizaron los eventos más importantes que ocurren durante la interacción de los usuarios con la plataforma.
 
-**Figura 21**
+**Figura 22**
 
 *Identificación de eventos en el Big Picture EventStorming.*
 
@@ -1229,12 +1229,12 @@ El equipo realizó una sesión colaborativa de Big Picture EventStorming para co
 
 **Paso 2: Organización de los eventos.** Los eventos de dominio identificados se organizaron cronológicamente, comenzando por el happy path, que representa el flujo exitoso principal. Luego, se añadieron escenarios alternativos para mostrar posibles errores, decisiones diferentes y ramificaciones dentro de los procesos de GreenMinds.
 
-**Figura 22**
+**Figura 23**
 
 *Organización de eventos en el Big Picture EventStorming.*
 
 ![event_Storming2](assets/img/figures/EventStorming020.jpg)
-**Figura 23**
+**Figura 24**
 
 *Continuación de la organización de eventos.*
 
@@ -4521,7 +4521,7 @@ Con el desarrollo del Impact Mapping veremos la relación entre los objetivos de
 
 <div align="center">
  
-**Figura 24**
+**Figura 25**
 
 *Impact Mapping del segmento de padres de familia.*
 
@@ -4536,7 +4536,7 @@ Con el desarrollo del Impact Mapping veremos la relación entre los objetivos de
 
 <div align="center">
 
-**Figura 25**
+**Figura 26**
 
 *Impact Mapping del segmento de niños de primaria.*
 
@@ -4549,7 +4549,7 @@ Con el desarrollo del Impact Mapping veremos la relación entre los objetivos de
 
 Para establecer el orden de prioridad de las historias de usuario planteadas para el desarrollo de la aplicación, realizamos su respectivo product backlog, con el cual podemos ver tanto el orden adecuado, como su estimación de tiempo para su desarrollo, con lo cual podremos administrar bien las fases de desarrollo de la aplicación. Para ello nos ayudamos de la herramienta de Trello: https://trello.com/invite/b/6aab0c88ceb4dbbd587813e8/ATTI7a418a77844bbcbb6af417af4269d40dF11B3E7B/app-movil-ecomind
 
-**Figura 26**
+**Figura 27**
 
 *Product Backlog de EcoMind.*
 
@@ -4655,32 +4655,32 @@ Esta sección presenta el modelado estratégico del dominio de EcoMind, incluyen
 
 A partir de los resultados obtenidos en el Big Picture EventStorming, se realizó una sesión de EventStorming para profundizar en el modelado del dominio de EcoMind. Los procesos identificados se desarrollaron con mayor detalle mediante la incorporación de eventos, comandos, actores, políticas y otros elementos.
 
-**Figura 27**
+**Figura 28**
 
 *EventStorming del contexto Quests.*
 
 ![event_Storming2](assets/img/figures/EventstormingQuests.jpg)
-**Figura 28**
+**Figura 29**
 
 *EventStorming del contexto Community.*
 
 ![event_Storming](assets/img/figures/EventstormingCommunity.jpg)
-**Figura 29**
+**Figura 30**
 
 *EventStorming del contexto Gamification.*
 
 ![event_Storming](assets/img/figures/EventstormingGamification.jpg)
-**Figura 30**
+**Figura 31**
 
 *EventStorming del contexto Monetization.*
 
 ![event_Storming](assets/img/figures/EventstormingMonetization.jpg)
-**Figura 31**
+**Figura 32**
 
 *EventStorming del contexto Users.*
 
 ![event_Storming](assets/img/figures/EventstormingUsers.jpg)
-**Figura 32**
+**Figura 33**
 
 *EventStorming del contexto IAM.*
 
@@ -4709,7 +4709,7 @@ Al comienzo de la sesión se contaba con siete bounded contexts candidatos:
 
 Esta división representaba una primera aproximación a las capacidades del sistema. Sin embargo, al revisar los comandos, eventos, actores y reglas de negocio de cada contexto, se encontraron responsabilidades que debían separarse y otras que podían consolidarse.
 
-**Figura 33**
+**Figura 34**
 
 *Propuesta inicial de bounded contexts del EventStorm.*
 
@@ -4721,7 +4721,7 @@ Durante el análisis del bounded context **Retos**, se observó que este concent
 
 Se determinó que los materiales educativos poseen un propósito propio: facilitar el aprendizaje del usuario independientemente de su participación en un reto. Además, su contenido, organización y evolución responden a reglas diferentes de las utilizadas para gestionar retos. Por esta razón, se extrajeron de Retos los eventos y funcionalidades relacionados con la consulta de materiales, creando el bounded context **Learning**.
 
-**Figura 34**
+**Figura 35**
 
 *Separación de Learning a partir del bounded context Retos.*
 
@@ -4777,7 +4777,7 @@ Después de analizar, separar y consolidar las distintas responsabilidades, se d
 | Learning | Gestionar los materiales educativos y las experiencias de aprendizaje |
 | Community | Gestionar la interacción y participación entre los miembros de la comunidad |
 
-**Figura 35**
+**Figura 36**
 
 *Resultado final de la sesión de Candidate Context Discovery.*
 
@@ -4791,7 +4791,7 @@ Luego de identificar los bounded contexts candidatos, se realizó una sesión de
 
 Este escenario describe el recorrido en el que un usuario cumple una quest y decide compartir el logro obtenido. Participan el Usuario y los bounded contexts Quests, Gamification y Community. El usuario envía el comando Completar Quest (1) a Quests, que valida la quest (2) y publica el evento Quest Completada (3) dirigido a Gamification. Gamification asigna las recompensas (4) y comunica al usuario el evento Logro desbloqueado (5). Después, el usuario envía el comando Compartir logro (6) a Gamification, que informa a Community mediante el evento Publicación de logro solicitada (7). Community crea la publicación (8) y notifica al usuario el evento Publicación creada (9). Quests solo publica el hecho de que la quest fue completada y Community interviene únicamente cuando el usuario decide compartir el logro.
 
-**Figura 36**
+**Figura 37**
 
 *Domain Storytelling del flujo de participación en quests y publicación de un logro.*
 
@@ -4801,7 +4801,7 @@ Este escenario describe el recorrido en el que un usuario cumple una quest y dec
 
 En este escenario un usuario anfitrión invita a un usuario amigo a participar en una quest colaborativa. Intervienen Quests y Users. El anfitrión envía el comando Invitar usuario (1) a Quests, que valida con Users la relación con el invitado (2), crea la invitación (3) y comunica al amigo el evento Invitación creada (4). Cuando el amigo envía el comando Aceptar invitación (5), Quests vuelve a validar la relación con Users (6), incorpora al participante (7) y registra el evento Participante incorporado (8). La relación con el invitado se verifica tanto al enviar la invitación como al aceptarla, y Quests consulta a Users como cliente, según el patrón Customer/Supplier definido en la sección 2.5.2.
 
-**Figura 37**
+**Figura 38**
 
 *Domain Storytelling del flujo de invitación a una quest colaborativa.*
 
@@ -4811,7 +4811,7 @@ En este escenario un usuario anfitrión invita a un usuario amigo a participar e
 
 El tercer escenario representa la compra de productos dentro de la aplicación. Participan el Usuario, Monetization, la API de pago elegido y, según el tipo de producto, Gamification y Users. El usuario envía el comando Comprar producto (1) y Monetization procesa la compra (2). Si el producto son gemas, Monetization solicita el pago (2A) a la API de pago elegido y recibe el evento Pago procesado (3A). Si el producto es un potenciador o un protector de racha, Monetization emite el evento Potenciador comprado (3B) hacia Gamification. Si es un avatar o un sombrero, emite el evento Avatar comprado (3C) hacia Users. Finalmente, Monetization entrega el producto (4) y comunica al usuario el evento Producto entregado (5).
 
-**Figura 38**
+**Figura 39**
 
 *Domain Storytelling del flujo de compra y entrega de productos.*
 
@@ -4821,7 +4821,7 @@ El tercer escenario representa la compra de productos dentro de la aplicación. 
 
 Este escenario cubre el inicio del ciclo de vida del usuario en la plataforma. Participan el Usuario, IAM y Users. El usuario envía el comando Registrar cuenta (1) a IAM, que crea la cuenta y registra el evento Cuenta creada (2). Luego IAM envía a Users el comando Crear perfil (3) y Users registra el evento Perfil creado (5). Posteriormente, el usuario puede enviar el comando Editar Perfil (6) a Users, que registra el evento Perfil editado (7). La cuenta y el perfil permanecen en contextos distintos: IAM solo solicita la creación del perfil y Users administra su contenido, como se describe en la relación entre ambos contextos en la sección 2.5.2.
 
-**Figura 39**
+**Figura 40**
 
 *Domain Storytelling del flujo de registro y configuración del perfil.*
 
@@ -4835,7 +4835,7 @@ La elaboración se realizó de manera iterativa mediante los pasos de Context Ov
 
 El canvas de Quests lo define como un contexto core, con modelo de negocio de engagement y evolución custom built. Su propósito es permitir que los usuarios participen de manera individual o colaborativa en misiones orientadas al cuidado del medio ambiente, y gestionar las misiones, sus actividades, participantes, progreso y validación. Recibe de anfitriones, invitados y padres los comandos para iniciar, completar y progresar una quest, crear y administrar sesiones colaborativas, aceptar o rechazar invitaciones y gestionar planes familiares, además de las consultas de progreso y detalle. De Users recibe el evento Relación entre usuarios eliminada. Hacia Gamification y Community envía los eventos Quest completada, Quest colaborativa completada y Plan familiar completada, y hacia Users envía la consulta Validar relación. Entre sus decisiones de negocio se encuentran que las quests colaborativas requieren entre 2 y 5 participantes, que solo el anfitrión puede iniciarlas, que los participantes deben tener una relación de amistad o parentesco con el anfitrión y que una quest solo se completa si su progreso alcanza el 100 %.
 
-**Figura 40**
+**Figura 41**
 
 *Bounded Context Canvas del contexto Quests.*
 
@@ -4845,7 +4845,7 @@ El canvas de Quests lo define como un contexto core, con modelo de negocio de en
 
 Community se clasifica como contexto supporting, con modelo de engagement y evolución custom built. Su propósito es permitir que los usuarios interactúen dentro de comunidades en las que comparten logros, eventos y metas comunitarias, y gestiona comunidades, publicaciones, eventos y metas. Recibe de administradores y padres los comandos de inscripción a comunidades, eventos y metas, la reacción a publicaciones, y la creación, edición y eliminación de comunidades, eventos y metas. También recibe de Quests el evento Reto completado y de Gamification el evento Logro obtenido por usuario, y atiende consultas como buscar comunidades, listar eventos y logros, y mostrar eventos en el mapa mediante la API de Leaflet. Hacia Gamification envía el evento Participación comunitaria registrada y hacia Users la consulta Consultar familia usuario. Sus reglas indican, por ejemplo, que solo los padres pueden crear una comunidad, que un usuario puede inscribirse como máximo a tres metas comunitarias a la vez y que un niño no puede inscribirse a un evento por su cuenta.
 
-**Figura 41**
+**Figura 42**
 
 *Bounded Context Canvas del contexto Community.*
 
@@ -4855,7 +4855,7 @@ Community se clasifica como contexto supporting, con modelo de engagement y evol
 
 Gamification se clasifica como contexto supporting, con modelo de engagement y evolución custom built. Su propósito es reconocer la participación y la constancia de los usuarios mediante ecopoints, experiencia, recompensas, rachas y logros, y proporcionar los datos para consultar rankings y compartir logros de forma voluntaria. Recibe de niños y padres los comandos de consulta de rankings (local, global, de amigos y de familias), de filtrado de logros y de compartir o no compartir un logro. De Quests recibe los eventos de quest, quest colaborativa y plan familiar completados, de Monetization los eventos Multiplicador comprado, Protector adquirido y Racha protegida, y de Community el evento Participación comunitaria registrada. Envía los eventos Logro obtenido por usuario, Recompensa brindada al usuario, Logro vinculado al usuario, Nuevo puntaje registrado y Posiciones de ranking actualizadas, y hacia Monetization el evento Racha en riesgo. Entre sus reglas, las recompensas se otorgan una sola vez por ejecución y beneficiario, el primer reto diario válido incrementa la racha una vez por día, los multiplicadores solo aumentan la experiencia y compartir un logro es voluntario.
 
-**Figura 42**
+**Figura 43**
 
 *Bounded Context Canvas del contexto Gamification.*
 
@@ -4865,7 +4865,7 @@ Gamification se clasifica como contexto supporting, con modelo de engagement y e
 
 Monetization se clasifica como contexto supporting, con modelos de engagement y de monetización, y evolución custom built. Su propósito es permitir el acceso a la tienda para consultar y adquirir cosméticos, avatares, multiplicadores y protectores utilizando gemas, así como comprar paquetes de gemas con distintos métodos de pago, consultar el saldo y administrar los productos obtenidos. Recibe de niños y padres los comandos de navegación y compra en la tienda, la selección del método de pago (tarjeta de crédito o débito, Yape o PayPal) y los datos necesarios para pagar. De Gamification recibe el evento Racha en riesgo y del proveedor de pago los eventos Pago aprobado, Pago pendiente y Pago rechazado. Envía a Gamification los eventos Multiplicador comprado, Protector adquirido y Racha protegida, a Users los eventos Avatar comprado, Cosmético comprado y Cosmético equipado, al proveedor de pago los comandos Crear pago, Procesar pago y Cancelar pago, y al usuario los eventos Compra completada, Compra rechazada y Gemas acreditadas. Sus reglas establecen, entre otras, que una compra solo se completa si el usuario tiene suficientes gemas, que los protectores solo pueden adquirirse con una racha activa y que las gemas se agregan a la billetera únicamente tras la confirmación del proveedor de pago.
 
-**Figura 43**
+**Figura 44**
 
 *Bounded Context Canvas del contexto Monetization.*
 
@@ -4875,7 +4875,7 @@ Monetization se clasifica como contexto supporting, con modelos de engagement y 
 
 Users se clasifica como contexto supporting, con modelo de engagement y evolución custom built. Su propósito es permitir que los usuarios administren su información personal, perfil, familia y amistades, y configuren sus preferencias de idioma, tema y notificaciones. Recibe de niños y padres los comandos para visualizar, editar y compartir el perfil, establecer un compromiso, administrar amistades y cambiar los ajustes de cuenta y preferencias. Del padre recibe los comandos para crear una familia, agregar o eliminar integrantes, actualizar roles y editar el nombre de la familia, y de Quests recibe la consulta Validar relación. Envía a Quests el evento Relación entre usuarios eliminada, a Monetization la consulta Consultar cosmético equipado y a los usuarios los eventos Perfil actualizado, Solicitud de amistad enviada, Compromiso actualizado, Idioma actualizado, Tema actualizado y Familia registrada, entre otros. Sus reglas indican que un usuario puede tener hasta 100 amigos, que solo los mayores de 18 años pueden crear un grupo familiar, que una familia tiene un máximo de 5 miembros y que, al eliminar a un amigo, este es expulsado de las quests colaborativas en las que participaban juntos.
 
-**Figura 44**
+**Figura 45**
 
 *Bounded Context Canvas del contexto Users.*
 
@@ -4885,7 +4885,7 @@ Users se clasifica como contexto supporting, con modelo de engagement y evoluci�
 
 Learning se clasifica como contexto supporting, con modelo de engagement y evolución custom built. Su propósito es permitir que niños y padres accedan a materiales educativos sobre el medio ambiente, utilicen filtros de búsqueda, guarden contenidos como favoritos y descarguen materiales para consultarlos sin conexión. Recibe de los usuarios los comandos para abrir la pestaña “Aprende más”, seleccionar filtros y materiales, solicitar y gestionar descargas, y agregar o eliminar favoritos, además de las consultas de catálogo, detalle y favoritos. Responde con los resultados de esas consultas y con los eventos Material descargado, Favorito agregado y Favorito eliminado. El canvas no registra colaboradores de otros bounded contexts. Entre sus reglas, se permite el acceso sin conexión a los materiales descargados, se evita duplicar favoritos y solo se muestran los materiales publicados y activos.
 
-**Figura 45**
+**Figura 46**
 
 *Bounded Context Canvas del contexto Learning.*
 
@@ -4895,7 +4895,7 @@ Learning se clasifica como contexto supporting, con modelo de engagement y evolu
 
 IAM (Identity and Access) se clasifica como contexto supporting y generic, con modelo de negocio de compliance y evolución custom built, y su rol de dominio es gateway context. Su propósito es gestionar la identidad digital y el acceso seguro a EcoMind, registrando credenciales, autenticando usuarios, emitiendo y validando tokens de acceso y recuperando contraseñas. Recibe de los usuarios los comandos Registrarse, Iniciar sesión, Verificar email, Cerrar sesión y los de recuperación de contraseña, además de la consulta Obtener usuario actual. Envía a un servicio de correo los comandos Enviar correo de verificación y Enviar correo de recuperación de cuenta, y a Users el comando Crear perfil. Sus reglas establecen que una cuenta solo puede tener un correo asociado, que la cuenta no se crea hasta verificar el correo y que las verificaciones expiran a los 20 minutos.
 
-**Figura 46**
+**Figura 47**
 
 *Bounded Context Canvas del contexto Identity and Access.*
 
@@ -4903,19 +4903,20 @@ IAM (Identity and Access) se clasifica como contexto supporting y generic, con m
 
 ### 2.5.2. Context Mapping
 
-Esta sección documenta la elaboración del Context Map, que representa las relaciones estructurales entre los siete bounded contexts. El equipo revisó la información recolectada en los Bounded Context Canvases y, antes de fijar el mapa, evaluó explícitamente varias alternativas mediante las preguntas propias de la técnica: si convenía trasladar algún capability a otro contexto, si convenía fusionar dos contextos que comparten un mismo propósito de negocio, si duplicar una funcionalidad permitiría romper una dependencia innecesaria, y si hacía falta reducir el acoplamiento entre `Quests` y `Gamification` mediante un servicio compartido.
+El Context Map representa las relaciones entre los siete bounded contexts de EcoMind. A partir de los Bounded Context Canvases, el equipo evaluó la distribución de responsabilidades, la posible fusión de contextos y las dependencias entre módulos.
 
-De esa discusión surgieron cuatro decisiones:
-- La primera fue no trasladar el cálculo de racha y ecopoints a `Users` pese a que ambos valores se muestran en el perfil del usuario, porque la racha depende de políticas de motivación que cambian con frecuencia y a un ritmo propio (protectores que la preservan, multiplicadores que alteran la experiencia obtenida, umbrales de recompensa), mientras que `Users` representa la identidad social del usuario, un dominio mucho más estable. Si esas reglas vivieran en `Users`, cada ajuste al sistema de motivación obligaría a tocar el mismo contexto que gestiona perfiles, familias y amistades, mezclando dos razones de cambio que no tienen nada que ver entre sí.
+Se tomaron cuatro decisiones:
 
-- La segunda fue no fusionar `Gamification` con `Community` a pesar de que ambos giran en torno al reconocimiento de logros. `Gamification` reconoce el desempeño individual y continuo del usuario (rachas, ecopoints, rankings), mientras que `Community` gestiona el reconocimiento social y puntual dentro de un grupo (publicaciones, eventos, metas colectivas). Fusionarlos habría obligado a que una regla tan distinta como "cuántos días consecutivos cuenta una racha" viviera en el mismo lugar que "cuántos participantes se necesitan para cerrar una meta comunitaria".
+- Mantener el cálculo de rachas y ecopoints en `Gamification`. Aunque estos datos se muestran en el perfil, sus reglas dependen de las recompensas, los multiplicadores y los protectores. `Users` conserva la gestión de perfiles, familias y amistades.
 
-- La tercera fue que `Quests` no llame de forma síncrona a `Gamification` al completar una misión, sino que publique el hecho mediante eventos (`QuestCompletedIntegrationEvent`, entre otros) y deje que cada interesado reaccione por su cuenta. Completar un reto y ser recompensado por completarlo son dos preocupaciones distintas: si Quests tuviera que esperar la confirmación de Gamification para cerrar una misión, el estudiante podría quedarse sin ver su reto marcado como cumplido solo porque el cálculo de puntos tardó o falló.
+- Mantener separados `Gamification` y `Community`. El primero administra rachas, ecopoints y rankings; el segundo gestiona publicaciones, eventos y metas comunitarias.
 
-- La cuarta fue reducir el shared kernel al mínimo deliberado: únicamente los identificadores `UserId` (equivalente al `AccountId` emitido por IAM) y `FamilyId`, sin que ningún contexto comparta lógica ni estructura además de esos identificadores opacos, bajo el criterio de que un shared kernel grande es un bounded context que no se llegó a dibujar.
+- Comunicar la finalización de retos mediante eventos como `QuestCompletedIntegrationEvent`. Así, `Quests` registra la finalización y `Gamification` procesa la recompensa sin que el cierre del reto dependa de una respuesta síncrona.
+
+- Limitar el shared kernel a los identificadores `UserId` (equivalente al `AccountId` emitido por IAM) y `FamilyId`. Cada contexto mantiene sus propios modelos y reglas de negocio.
 
 
-**Figura 47**
+**Figura 48**
 
 *Context Map de EcoMind.*
 
@@ -4955,7 +4956,7 @@ En esta sección se presenta el Context Diagram de EcoMind, elaborado con C4 Mod
 
 Los usuarios de EcoMind son el estudiante y el padre de familia, quienes acceden a la plataforma ya registrados, y el visitante, que llega primero al Landing Page antes de crear una cuenta. EcoMind se comunica con cinco sistemas externos: Azure Communication Services Email, que envía la verificación de cuenta y la recuperación de contraseña; las pasarelas de pago con tarjeta, Yape y PayPal, utilizadas para las compras dentro de Monetization; y OpenStreetMap, que proporciona los tiles para mostrar eventos comunitarios cercanos a la ubicación del usuario.
 
-**Figura 48**
+**Figura 49**
 
 *Diagrama C4 de contexto de EcoMind, elaborado con Structurizr DSL.*
 
@@ -4967,7 +4968,7 @@ En esta sección se presenta el Container Diagram de EcoMind, el cual muestra lo
 
 La solución está compuesta por cinco contenedores: EcoMind Android Application, desarrollada en Kotlin; EcoMind Flutter Application, desarrollada con Flutter y Dart; el Landing Page, un sitio web estático informativo que redirige al visitante hacia el registro de cuenta; el Backend API; y EcoMind Database. El Backend API, desarrollado en Java con Spring Boot, es un único contenedor que expone el servicio RESTful y organiza la lógica del dominio en los módulos IAM, Users, Learning, Quests, Community, Gamification y Monetization, que corresponden a los bounded contexts definidos en la sección 2.5.1 y se despliegan como una sola unidad. Los datos de todos los módulos se almacenan en EcoMind Database, una base de datos PostgreSQL a la que el Backend API accede mediante JDBC. Las aplicaciones Android y Flutter consumen el Backend API por HTTPS con mensajes JSON y token Bearer JWT. El Backend API envía correo mediante Azure Communication Services Email y conserva las relaciones con las pasarelas de pago con tarjeta, Yape y PayPal; OpenStreetMap proporciona los tiles del mapa utilizados por la aplicación móvil.
 
-**Figura 49**
+**Figura 50**
 
 *Diagrama C4 de contenedores de EcoMind, elaborado con Structurizr DSL.*
 
@@ -4981,7 +4982,7 @@ EcoMind Android Application y EcoMind Flutter Application se ejecutan en los dis
 
 El diagrama representa los containers propios de EcoMind y los servicios Azure utilizados para operarlos. Las pasarelas de pago se describen en el diagrama de contenedores como servicios externos.
 
-**Figura 50**
+**Figura 51**
 
 *Diagrama C4 de despliegue de EcoMind, elaborado con Structurizr DSL.*
 
@@ -5163,17 +5164,17 @@ Esta capa implementa la persistencia, la seguridad y las integraciones técnicas
 
 #### 2.6.1.5. Bounded Context Software Architecture Component Level Diagrams
 
-Los diagramas de componentes de IAM se presentan en dos vistas: la aplicación Android y el módulo IAM del Backend API. La Figura 51 muestra la vista móvil. La interfaz IAM UI reúne las pantallas de registro, verificación, inicio de sesión y recuperación de contraseña, y delega sus acciones en los IAM ViewModels. Estos invocan los IAM Use Cases, que se apoyan en el IAM Repository. El repositorio coordina el IAM Remote Data Source, que consume los endpoints REST del Backend API e incorpora el JWT en las solicitudes protegidas, y el Session Data Store, que conserva el access token en el almacenamiento privado de la aplicación y lo elimina al cerrar sesión.
+Los diagramas de componentes de IAM se presentan en dos vistas: la aplicación Android y el módulo IAM del Backend API. La Figura 52 muestra la vista móvil. La interfaz IAM UI reúne las pantallas de registro, verificación, inicio de sesión y recuperación de contraseña, y delega sus acciones en los IAM ViewModels. Estos invocan los IAM Use Cases, que se apoyan en el IAM Repository. El repositorio coordina el IAM Remote Data Source, que consume los endpoints REST del Backend API e incorpora el JWT en las solicitudes protegidas, y el Session Data Store, que conserva el access token en el almacenamiento privado de la aplicación y lo elimina al cerrar sesión.
 
-La Figura 52 muestra el módulo IAM dentro del Backend API, consumido por Android y Flutter. Authentication & JWT Security valida las solicitudes protegidas. Los REST Controllers invocan los Application Services, que aplican el Domain Model y persisten cuentas, credenciales y tokens mediante los Persistence Adapters en PostgreSQL. El Email Service Adapter utiliza Azure Communication Services Email para la verificación y recuperación de cuentas. Users Context Client solicita la creación del perfil mediante comunicación interna síncrona con Users.
+La Figura 53 muestra el módulo IAM dentro del Backend API, consumido por Android y Flutter. Authentication & JWT Security valida las solicitudes protegidas. Los REST Controllers invocan los Application Services, que aplican el Domain Model y persisten cuentas, credenciales y tokens mediante los Persistence Adapters en PostgreSQL. El Email Service Adapter utiliza Azure Communication Services Email para la verificación y recuperación de cuentas. Users Context Client solicita la creación del perfil mediante comunicación interna síncrona con Users.
 
-**Figura 51**
+**Figura 52**
 
 *Diagrama C4 de componentes de la aplicación Android para el bounded context IAM, elaborado con Structurizr DSL.*
 
 ![C4I](assets/img/figures/ComponentsIAM1.png)
 
-**Figura 52**
+**Figura 53**
 
 *Diagrama C4 de componentes de la API del bounded context IAM, elaborado con Structurizr DSL.*
 
@@ -5187,7 +5188,7 @@ Los diagramas de código describen el modelo de dominio y su estructura de persi
 
 El diagrama de clases del Domain Layer representa los aggregates, entities y value objects que protegen el ciclo de vida de las cuentas y sus credenciales. Incluye el registro pendiente, la verificación del correo, la cuenta, la autenticación y los tokens de recuperación.
 
-**Figura 53**
+**Figura 54**
 
 *Diagrama de clases de la capa de dominio del bounded context IAM, elaborado con PlantUML.*
 
@@ -5197,7 +5198,7 @@ El diagrama de clases del Domain Layer representa los aggregates, entities y val
 
 El diagrama de base de datos presenta las estructuras de persistencia necesarias para las cuentas, las credenciales, los registros pendientes y los tokens de recuperación. Su diseño conserva únicamente hashes de contraseñas y tokens sensibles, registra sus fechas de expiración y consumo, y garantiza la unicidad del correo normalizado.
 
-**Figura 54**
+**Figura 55**
 
 *Diagrama de diseño de la base de datos del bounded context IAM, elaborado con ERD Editor.*
 
@@ -5389,17 +5390,17 @@ Esta capa implementará la persistencia, el punto de recepción de la integraci�
 | `Monetization` | Proporciona el cosmético equipado y el balance de gemas que se muestran en el perfil. |
 #### 2.6.2.5. Bounded Context Software Architecture Component Level Diagrams
 
-Los componentes de Users se distribuyen entre la aplicación Android y el módulo Users del Backend API. La Figura 55 corresponde a la vista móvil: Users UI muestra las pantallas de perfil, familia, amistades y cosméticos, y los Users ViewModels exponen estados inmutables a partir de las intenciones de la interfaz. Los Users Use Cases coordinan las operaciones y trabajan con los contratos del Users Repository Implementation, que usa los Users Data Mappers para transformar los DTO de red en modelos de dominio. Los datos remotos se obtienen mediante el Users Remote Data Source, que consume la API de Users con el Bearer JWT.
+Los componentes de Users se distribuyen entre la aplicación Android y el módulo Users del Backend API. La Figura 56 corresponde a la vista móvil: Users UI muestra las pantallas de perfil, familia, amistades y cosméticos, y los Users ViewModels exponen estados inmutables a partir de las intenciones de la interfaz. Los Users Use Cases coordinan las operaciones y trabajan con los contratos del Users Repository Implementation, que usa los Users Data Mappers para transformar los DTO de red en modelos de dominio. Los datos remotos se obtienen mediante el Users Remote Data Source, que consume la API de Users con el Bearer JWT.
 
-La Figura 56 muestra el módulo Users dentro del Backend API. Tras el Bearer Authorization Filter, los Users REST Controllers reciben las solicitudes y las convierten en commands y queries mediante los Users Assemblers & Resources. Los Users Application Services aplican las reglas del Users Domain Model y persisten perfiles, familias y amistades con los Users Persistence Adapters. El IAM Context Listener recibe el command CreateProfile enviado por IAM, y los Users REST Controllers consultan el progreso del usuario a través del Gamification Context Facade. Los demás módulos acceden a los datos de Users mediante el Users Context Facade: Quests con su Users Service Client, Community con su Community Actor Gateway y Gamification con sus Context Service Clients.
+La Figura 57 muestra el módulo Users dentro del Backend API. Tras el Bearer Authorization Filter, los Users REST Controllers reciben las solicitudes y las convierten en commands y queries mediante los Users Assemblers & Resources. Los Users Application Services aplican las reglas del Users Domain Model y persisten perfiles, familias y amistades con los Users Persistence Adapters. El IAM Context Listener recibe el command CreateProfile enviado por IAM, y los Users REST Controllers consultan el progreso del usuario a través del Gamification Context Facade. Los demás módulos acceden a los datos de Users mediante el Users Context Facade: Quests con su Users Service Client, Community con su Community Actor Gateway y Gamification con sus Context Service Clients.
 
-**Figura 55**
+**Figura 56**
 
 *Diagrama C4 de componentes de la aplicación Android para el bounded context Users, elaborado con Structurizr DSL.*
 
 ![C4II](assets/img/figures/UsersAndroidComponents.png)
 
-**Figura 56**
+**Figura 57**
 
 *Diagrama C4 de componentes de la API del bounded context Users, elaborado con Structurizr DSL.*
 
@@ -5413,7 +5414,7 @@ Los diagramas de código presentan el modelo de dominio de Users y su estructura
 
 El siguiente diagrama presenta las clases del Domain Layer de Users y las relaciones entre ellas. Incluye el perfil del usuario, sus preferencias de notificación, el grupo familiar con sus integrantes y la relación de amistad entre dos usuarios. También se representan los Command Services y Query Services que orquestan cada operación, así como las políticas de dominio (`FriendshipPolicy` y `FamilyMembershipPolicy`) que protegen la consistencia de las amistades y las familias.
 
-**Figura 57**
+**Figura 58**
 
 *Diagrama de clases de la capa de dominio del bounded context Users.*
 
@@ -5423,7 +5424,7 @@ El siguiente diagrama presenta las clases del Domain Layer de Users y las relaci
 
 El presente diagrama representa el modelo de base de datos del bounded context Users. La tabla `familia` representa al grupo familiar como raíz independiente, con su nombre y el compromiso declarado al crearse, mientras que `miembros_familia` registra a cada integrante con su `rol_familia` y referencia a la familia mediante clave foránea. Se persiste además el perfil del usuario en `perfiles_usuario` con su racha, ecopuntos, saldo de gemas y preferencias de notificación, y las relaciones de amistad en `amistades`, restringidas mediante una restricción `CHECK` para evitar solicitudes dirigidas al propio usuario y una restricción de unicidad para evitar relaciones duplicadas, conforme a `FriendshipPolicy`. El identificador `usuario_id` corresponde al `AccountId` emitido por IAM y se conserva como referencia simple, sin clave foránea entre bounded contexts, para mantener la independencia de Users respecto a IAM.
 
-**Figura 58**
+**Figura 59**
 
 *Diagrama de diseño de la base de datos del bounded context Users.*
 
@@ -5688,11 +5689,11 @@ La Infrastructure Layer implementa los contratos técnicos de Learning. Contiene
 
 #### 2.6.3.5. Bounded Context Software Architecture Component Level Diagrams
 
-Los diagramas de Learning muestran la aplicación Android y el módulo Learning del Backend API. La Figura 59 presenta la vista móvil. Learning UI se alcanza desde la navegación de Quests, mediante la opción “Aprende más”, y desde el perfil de Users, para consultar los favoritos. La interfaz muestra el catálogo, el detalle, los favoritos y las descargas, y se comunica con los Learning ViewModels, que invocan los Learning Use Cases. Estos coordinan el catálogo, la búsqueda, los favoritos, las reseñas y las descargas mediante el Learning Repository Implementation. El repositorio solicita las descargas sin conexión al Material Download Manager, basado en WorkManager, y transforma los datos con los Learning Data Mappers hacia el Learning Remote Data Source, que consume los endpoints de Learning con el Bearer JWT, y hacia el Learning Cache, implementado con Room, que guarda el catálogo, los favoritos y los metadatos de descargas.
+Los diagramas de Learning muestran la aplicación Android y el módulo Learning del Backend API. La Figura 60 presenta la vista móvil. Learning UI se alcanza desde la navegación de Quests, mediante la opción “Aprende más”, y desde el perfil de Users, para consultar los favoritos. La interfaz muestra el catálogo, el detalle, los favoritos y las descargas, y se comunica con los Learning ViewModels, que invocan los Learning Use Cases. Estos coordinan el catálogo, la búsqueda, los favoritos, las reseñas y las descargas mediante el Learning Repository Implementation. El repositorio solicita las descargas sin conexión al Material Download Manager, basado en WorkManager, y transforma los datos con los Learning Data Mappers hacia el Learning Remote Data Source, que consume los endpoints de Learning con el Bearer JWT, y hacia el Learning Cache, implementado con Room, que guarda el catálogo, los favoritos y los metadatos de descargas.
 
-La Figura 60 muestra el módulo Learning dentro del Backend API. El Bearer Authorization Filter valida el token de acceso antes de reenviar la solicitud a los Learning REST Controllers, que reciben el identificador del usuario autenticado y exponen los endpoints de materiales, favoritos, reseñas y descargas. Estos despachan commands y queries a los Learning Application Services, que aplican las reglas del Learning Domain Model y persisten los datos mediante los Learning Persistence Adapters en EcoMind Database. Cuando se solicita un material disponible, los servicios recurren al Material Content Delivery, que consulta los metadatos y la referencia del archivo registrado y devuelve el archivo o el enlace correspondiente.
+La Figura 61 muestra el módulo Learning dentro del Backend API. El Bearer Authorization Filter valida el token de acceso antes de reenviar la solicitud a los Learning REST Controllers, que reciben el identificador del usuario autenticado y exponen los endpoints de materiales, favoritos, reseñas y descargas. Estos despachan commands y queries a los Learning Application Services, que aplican las reglas del Learning Domain Model y persisten los datos mediante los Learning Persistence Adapters en EcoMind Database. Cuando se solicita un material disponible, los servicios recurren al Material Content Delivery, que consulta los metadatos y la referencia del archivo registrado y devuelve el archivo o el enlace correspondiente.
 
-**Figura 59**
+**Figura 60**
 
 *Diagrama C4 de componentes de la aplicación Android para el bounded context Learning, elaborado con Structurizr DSL.*
 
@@ -5700,7 +5701,7 @@ La Figura 60 muestra el módulo Learning dentro del Backend API. El Bearer Autho
   <img src="assets/img/figures/LearningAndroidComponents.png" alt="Diagrama C4 de Learning" width="500">
 </div>
 
-**Figura 60**
+**Figura 61**
 
 *Diagrama C4 de componentes de la API del bounded context Learning, elaborado con Structurizr DSL.*
 
@@ -5717,7 +5718,7 @@ Los diagramas de código presentan las clases de dominio de **Learning** y el di
 
 El diagrama de clases presenta los principales elementos del dominio de Learning y las relaciones entre ellos. Incluye los materiales educativos, sus categorías, favoritos, valoraciones y registros de descarga. También representa las operaciones necesarias para consultar y filtrar materiales, obtener sus detalles, descargarlos y administrar los materiales favoritos de cada usuario.
 
-**Figura 61**
+**Figura 62**
 
 *Diagrama de clases de la capa de dominio del bounded context Learning.*
 
@@ -5727,7 +5728,7 @@ El diagrama de clases presenta los principales elementos del dominio de Learning
 
 El diagrama de base de datos presenta la estructura de persistencia utilizada por el bounded context de Learning. Incluye las tablas `material_categories`, `educational_materials`, `material_favorites`, `material_reviews` y `material_downloads`, así como sus claves y relaciones.
 
-**Figura 62**
+**Figura 63**
 
 *Diagrama de diseño de la base de datos del bounded context Learning.*
 
@@ -6010,17 +6011,17 @@ La aplicación móvil presenta los casos de uso coordinados por el backend.
 
 #### 2.6.4.5. Bounded Context Software Architecture Component Level Diagrams
 
-Los diagramas de Quests presentan la aplicación Android y el módulo Quests del Backend API. En la Figura 63, Quests UI muestra el catálogo, el detalle, el progreso, los minijuegos y las misiones colaborativas. Sus acciones llegan a los Quests ViewModels y de ahí a los Quests Use Cases, que coordinan el descubrimiento, la inscripción, el progreso y la finalización de misiones. El Quests Repository Implementation usa los Quest Data Mappers para transformar los datos y combina el Quests Remote Data Source, que consume los endpoints REST, con el Quests Local Cache, implementado con Room, que conserva las misiones activas y el progreso necesarios para el uso móvil.
+Los diagramas de Quests presentan la aplicación Android y el módulo Quests del Backend API. En la Figura 64, Quests UI muestra el catálogo, el detalle, el progreso, los minijuegos y las misiones colaborativas. Sus acciones llegan a los Quests ViewModels y de ahí a los Quests Use Cases, que coordinan el descubrimiento, la inscripción, el progreso y la finalización de misiones. El Quests Repository Implementation usa los Quest Data Mappers para transformar los datos y combina el Quests Remote Data Source, que consume los endpoints REST, con el Quests Local Cache, implementado con Room, que conserva las misiones activas y el progreso necesarios para el uso móvil.
 
-La Figura 64 muestra el módulo Quests dentro del Backend API. Los Quests REST Controllers reciben las solicitudes ya autenticadas por el Bearer Authorization Filter y despachan commands y queries a los Quests Application Services. Estos aplican las reglas del Quests Domain Model, persisten los datos con los Quests Persistence Adapters y validan usuarios, amistades y familias mediante el Users Service Client, que consulta el Users Context Facade. El Daily Quest Lifecycle Service genera las misiones diarias y expira las ejecuciones anteriores. Cuando una misión, un minijuego, una sesión colaborativa o un plan familiar finaliza, los Quests Event Handlers procesan el resultado y el Quest Event Publisher publica el evento de integración, que recibe el Gamification Event Handlers. Gamification, a su vez, consulta las recompensas base y los intentos mediante el Quests Context Facade.
+La Figura 65 muestra el módulo Quests dentro del Backend API. Los Quests REST Controllers reciben las solicitudes ya autenticadas por el Bearer Authorization Filter y despachan commands y queries a los Quests Application Services. Estos aplican las reglas del Quests Domain Model, persisten los datos con los Quests Persistence Adapters y validan usuarios, amistades y familias mediante el Users Service Client, que consulta el Users Context Facade. El Daily Quest Lifecycle Service genera las misiones diarias y expira las ejecuciones anteriores. Cuando una misión, un minijuego, una sesión colaborativa o un plan familiar finaliza, los Quests Event Handlers procesan el resultado y el Quest Event Publisher publica el evento de integración, que recibe el Gamification Event Handlers. Gamification, a su vez, consulta las recompensas base y los intentos mediante el Quests Context Facade.
 
-**Figura 63**
+**Figura 64**
 
 *Diagrama C4 de componentes de la aplicación Android para el bounded context Quests, elaborado con Structurizr DSL.*
 
 ![C4Q](assets/img/figures/c4Quest2.png)
 
-**Figura 64**
+**Figura 65**
 
 *Diagrama C4 de componentes de la API del bounded context Quests, elaborado con Structurizr DSL.*
 
@@ -6032,7 +6033,7 @@ Los diagramas permiten identificar sus principales elementos de dominio, las rel
 ##### 2.6.4.6.1. Bounded Context Domain Layer Class Diagrams
 El siguiente diagrama muestra las clases que conforman el Domain Layer de Quests, organizadas según sus principales capacidades. Se incluyen aggregates, entities, value objects y enumeraciones responsables de representar el catálogo de misiones, el progreso de los usuarios, los minijuegos, las misiones colaborativas y los planes familiares.
 
-**Figura 65**
+**Figura 66**
 
 *Diagrama de clases de la capa de dominio del bounded context Quests, elaborado con PlantUML.*
 
@@ -6040,7 +6041,7 @@ El siguiente diagrama muestra las clases que conforman el Domain Layer de Quests
 ##### 2.6.4.6.2. Bounded Context Database Design Diagram
 El presente diagrama representa el modelo de base de datos del bounded context **Quests** de EcoMind. Este contexto gestiona la definición y ejecución de retos, actividades, minijuegos, retos colaborativos y planes familiares, además de registrar el progreso de los usuarios. Las relaciones internas se representan mediante claves foráneas, mientras que los identificadores pertenecientes a otros bounded contexts, como usuarios y familias, se conservan como referencias externas para mantener la independencia entre contextos.
 
-**Figura 66**
+**Figura 67**
 
 *Diagrama de diseño de la base de datos del bounded context Quests.*
 
@@ -6328,11 +6329,11 @@ La aplicación móvil consume los casos de uso del backend sin duplicar sus regl
 
 #### 2.6.5.5. Bounded Context Software Architecture Component Level Diagrams
 
-Los diagramas de Community se dividen en la aplicación Android y el módulo Community del Backend API. La Figura 67 muestra la vista móvil. Community UI presenta las comunidades, las publicaciones, los eventos, las inscripciones, los chats y las metas comunitarias, y entrega las acciones a los Community ViewModels. Estos invocan los Community Use Cases, que coordinan la búsqueda y la participación. El Community Repository Implementation transforma los datos con los Community Data Mappers y los obtiene del Community Remote Data Source, que consume los endpoints REST de Community, o del Community Local Cache, implementado con Room, que almacena comunidades, publicaciones, eventos y progreso de metas.
+Los diagramas de Community se dividen en la aplicación Android y el módulo Community del Backend API. La Figura 68 muestra la vista móvil. Community UI presenta las comunidades, las publicaciones, los eventos, las inscripciones, los chats y las metas comunitarias, y entrega las acciones a los Community ViewModels. Estos invocan los Community Use Cases, que coordinan la búsqueda y la participación. El Community Repository Implementation transforma los datos con los Community Data Mappers y los obtiene del Community Remote Data Source, que consume los endpoints REST de Community, o del Community Local Cache, implementado con Room, que almacena comunidades, publicaciones, eventos y progreso de metas.
 
-La Figura 68 muestra el módulo Community dentro del Backend API. Los Community REST Controllers reciben las solicitudes autenticadas y las despachan a los Community Application Services, que coordinan los permisos, las inscripciones, la publicación de logros y el progreso de metas, aplican el Community Domain Model y persisten los datos con los Community Persistence Adapters. Para validar usuarios, familias y roles, los servicios usan el Community Actor Gateway, que consulta el Users Context Facade. El Community Event Publisher publica los eventos de meta comunitaria completada, evento completado y publicación creada, que recibe el Gamification Event Handlers. Gamification utiliza el Community Context Facade para verificar la membresía y el acceso para compartir, y para entregar los avisos de logro que se publican en las comunidades.
+La Figura 69 muestra el módulo Community dentro del Backend API. Los Community REST Controllers reciben las solicitudes autenticadas y las despachan a los Community Application Services, que coordinan los permisos, las inscripciones, la publicación de logros y el progreso de metas, aplican el Community Domain Model y persisten los datos con los Community Persistence Adapters. Para validar usuarios, familias y roles, los servicios usan el Community Actor Gateway, que consulta el Users Context Facade. El Community Event Publisher publica los eventos de meta comunitaria completada, evento completado y publicación creada, que recibe el Gamification Event Handlers. Gamification utiliza el Community Context Facade para verificar la membresía y el acceso para compartir, y para entregar los avisos de logro que se publican en las comunidades.
 
-**Figura 67**
+**Figura 68**
 
 *Diagrama C4 de componentes de la aplicación Android para el bounded context Community, elaborado con Structurizr DSL.*
 
@@ -6340,7 +6341,7 @@ La Figura 68 muestra el módulo Community dentro del Backend API. Los Community 
   <img src="assets/img/figures/c4Community1.png" alt="Diagrama C4 de Community" width="550">
 </div>
 
-**Figura 68**
+**Figura 69**
 
 *Diagrama C4 de componentes de la API del bounded context Community, elaborado con Structurizr DSL.*
 
@@ -6356,7 +6357,7 @@ En esta sección elaboramos los diagramas de código que detallan la implementac
 
 El diagrama incluye aggregates, entities, value objects, enumeraciones, eventos de dominio y contratos de repositorio, junto con sus atributos, métodos, visibilidad, relaciones, direcciones y multiplicidades. También representa el procesamiento de los retos completados recibidos desde "Quests" y la publicación de la finalización de metas comunitarias hacia "Gamification".
 
-**Figura 69**
+**Figura 70**
 
 *Diagrama de clases del contexto Community.*
 
@@ -6366,7 +6367,7 @@ El diagrama incluye aggregates, entities, value objects, enumeraciones, eventos 
 
 El diseño de la base de datos organiza por separado las comunidades, sus miembros, publicaciones, reacciones, eventos, inscripciones, reportes, chats temporales y metas comunitarias, ya que cada funcionalidad posee atributos y reglas de negocio propias. Además, mantiene como referencias externas los usuarios, familias y retos pertenecientes a otros bounded contexts.
 
-**Figura 70**
+**Figura 71**
 
 *Diagrama de base de datos del contexto Community.*
 
@@ -6659,17 +6660,17 @@ La aplicación móvil consulta progreso, logros y rankings, y permite compartir 
 
 #### 2.6.6.5. Bounded Context Software Architecture Component Level Diagrams
 
-Los diagramas de Gamification muestran la aplicación Android y el módulo Gamification del Backend API. En la Figura 71, Gamification UI presenta rankings, medallas, progreso y la opción de compartir. Los ViewModels invocan los use cases y gestionan sus estados. Los repositorios remotos consumen la API y convierten sus respuestas en modelos de dominio. Ranking Calculator ordena las transacciones del periodo, y Users Context Facade identifica la familia del usuario para el ranking familiar.
+Los diagramas de Gamification muestran la aplicación Android y el módulo Gamification del Backend API. En la Figura 72, Gamification UI presenta rankings, medallas, progreso y la opción de compartir. Los ViewModels invocan los use cases y gestionan sus estados. Los repositorios remotos consumen la API y convierten sus respuestas en modelos de dominio. Ranking Calculator ordena las transacciones del periodo, y Users Context Facade identifica la familia del usuario para el ranking familiar.
 
-La Figura 72 muestra el módulo Gamification dentro del Backend API. Los Gamification REST Controllers exponen progreso, logros, rankings y solicitudes de compartir, y despachan commands y queries a los Gamification Application Services. Estos aplican el Gamification Domain Model y persisten los datos con los Gamification Persistence Adapters. Los Gamification Event Handlers reciben los eventos publicados por el Quest Event Publisher, el Community Event Publisher y el Monetization Event Publisher, y el Daily Streak Lifecycle Service evalúa el cierre diario de las rachas activas. Los Context Service Clients consultan los facades de Users, Quests, Community y Monetization. El Gamification Event Publisher entrega las recompensas, los avisos de logro y las solicitudes de protección y publicación a Community y Monetization, y guarda los mensajes pendientes en EcoMind Database mediante un Transactional Outbox. Los Users REST Controllers consultan el progreso del usuario a través del Gamification Context Facade.
+La Figura 73 muestra el módulo Gamification dentro del Backend API. Los Gamification REST Controllers exponen progreso, logros, rankings y solicitudes de compartir, y despachan commands y queries a los Gamification Application Services. Estos aplican el Gamification Domain Model y persisten los datos con los Gamification Persistence Adapters. Los Gamification Event Handlers reciben los eventos publicados por el Quest Event Publisher, el Community Event Publisher y el Monetization Event Publisher, y el Daily Streak Lifecycle Service evalúa el cierre diario de las rachas activas. Los Context Service Clients consultan los facades de Users, Quests, Community y Monetization. El Gamification Event Publisher entrega las recompensas, los avisos de logro y las solicitudes de protección y publicación a Community y Monetization, y guarda los mensajes pendientes en EcoMind Database mediante un Transactional Outbox. Los Users REST Controllers consultan el progreso del usuario a través del Gamification Context Facade.
 
-**Figura 71**
+**Figura 72**
 
 *Diagrama C4 de componentes de la aplicación Android para el bounded context Gamification, elaborado con Structurizr DSL.*
 
 ![C4 de componentes Android de Gamification](assets/img/figures/c4GamificationMobile.png)
 
-**Figura 72**
+**Figura 73**
 
 *Diagrama C4 de componentes de la API del bounded context Gamification, elaborado con Structurizr DSL.*
 
@@ -6681,7 +6682,7 @@ Los diagramas presentan los elementos del dominio de Gamification, sus relacione
 ##### 2.6.6.6.1. Bounded Context Domain Layer Class Diagrams
 El siguiente diagrama muestra los aggregates, value objects y enumeraciones del Domain Layer de Gamification. Representa el progreso individual y familiar, los otorgamientos de recompensas y logros, y las solicitudes de protección de racha y de compartir logros.
 
-**Figura 73**
+**Figura 74**
 
 *Diagrama de clases del bounded context Gamification, elaborado con PlantUML.*
 
@@ -6690,7 +6691,7 @@ El siguiente diagrama muestra los aggregates, value objects y enumeraciones del 
 ##### 2.6.6.6.2. Bounded Context Database Design Diagram
 El diagrama presenta las tablas de negocio del progreso individual y familiar, las recompensas, los logros y las solicitudes de compartir y proteger rachas. Las concesiones de logros se relacionan con su definición y con el progreso individual o familiar; cada concesión tiene un único destinatario. Los identificadores de usuarios, familias y comunidades de otros contextos se conservan como referencias externas.
 
-**Figura 74**
+**Figura 75**
 
 *Diagrama de diseño de la base de datos del bounded context Gamification.*
 
@@ -6991,11 +6992,11 @@ Las solicitudes protegidas llegan con un JWT emitido previamente por IAM. El fil
 
 #### 2.6.7.5. Bounded Context Software Architecture Component Level Diagrams
 
-Los diagramas de Monetization presentan la aplicación Android y el módulo Monetization del Backend API. En la Figura 75, Store UI muestra los cosméticos, los multiplicadores, los protectores, los paquetes de gemas y el saldo de la billetera. Los Monetization ViewModels reciben las intenciones de la interfaz y exponen estados inmutables, y los Monetization Use Cases coordinan el catálogo, las compras, el inventario y el pago. El Monetization Repository Implementation usa los Monetization Data Mappers para transformar los datos del Monetization Remote Data Source, que consume los endpoints de Monetization con el Bearer JWT, y del Catalog Cache, implementado con Room, que guarda una copia de solo lectura de los catálogos y de la billetera para el uso sin conexión.
+Los diagramas de Monetization presentan la aplicación Android y el módulo Monetization del Backend API. En la Figura 76, Store UI muestra los cosméticos, los multiplicadores, los protectores, los paquetes de gemas y el saldo de la billetera. Los Monetization ViewModels reciben las intenciones de la interfaz y exponen estados inmutables, y los Monetization Use Cases coordinan el catálogo, las compras, el inventario y el pago. El Monetization Repository Implementation usa los Monetization Data Mappers para transformar los datos del Monetization Remote Data Source, que consume los endpoints de Monetization con el Bearer JWT, y del Catalog Cache, implementado con Room, que guarda una copia de solo lectura de los catálogos y de la billetera para el uso sin conexión.
 
-La Figura 76 muestra el módulo Monetization dentro del Backend API. Los Monetization REST Controllers exponen los endpoints de tienda, cosméticos, multiplicadores, protectores de racha, inventario, billetera y compras de gemas, y los despachan a los Monetization Application Services. Estos aplican el Monetization Domain Model, persisten los datos con los Monetization Persistence Adapters y consultan o actualizan el saldo de gemas del perfil mediante el User Gem Balance Gateway, que opera sobre los Users Persistence Adapters. Los Payment Adapters integran los proveedores de pago: Culqi, para pagos con tarjeta y Yape, y PayPal. Gamification consulta el multiplicador de experiencia activo y solicita el abono de gemas, la entrega de cosméticos y la protección de racha mediante el Monetization Context Facade, y recibe el resultado a través del Monetization Event Publisher, que publica los eventos StreakProtected o StreakProtectionUnavailable.
+La Figura 77 muestra el módulo Monetization dentro del Backend API. Los Monetization REST Controllers exponen los endpoints de tienda, cosméticos, multiplicadores, protectores de racha, inventario, billetera y compras de gemas, y los despachan a los Monetization Application Services. Estos aplican el Monetization Domain Model, persisten los datos con los Monetization Persistence Adapters y consultan o actualizan el saldo de gemas del perfil mediante el User Gem Balance Gateway, que opera sobre los Users Persistence Adapters. Los Payment Adapters integran los proveedores de pago: Culqi, para pagos con tarjeta y Yape, y PayPal. Gamification consulta el multiplicador de experiencia activo y solicita el abono de gemas, la entrega de cosméticos y la protección de racha mediante el Monetization Context Facade, y recibe el resultado a través del Monetization Event Publisher, que publica los eventos StreakProtected o StreakProtectionUnavailable.
 
-**Figura 75**
+**Figura 76**
 
 *Diagrama C4 de componentes de la aplicación Android para el bounded context Monetization, elaborado con Structurizr DSL.*
 
@@ -7003,7 +7004,7 @@ La Figura 76 muestra el módulo Monetization dentro del Backend API. Los Monetiz
   <img src="assets/img/figures/ComponentsMonet.png" alt="Diagrama C4 de Monetization" width="350">
 </div>
 
-**Figura 76**
+**Figura 77**
 
 *Diagrama C4 de componentes de la API del bounded context Monetization, elaborado con Structurizr DSL.*
 
@@ -7017,7 +7018,7 @@ Los diagramas de código presentan las clases de dominio de Monetization y el di
 
 El diagrama de clases presenta los principales elementos del dominio de Monetization y las relaciones entre ellos. Incluye la tienda, la billetera de gemas, las compras, los inventarios y los distintos productos disponibles, como cosméticos, multiplicadores, protectores y paquetes de gemas. También representa las operaciones necesarias para consultar productos, verificar el saldo, realizar compras y administrar los artículos adquiridos por el usuario.
 
-**Figura 77**
+**Figura 78**
 
 *Diagrama de clases de la capa de dominio del bounded context Monetization.*
 
@@ -7027,7 +7028,7 @@ El diagrama de clases presenta los principales elementos del dominio de Monetiza
 
 El diseño de la base de datos organiza por separado los cosméticos, multiplicadores, protectores y paquetes de gemas, ya que cada tipo de producto posee características propias.
 
-**Figura 78**
+**Figura 79**
 
 *Diagrama de diseño de la base de datos del bounded context Monetization.*
 
@@ -7090,7 +7091,7 @@ Los iconos siguen un estilo outline redondeado, coherente con la identidad orgá
 
  
    
- *Figura 79 ( General Style Guidelines )*
+ *Figura 80 ( General Style Guidelines )*
 ![Foto](assets/img/figures/style.png)
 
 ### 3.1.2. Information Architecture
@@ -7421,14 +7422,13 @@ La combinación de la barra inferior, la barra superior, las pestañas, los cont
 
 ### 3.1.3. Landing Page UI Design
 
-Esta sección presenta el diseño UX/UI de la Landing Page de EcoMind, desarrollada como el principal punto de contacto entre la solución y sus potenciales usuarios. Su propósito es comunicar de manera clara la propuesta de valor, explicar las principales funcionalidades de la plataforma y orientar a estudiantes y padres de familia hacia el registro o acceso a la aplicación.
-El proceso de diseño comprende la elaboración del wireframe y del mock-up de alta fidelidad. El wireframe define la estructura, jerarquía y distribución inicial de los contenidos, mientras que el mock-up incorpora la identidad visual definitiva de EcoMind mediante colores, tipografías, iconos, ilustraciones y componentes gráficos.
+La Landing Page presenta EcoMind, explica sus funciones y orienta a estudiantes y padres hacia el acceso a la aplicación. Su diseño se desarrolló primero en wireframes para distribuir el contenido y luego en mock-ups con los colores, las tipografías y las ilustraciones del producto.
 
 #### 3.1.3.1. Landing Page Wireframe
 
 Los wireframes de la Landing Page de EcoMind representan la estructura inicial de las pantallas antes de incorporar colores, imágenes finales y elementos gráficos de marca. Su propósito fue organizar la jerarquía de la información, definir la ubicación de los componentes y validar que el recorrido del visitante fuera claro. En todas las vistas se mantiene una barra de navegación superior con acceso a las preguntas frecuentes, la guía para padres, la comunidad, el selector de idioma y la descarga de la aplicación.
 
-**Figura 80**
+**Figura 81**
 
 *Wireframe de la página de inicio de la Landing Page.*
 
@@ -7436,7 +7436,7 @@ Los wireframes de la Landing Page de EcoMind representan la estructura inicial d
 
 La página de inicio introduce la propuesta de valor de EcoMind y organiza el acceso a sus beneficios principales, la información de la startup y las llamadas a la acción dirigidas a nuevos usuarios.
 
-**Figura 81**
+**Figura 82**
 
 *Wireframe de preguntas frecuentes.*
 
@@ -7444,7 +7444,7 @@ La página de inicio introduce la propuesta de valor de EcoMind y organiza el ac
 
 La sección de preguntas frecuentes utiliza componentes desplegables para presentar respuestas sobre la conexión a Internet, la administración de la cuenta, las actividades, los puntos, las recompensas y la participación familiar sin saturar la pantalla.
 
-**Figura 82**
+**Figura 83**
 
 *Wireframe de la guía para padres.*
 
@@ -7452,7 +7452,7 @@ La sección de preguntas frecuentes utiliza componentes desplegables para presen
 
 La guía para padres reúne información sobre el acompañamiento familiar, los recursos educativos y recomendaciones para incorporar hábitos sostenibles en el hogar. Su estructura combina contenido informativo, tarjetas y una sección destacada de consejos.
 
-**Figura 83**
+**Figura 84**
 
 *Wireframe de la comunidad de EcoMind.*
 
@@ -7464,7 +7464,7 @@ La sección de comunidad presenta indicadores generales, beneficios de la partic
 
 Los mock-ups de la Landing Page desarrollan visualmente los wireframes mediante la identidad gráfica de EcoMind. Se incorporan el logotipo, la paleta de verdes, fotografías, ilustraciones, iconos y una jerarquía tipográfica consistente. Estos elementos refuerzan el enfoque ambiental del producto y permiten visualizar con mayor precisión la experiencia final del visitante en una interfaz web.
 
-**Figura 84**
+**Figura 85**
 
 *Mock-up de la página de inicio de la Landing Page.*
 
@@ -7472,7 +7472,7 @@ Los mock-ups de la Landing Page desarrollan visualmente los wireframes mediante 
 
 El inicio utiliza una imagen ambiental y una llamada a la acción para comunicar de manera inmediata la propuesta de EcoMind. Las secciones posteriores explican sus beneficios, misión, visión e identidad como startup educativa.
 
-**Figura 85**
+**Figura 86**
 
 *Mock-up de preguntas frecuentes.*
 
@@ -7480,7 +7480,7 @@ El inicio utiliza una imagen ambiental y una llamada a la acción para comunicar
 
 La versión visual de preguntas frecuentes mantiene el formato desplegable e incorpora los colores y componentes definitivos. La separación entre preguntas favorece la lectura y permite que el visitante ubique rápidamente la información que necesita.
 
-**Figura 86**
+**Figura 87**
 
 *Mock-up de la guía para padres.*
 
@@ -7488,7 +7488,7 @@ La versión visual de preguntas frecuentes mantiene el formato desplegable e inc
 
 La guía para padres combina contenido educativo con fotografías e iconos para explicar los beneficios del acompañamiento familiar. Además, diferencia los recursos disponibles y presenta recomendaciones prácticas para reforzar hábitos sostenibles en casa.
 
-**Figura 87**
+**Figura 88**
 
 *Mock-up de la comunidad de EcoMind.*
 
@@ -7498,15 +7498,14 @@ El mock-up de comunidad utiliza indicadores, testimonios, ilustraciones y un map
 
 ### 3.1.4. Mobile Applications UX/UI Design
 
-Esta sección presenta el proceso de diseño UX/UI de la aplicación móvil EcoMind, desarrollado a partir de las necesidades identificadas en los segmentos de estudiantes de primaria y padres de familia. Su propósito es definir una experiencia clara, accesible y motivadora que permita aprender sobre sostenibilidad, completar retos ambientales, consultar el progreso individual y familiar, participar en actividades comunitarias y acceder a los elementos de gamificación.
-El diseño comprende la elaboración de wireframes, wireflows, mock-ups y User Flow Diagrams. Los wireframes representan la estructura inicial de las pantallas; los wireflows muestran la navegación entre ellas; los mock-ups incorporan la identidad visual definitiva; y los User Flow Diagrams describen los recorridos necesarios para completar los principales objetivos dentro de la aplicación.
+El diseño móvil parte de las necesidades de estudiantes de primaria y padres de familia. Incluye las pantallas de retos, aprendizaje, progreso, familia, comunidad y tienda. Los wireframes definen su estructura; los wireflows muestran las conexiones entre pantallas; los mock-ups incorporan el estilo visual; y los User Flow Diagrams describen las acciones necesarias para completar cada tarea.
 
 #### 3.1.4.1. Mobile Applications Wireframes
 
 Los wireframes de la aplicación móvil EcoMind representan una primera aproximación a la estructura, distribución y navegación de su interfaz. Para su elaboración se priorizó la claridad de la información, la consistencia visual y el acceso directo a las funciones principales: autenticación, perfil, retos, aprendizaje, ranking, comunidad, tienda y configuración.
 La aplicación emplea una barra de navegación inferior que permite cambiar rápidamente entre los módulos principales. Asimismo, las pantallas presentan encabezados, tarjetas, botones, formularios y listas con una organización uniforme. Esta estructura reduce la carga cognitiva y permite que tanto los menores como sus padres comprendan fácilmente las acciones disponibles.
 
-**Figura 88**
+**Figura 89**
 
 *Wireframe de inicio de sesión.*
 
@@ -7516,7 +7515,7 @@ La aplicación emplea una barra de navegación inferior que permite cambiar ráp
 
 Esta pantalla permite ingresar a EcoMind mediante las credenciales del usuario y ofrece acceso al registro de una cuenta nueva.
 
-**Figura 89**
+**Figura 90**
 
 *Wireframe de registro.*
 
@@ -7526,7 +7525,7 @@ Esta pantalla permite ingresar a EcoMind mediante las credenciales del usuario y
 
 Esta pantalla organiza los datos necesarios para crear una cuenta, aceptar los términos y acceder posteriormente a la aplicación.
 
-**Figura 90**
+**Figura 91**
 
 *Wireframe de selección de retos.*
 
@@ -7536,7 +7535,7 @@ Esta pantalla organiza los datos necesarios para crear una cuenta, aceptar los t
 
 Esta pantalla permite explorar y seleccionar retos ambientales mediante opciones visuales de fácil reconocimiento.
 
-**Figura 91**
+**Figura 92**
 
 *Wireframe del detalle de un reto.*
 
@@ -7546,7 +7545,7 @@ Esta pantalla permite explorar y seleccionar retos ambientales mediante opciones
 
 El detalle del reto muestra sus objetivos, recompensas, progreso y la acción principal para completar la actividad.
 
-**Figura 92**
+**Figura 93**
 
 *Wireframe de perfil.*
 
@@ -7556,7 +7555,7 @@ El detalle del reto muestra sus objetivos, recompensas, progreso y la acción pr
 
 El perfil centraliza los datos del usuario, sus estadísticas, progreso, compromisos y opciones de administración.
 
-**Figura 93**
+**Figura 94**
 
 *Wireframe de comunidad.*
 
@@ -7570,7 +7569,7 @@ El perfil centraliza los datos del usuario, sus estadísticas, progreso, comprom
 
 La pantalla permite consultar publicaciones, eventos y actividades compartidas por la comunidad.
 
-**Figura 94**
+**Figura 95**
 
 *Wireframe de tienda.*
 
@@ -7582,7 +7581,7 @@ La tienda organiza los productos en tarjetas con su imagen, nombre, precio y acc
 
 
 
-**Figura 95**
+**Figura 96**
 
 *Wireframe de aprendizaje.*
 
@@ -7590,7 +7589,7 @@ La tienda organiza los productos en tarjetas con su imagen, nombre, precio y acc
 
 La sección presenta recursos educativos mediante tarjetas, categorías, búsqueda y opciones para descargar o guardar contenido.
 
-**Figura 96**
+**Figura 97**
 
 *Wireframe de ranking.*
 
@@ -7600,7 +7599,7 @@ La sección presenta recursos educativos mediante tarjetas, categorías, búsque
 
 La pantalla muestra la clasificación de los usuarios y destaca la posición personal según la categoría seleccionada.
 
-**Figura 97**
+**Figura 98**
 
 *Wireframe de ajustes.*
 
@@ -7611,7 +7610,7 @@ La pantalla muestra la clasificación de los usuarios y destaca la posición per
 La sección reúne las opciones de cuenta, preferencias y configuración en bloques simples y fáciles de identificar.
 
 
-**Figura 98**
+**Figura 99**
 
 *Wireframes de inicio y retos.*
 
@@ -7621,7 +7620,7 @@ La sección reúne las opciones de cuenta, preferencias y configuración en bloq
 
 El conjunto presenta el acceso inicial y las distintas etapas para explorar, iniciar y completar retos ambientales.
 
-**Figura 99**
+**Figura 100**
 
 *Wireframes de tienda y aprendizaje.*
 
@@ -7631,7 +7630,7 @@ El conjunto presenta el acceso inicial y las distintas etapas para explorar, ini
 
 El conjunto muestra la consulta y compra de productos, junto con la búsqueda y visualización de recursos educativos.
 
-**Figura 100**
+**Figura 101**
 
 *Wireframes de perfil.*
 
@@ -7642,7 +7641,7 @@ El conjunto muestra la consulta y compra de productos, junto con la búsqueda y 
 El conjunto presenta la consulta y edición del perfil, las estadísticas, los logros y las diversas acciones que puedes hacer en perfil.
 
 
-**Figura 101**
+**Figura 102**
 
 *Wireframes de comunidad.*
 
@@ -7652,7 +7651,7 @@ El conjunto presenta la consulta y edición del perfil, las estadísticas, los l
 
 El conjunto presenta publicaciones, eventos, grupos, logros, búsquedas y mensajes disponibles en la comunidad.
 
-**Figura 102**
+**Figura 103**
 
 *Wireframes de ranking, notificaciones y ajustes.*
 
@@ -7666,7 +7665,7 @@ El conjunto reúne la clasificación de usuarios, el centro de notificaciones y 
 
 Los wireflows de la aplicación móvil relacionan las pantallas de baja fidelidad con las acciones que realiza el usuario. Las flechas representan las transiciones entre vistas y permiten comprobar la continuidad de tareas como registrarse, iniciar un reto, consultar el progreso, comprar productos, revisar el ranking, participar en la comunidad y administrar el perfil. La organización por bounded context facilita reconocer la responsabilidad funcional de cada recorrido.
 
-**Figura 103**
+**Figura 104**
 
 *Wireflow general de la aplicación móvil EcoMind.*
 
@@ -7676,7 +7675,7 @@ Los wireflows de la aplicación móvil relacionan las pantallas de baja fidelida
 
 El wireflow general integra los recorridos principales de IAM, Quests, Learning, Monetization, Gamification, Community y Users. Este diagrama permite observar cómo la pantalla principal y la barra de navegación inferior conectan los diferentes módulos de la aplicación.
 
-**Figura 104**
+**Figura 105**
 
 *Wireflow de IAM, notificaciones y ajustes.*
 
@@ -7686,7 +7685,7 @@ El wireflow general integra los recorridos principales de IAM, Quests, Learning,
 
 El flujo de IAM comprende la presentación inicial, el registro, la confirmación del correo y el inicio de sesión hasta llegar al menú principal. Los flujos de notificaciones y ajustes permiten revisar avisos, modificar preferencias, seleccionar el idioma y acceder a las opciones de ayuda y soporte.
 
-**Figura 105**
+**Figura 106**
 
 *Wireflow de retos y progreso.*
 
@@ -7696,7 +7695,7 @@ El flujo de IAM comprende la presentación inicial, el registro, la confirmació
 
 Este flujo muestra la selección de una categoría, la búsqueda y filtrado de retos, la consulta del detalle y la ejecución de actividades. También representa el inicio, seguimiento y finalización del reto, junto con el acceso al progreso y la posibilidad de invitar amigos a una actividad colaborativa.
 
-**Figura 106**
+**Figura 107**
 
 *Wireflow de monetización, gamificación y aprendizaje.*
 
@@ -7706,7 +7705,7 @@ Este flujo muestra la selección de una categoría, la búsqueda y filtrado de r
 
 En Monetization se representan la compra y gestión de cosméticos, el inventario, los multiplicadores, los protectores de racha y los paquetes de gemas. Gamification presenta la navegación entre los diferentes rankings, mientras que Learning permite buscar, filtrar y consultar recursos educativos.
 
-**Figura 107**
+**Figura 108**
 
 *Wireflow de comunidad.*
 
@@ -7716,7 +7715,7 @@ En Monetization se representan la compra y gestión de cosméticos, el inventari
 
 El flujo de Community conecta las vistas de premios, eventos y noticias. Además, representa las acciones para crear un evento, consultar sus detalles, unirse de manera individual o familiar y acceder posteriormente al espacio de comunicación del evento.
 
-**Figura 108**
+**Figura 109**
 
 *Wireflow de perfil, amigos y familia.*
 
@@ -7732,7 +7731,7 @@ El wireflow de perfil comprende la consulta de estadísticas, compromisos, favor
 
 Los mock-ups de la aplicación móvil EcoMind representan la propuesta visual de alta fidelidad elaborada a partir de los wireframes. En estas pantallas se aplican la paleta de colores, las tipografías, los iconos, las ilustraciones y los componentes definitivos. La interfaz conserva una barra superior con los indicadores del usuario y una barra de navegación inferior que facilita el acceso a los módulos principales.
 
-**Figura 109**
+**Figura 110**
 
 *Mock-up de inicio de sesión.*
 
@@ -7742,7 +7741,7 @@ Los mock-ups de la aplicación móvil EcoMind representan la propuesta visual de
 
 La pantalla permite que el usuario ingrese sus credenciales y acceda a la aplicación. También ofrece una ruta directa al registro para quienes todavía no poseen una cuenta.
 
-**Figura 110**
+**Figura 111**
 
 *Mock-up de registro.*
 
@@ -7752,7 +7751,7 @@ La pantalla permite que el usuario ingrese sus credenciales y acceda a la aplica
 
 El registro reúne los datos necesarios para crear una cuenta, aceptar los términos y continuar con la verificación del correo electrónico.
 
-**Figura 111**
+**Figura 112**
 
 *Mock-up del menú principal de retos.*
 
@@ -7762,7 +7761,7 @@ El registro reúne los datos necesarios para crear una cuenta, aceptar los térm
 
 El menú principal presenta las categorías de actividades mediante botones visuales diferenciados por color. Desde esta pantalla se puede explorar el contenido ambiental o ingresar al módulo de aprendizaje.
 
-**Figura 112**
+**Figura 113**
 
 *Mock-up de ejecución de un reto.*
 
@@ -7772,7 +7771,7 @@ El menú principal presenta las categorías de actividades mediante botones visu
 
 La pantalla del reto muestra su categoría, duración, recompensa y tipo. Las actividades se marcan conforme son realizadas y la barra de progreso comunica el avance antes de finalizar el reto.
 
-**Figura 113**
+**Figura 114**
 
 *Mock-up del perfil del usuario.*
 
@@ -7782,7 +7781,7 @@ La pantalla del reto muestra su categoría, duración, recompensa y tipo. Las ac
 
 El perfil centraliza la identidad del usuario, su racha, EcoPoints, gemas, compromiso ambiental, medallas y accesos a las secciones de amigos y familia.
 
-**Figura 114**
+**Figura 115**
 
 *Mock-up de comunidad.*
 
@@ -7792,7 +7791,7 @@ El perfil centraliza la identidad del usuario, su racha, EcoPoints, gemas, compr
 
 La pantalla de comunidad presenta la meta compartida, su progreso y las pestañas de premios, eventos y noticias. También permite buscar, crear y unirse a eventos ambientales.
 
-**Figura 115**
+**Figura 116**
 
 *Mock-up de tienda.*
 
@@ -7802,7 +7801,7 @@ La pantalla de comunidad presenta la meta compartida, su progreso y las pestaña
 
 La tienda organiza avatares y cosméticos, multiplicadores, protectores y paquetes de gemas. Los estados visuales permiten distinguir los productos disponibles, adquiridos y equipados.
 
-**Figura 116**
+**Figura 117**
 
 *Mock-up de aprendizaje.*
 
@@ -7812,7 +7811,7 @@ La tienda organiza avatares y cosméticos, multiplicadores, protectores y paquet
 
 El módulo de aprendizaje presenta recursos educativos en tarjetas con su imagen, tipo, categoría, descripción y duración, además de acciones para descargar o guardar el contenido.
 
-**Figura 117**
+**Figura 118**
 
 *Mock-up de ranking.*
 
@@ -7822,7 +7821,7 @@ El módulo de aprendizaje presenta recursos educativos en tarjetas con su imagen
 
 El ranking muestra la posición del usuario y permite comparar EcoPoints en ámbitos local, global, de amigos y de familias, utilizando periodos diarios, semanales, mensuales o históricos.
 
-**Figura 118**
+**Figura 119**
 
 *Mock-up de ajustes.*
 
@@ -7834,7 +7833,7 @@ La pantalla de ajustes agrupa la información de la cuenta, las preferencias de 
 
 Los siguientes conjuntos reúnen las variantes y estados complementarios de cada módulo, como pantallas vacías, errores de carga, confirmaciones, filtros, formularios y acciones secundarias.
 
-**Figura 119**
+**Figura 120**
 
 *Conjunto de mock-ups de retos.*
 
@@ -7844,7 +7843,7 @@ Los siguientes conjuntos reúnen las variantes y estados complementarios de cada
 
 El conjunto incluye autenticación, categorías, búsqueda, filtros, planificación, progreso y ejecución de retos individuales y colaborativos.
 
-**Figura 120**
+**Figura 121**
 
 *Conjunto de mock-ups de tienda y aprendizaje.*
 
@@ -7854,7 +7853,7 @@ El conjunto incluye autenticación, categorías, búsqueda, filtros, planificaci
 
 Estas pantallas muestran las variantes de compra, inventario, multiplicadores, paquetes de gemas, búsqueda de recursos, aplicación de filtros y consulta del detalle educativo.
 
-**Figura 121**
+**Figura 122**
 
 *Conjunto de mock-ups de comunidad.*
 
@@ -7864,7 +7863,7 @@ Estas pantallas muestran las variantes de compra, inventario, multiplicadores, p
 
 El conjunto presenta las distintas vistas de premios, eventos y noticias, además de los procesos para crear comunidades y eventos, seleccionar participantes y confirmar la inscripción.
 
-**Figura 122**
+**Figura 123**
 
 *Conjunto de mock-ups de perfil.*
 
@@ -7874,7 +7873,7 @@ El conjunto presenta las distintas vistas de premios, eventos y noticias, ademá
 
 Estas pantallas desarrollan la edición del perfil, los compromisos, favoritos, amistades, invitaciones, creación y administración familiar, progreso de integrantes e informes semanales.
 
-**Figura 123**
+**Figura 124**
 
 *Conjunto de mock-ups de ranking, notificaciones y ajustes.*
 
@@ -7889,7 +7888,7 @@ El conjunto reúne las variantes del ranking, los estados de la bandeja de notif
 
 Los User Flow Diagrams muestran los recorridos previstos para que los usuarios alcancen objetivos específicos dentro de EcoMind. A diferencia de los wireflows, estos diagramas utilizan los mock-ups de alta fidelidad y destacan mediante flechas las acciones y transiciones entre pantallas.
 
-**Figura 124**
+**Figura 125**
 
 *User Flow de autenticación e identidad.*
 
@@ -7899,7 +7898,7 @@ Los User Flow Diagrams muestran los recorridos previstos para que los usuarios a
 
 El flujo de IAM contempla dos recorridos. Un usuario con una cuenta existente ingresa sus credenciales, y accede al menú principal. Un usuario nuevo selecciona la opción de registro, completa sus datos, acepta los términos y continúa con la verificación de la cuenta.
 
-**Figura 125**
+**Figura 126**
 
 *User Flow de retos.*
 
@@ -7909,7 +7908,7 @@ El flujo de IAM contempla dos recorridos. Un usuario con una cuenta existente in
 
 El flujo de Quests comienza en el panel principal con la selección de una categoría. El estudiante puede revisar su progreso o buscar una miniactividad mediante filtros. Al abrirla, consulta sus instrucciones y recompensas, inicia el reto, completa cada paso y confirma su finalización para recibir EcoPoints. Si el reto es colaborativo, selecciona la opción de invitar amigos, revisa la lista de participantes, administra el grupo e inicia la actividad en conjunto. Este diagrama cubre los flujos de validación “Miniactividades y retos” y “Desafío entre compañeros”.
 
-**Figura 126**
+**Figura 127**
 
 *User Flow de perfil, familia y seguimiento del progreso.*
 
@@ -7919,7 +7918,7 @@ El flujo de Quests comienza en el panel principal con la selección de una categ
 
 Después de completar un reto, el estudiante accede a su perfil para comprobar la actualización de la racha, los EcoPoints, las medallas y el progreso de sus actividades. También puede registrar un compromiso ambiental y consultar sus favoritos. En el recorrido para padres, el usuario abre la pestaña **Family**, revisa los integrantes, selecciona el perfil del hijo y consulta sus actividades completadas y pendientes. Este recorrido corresponde al flujo de validación “Familia y progreso”.
 
-**Figura 127**
+**Figura 128**
 
 *User Flow de aprendizaje.*
 
@@ -7929,7 +7928,7 @@ Después de completar un reto, el estudiante accede a su perfil para comprobar l
 
 El usuario accede a Learning desde el menú principal, revisa los recursos disponibles y abre el contenido seleccionado. Como recorrido alternativo, puede utilizar los filtros para limitar los resultados según el tipo, la categoría y otros criterios de búsqueda.
 
-**Figura 128**
+**Figura 129**
 
 *User Flow de tienda y monetización.*
 
@@ -7939,7 +7938,7 @@ El usuario accede a Learning desde el menú principal, revisa los recursos dispo
 
 Desde la tienda, el usuario selecciona la categoría de cosméticos, abre un producto y confirma la compra con gemas. Luego accede a **My Inventory** para equiparlo y comprobar el cambio en su avatar. El recorrido también permite revisar la descripción y duración de los multiplicadores o protectores antes de adquirirlos. En la sección de gemas, el usuario elige un paquete, selecciona el método de pago, revisa el resumen y confirma la operación. Para los estudiantes se valida la compra y personalización; para los padres se valida principalmente la comprensión y confianza que genera la economía virtual.
 
-**Figura 129**
+**Figura 130**
 
 *User Flow de ranking y gamificación.*
 
@@ -7949,7 +7948,7 @@ Desde la tienda, el usuario selecciona la categoría de cosméticos, abre un pro
 
 El flujo inicia en la barra de navegación inferior y conduce al ranking. Primero, el usuario identifica su posición resaltada; después puede cambiar entre las clasificaciones local, global, de amigos y de familias. Los filtros diario, semanal, mensual y acumulado permiten comparar los EcoPoints en distintos periodos. Para la validación se priorizan la posición propia, el ranking general y la clasificación semanal de la comunidad.
 
-**Figura 130**
+**Figura 131**
 
 *User Flow de comunidad.*
 
@@ -7959,7 +7958,7 @@ El flujo inicia en la barra de navegación inferior y conduce al ranking. Primer
 
 El recorrido de Community permite consultar la meta comunitaria y alternar entre premios, eventos y noticias. Desde la sección de eventos, el usuario puede buscar una actividad, revisar sus detalles y ubicación, crear un evento o solicitar una inscripción. La confirmación debe diferenciar claramente la participación individual de la familiar. Una vez inscrito, el usuario puede revisar el evento en **My events**, cancelarlo cuando sea necesario y acceder al espacio de comunicación. Este diagrama cubre “Comunidad y eventos” para estudiantes y “Actividad familiar en comunidad” para padres.
 
-**Figura 131**
+**Figura 132**
 
 *User Flow de notificaciones y ajustes.*
 
@@ -7973,11 +7972,9 @@ El usuario puede revisar sus notificaciones y marcar los avisos como leídos. De
 
 <div style="page-break-before: always;"></div>
 
-En el siguiente video se presenta el prototipo de EcoMind, compuesto por la Landing Page y la aplicación móvil. Primero, se realizará un recorrido por la Landing Page para explicar la propuesta de valor, las principales funcionalidades, los beneficios para estudiantes y familias, los planes disponibles, las preguntas frecuentes y las opciones para acceder a la aplicación.
-Posteriormente, se mostrarán los principales recorridos de la aplicación móvil, como el registro e inicio de sesión, la realización de retos ambientales, la participación en actividades colaborativas, el seguimiento del progreso personal y familiar, el acceso a contenidos educativos, el ranking, la comunidad, los eventos y la personalización mediante la tienda.
-Esta presentación tiene como finalidad demostrar cómo ambas interfaces trabajan de manera complementaria. La Landing Page permite conocer la solución y orienta al usuario antes de ingresar, mientras que la aplicación móvil ofrece las herramientas necesarias para aprender, participar y desarrollar hábitos sostenibles. Asimismo, el recorrido permite comprobar si la navegación, las instrucciones y las acciones disponibles son claras y coherentes con las necesidades de estudiantes y padres de familia.
+El video presenta el prototipo de la Landing Page y de la aplicación móvil. Comienza con las secciones informativas del sitio y continúa con el registro, los retos, el aprendizaje, el progreso, el ranking, la comunidad y la tienda. El recorrido muestra la navegación y las acciones previstas para estudiantes y padres de familia.
 
-**Figura 132**
+**Figura 133**
 
 *Video de navegación del prototipo de EcoMind.*
 
@@ -8388,7 +8385,7 @@ Aquí se documentan los acuerdos de planificación del Sprint 1, incluyendo su o
 
 #### 4.2.1.2. Aspect Leaders and Collaborators
 
-En esta sección se presentan los aspectos principales del Sprint 1 y la distribución de responsabilidades según las User Stories planteadas en el desarrollo del sprint. Entre ellas, la Landing Page informativa, los retos, aspectos de gamificación, rankings, la participación en comunidad, la personalización y compra de elementos virtuales, y la gestión de perfiles, familias y amigos. La tabla organiza estos aspectos por área del producto y presenta los roles de liderazgo y colaboración definidos para el Sprint.
+La tabla presenta los líderes (L) y colaboradores (C) de cada área del Sprint 1: Landing Page, retos, comunidad, monetización, perfil y gamificación.
 
 **Tabla 224**
 
@@ -8404,11 +8401,11 @@ En esta sección se presentan los aspectos principales del Sprint 1 y la distrib
 
 #### 4.2.1.3. Sprint Backlog 1
 
-En esta sección se presenta el Sprint Backlog correspondiente al Sprint 1 del proyecto, cuyo objetivo principal fue desarrollar las funcionalidades iniciales de EcoMind para promover la participación familiar en actividades ambientales. Durante este Sprint, el equipo trabajó en User Stories relacionadas con la landing page, los retos guiados, el sistema de puntos y rankings, los eventos comunitarios, la personalización de avatares, las gemas y los logros, además de endpoints para gestionar retos, perfiles, familias, comunidad y funciones de monetización. Asimismo, cada User Story y tarea técnica se desglosó en Work-Items/Tasks con sus respectivas descripciones, estimaciones, responsables y estados, facilitando la organización y el seguimiento del trabajo del equipo.
+El Sprint Backlog 1 reúne las tareas iniciales de la Landing Page, Android y Backend. Incluye retos, puntos, rankings, eventos, avatares, gemas, logros y gestión de perfiles y familias. Cada tarea indica su historia de usuario, descripción, estimación, responsable y estado.
 
 Link: https://trello.com/invite/b/6aab0c88ceb4dbbd587813e8/ATTI7a418a77844bbcbb6af417af4269d40dF11B3E7B/app-movil-ecomind
 
-**Figura 133**
+**Figura 134**
 
 *Organización del sprint 1 en Trello*
 
@@ -9187,9 +9184,9 @@ Durante el Sprint 1 se desarrollaron la landing page, los servicios REST y los f
 
 La ejecución de Android corresponde a `feature/gamification`, commit [5e26fe6](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Android/commit/5e26fe6ed67c9aa034c78c4c97badec589a88dad), que contiene los cambios de `develop` hasta [6db2af6](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Android/commit/6db2af6355fb1031b15c72724051367363939f3a). La integración se presenta en el [pull request #3](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Android/pull/3).
 
-El proyecto Android se trabaja en Android Studio. Su estructura organiza los bounded contexts en paquetes y separa las capas `application`, `domain`, `infrastructure` e `interfaces`. La Figura 134 muestra el módulo `app` y un caso de uso de Gamification.
+El proyecto Android se trabaja en Android Studio. Su estructura organiza los bounded contexts en paquetes y separa las capas `application`, `domain`, `infrastructure` e `interfaces`. La Figura 135 muestra el módulo `app` y un caso de uso de Gamification.
 
-**Figura 134**
+**Figura 135**
 
 *Proyecto EcoMind en Android Studio*
 
@@ -9197,9 +9194,9 @@ El proyecto Android se trabaja en Android Studio. Su estructura organiza los bou
 
 *Nota. Captura de Android Studio.*
 
-El Backend API se desarrolla en IntelliJ IDEA. La Figura 135 muestra el proyecto `EcoMind_Backend` en la rama `develop`, con las capas `application`, `domain`, `infrastructure` e `interfaces` del bounded context Gamification. En el editor, `GamificationContextFacade` expone la consulta `getUserProgress`, que delega en `GamificationQueryService` y devuelve un registro `Progress` con el identificador del usuario, sus ecopoints, la racha actual, la racha más larga y la fecha de última actividad.
+El Backend API se desarrolla en IntelliJ IDEA. La Figura 136 muestra el proyecto `EcoMind_Backend` en la rama `develop`, con las capas `application`, `domain`, `infrastructure` e `interfaces` del bounded context Gamification. En el editor, `GamificationContextFacade` expone la consulta `getUserProgress`, que delega en `GamificationQueryService` y devuelve un registro `Progress` con el identificador del usuario, sus ecopoints, la racha actual, la racha más larga y la fecha de última actividad.
 
-**Figura 135**
+**Figura 136**
 
 *Proyecto EcoMind Backend en IntelliJ IDEA*
 
@@ -9240,9 +9237,9 @@ Cucumber ejecutó 73 escenarios de aceptación dentro de un total de 515 pruebas
 
 Las pruebas instrumentadas incluyen el inicio de sesión por Retrofit, la consulta de retos, navegación, filtros, progreso y logros.
 
-La Figura 136 presenta la ejecución del pipeline en `main`. Los resultados se conservan en el [resumen de pruebas](assets/evidence/sprint-1/test-results.json) y en el [registro de Maven Surefire](assets/evidence/sprint-1/backend-tests.txt).
+La Figura 137 presenta la ejecución del pipeline en `main`. Los resultados se conservan en el [resumen de pruebas](assets/evidence/sprint-1/test-results.json) y en el [registro de Maven Surefire](assets/evidence/sprint-1/backend-tests.txt).
 
-**Figura 136**
+**Figura 137**
 
 *Ejecución de la suite del backend en IntelliJ IDEA*
 
@@ -9286,7 +9283,7 @@ El workflow ejecuta las pruebas con H2 y PostgreSQL 17, verifica la cobertura co
 
 La [ejecución 38068283300](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Backend/actions/runs/38068283300) de `main` completó satisfactoriamente las pruebas y la construcción de la imagen.
 
-**Figura 137**
+**Figura 138**
 
 *Verificaciones del backend y construcción de la imagen en GitHub Actions*
 
@@ -9299,7 +9296,7 @@ La [ejecución 38068283300](https://github.com/upc-pre-202620-13980-greenminds/E
 La aplicación se ejecutó en un emulador Android con API 37 y se conectó al Backend API mediante HTTP y autenticación JWT. El backend utilizó una base de datos PostgreSQL local y cuentas de prueba. La landing page se verificó desde su dirección pública.
 
 <div style="break-inside: avoid; page-break-inside: avoid;">
-  <p><strong>Figura 138</strong><br>
+  <p><strong>Figura 139</strong><br>
   <em>Landing page de EcoMind en ejecución</em></p>
   <p align="center">
 <a href="assets/img/figures/sprint-1/landing-home.png"><img src="assets/img/figures/sprint-1/landing-home.png" alt="Landing page de EcoMind en ejecución" width="620" height="431" style="height: auto; max-height: none; vertical-align: top;"></a>
@@ -9311,7 +9308,7 @@ La aplicación se ejecutó en un emulador Android con API 37 y se conectó al Ba
 El inicio de sesión permite acceder al catálogo de retos. Cada reto presenta su descripción, duración y ecopoints.
 
 <div style="break-inside: avoid; page-break-inside: avoid;">
-  <p><strong>Figura 139</strong><br>
+  <p><strong>Figura 140</strong><br>
   <em>Inicio de sesión y detalle de un reto</em></p>
   <p align="center">
 <a href="assets/img/figures/sprint-1/android-sign-in.png"><img src="assets/img/figures/sprint-1/android-sign-in.png" alt="Inicio de sesión y detalle de un reto" width="200" height="444" style="height: auto; max-height: none; vertical-align: top;"></a>
@@ -9324,7 +9321,7 @@ El inicio de sesión permite acceder al catálogo de retos. Cada reto presenta s
 Al completar la actividad, el usuario obtiene el resultado del reto y puede consultar su progreso. En la ejecución se registraron 10 ecopoints y el logro «First green step».
 
 <div style="break-inside: avoid; page-break-inside: avoid;">
-  <p><strong>Figura 140</strong><br>
+  <p><strong>Figura 141</strong><br>
   <em>Finalización del reto y consulta de progreso</em></p>
   <p align="center">
 <a href="assets/img/figures/sprint-1/android-quest-completed.png"><img src="assets/img/figures/sprint-1/android-quest-completed.png" alt="Finalización del reto y consulta de progreso" width="200" height="444" style="height: auto; max-height: none; vertical-align: top;"></a>
@@ -9335,7 +9332,7 @@ Al completar la actividad, el usuario obtiene el resultado del reto y puede cons
 *Nota. Captura de la aplicación Android en el emulador.*
 
 <div style="break-inside: avoid; page-break-inside: avoid;">
-  <p><strong>Figura 141</strong><br>
+  <p><strong>Figura 142</strong><br>
   <em>Medalla obtenida y ranking global semanal</em></p>
   <p align="center">
 <a href="assets/img/figures/sprint-1/android-achievement-earned.png"><img src="assets/img/figures/sprint-1/android-achievement-earned.png" alt="Medalla obtenida y ranking global semanal" width="200" height="444" style="height: auto; max-height: none; vertical-align: top;"></a>
@@ -9348,7 +9345,7 @@ Al completar la actividad, el usuario obtiene el resultado del reto y puede cons
 La navegación también permite consultar el grupo familiar y el catálogo de cosméticos.
 
 <div style="break-inside: avoid; page-break-inside: avoid;">
-  <p><strong>Figura 142</strong><br>
+  <p><strong>Figura 143</strong><br>
   <em>Grupo familiar y tienda de cosméticos</em></p>
   <p align="center">
 <a href="assets/img/figures/sprint-1/android-family.png"><img src="assets/img/figures/sprint-1/android-family.png" alt="Grupo familiar y tienda de cosméticos" width="200" height="444" style="height: auto; max-height: none; vertical-align: top;"></a>
@@ -9414,7 +9411,7 @@ Los endpoints protegidos reciben `Authorization: Bearer <token>`. La consulta de
 
 Las respuestas ilustradas corresponden a la ejecución registrada del commit `11556d0`. La consulta `GET /api/v1/quests/1` devuelve el reto publicado con `200 OK`; un identificador inexistente se documenta con `404 Not Found`. El [contrato OpenAPI](assets/evidence/sprint-1/openapi.json) y las [respuestas de ejecución](assets/evidence/sprint-1/api-responses.json) acompañan las capturas.
 
-**Figura 143**
+**Figura 144**
 
 *Documentación de los endpoints de Gamification en Swagger UI*
 
@@ -9424,7 +9421,7 @@ Las respuestas ilustradas corresponden a la ejecución registrada del commit `11
 
 *Nota. Captura de Swagger UI.*
 
-**Figura 144**
+**Figura 145**
 
 *Respuesta HTTP 200 del detalle de un reto*
 
@@ -9446,7 +9443,7 @@ El despliegue se realizará mediante GitHub Pages, una plataforma gratuita de Gi
 
 1. Verificar que la versión final del proyecto esté almacenada y actualizada en la rama main del repositorio.
 
-**Figura 145**
+**Figura 146**
 
 *Verificación que el repositorio este actualizado*
 
@@ -9454,7 +9451,7 @@ El despliegue se realizará mediante GitHub Pages, una plataforma gratuita de Gi
 
 2. Acceder al repositorio en GitHub y dirigirse a Settings -> Pages. 
 
-**Figura 146**
+**Figura 147**
 
 *Acceso a configuración "Pages"*
 
@@ -9462,7 +9459,7 @@ El despliegue se realizará mediante GitHub Pages, una plataforma gratuita de Gi
 
 3. En la sección Source, seleccionar la rama main y la carpeta raíz.
 
-**Figura 147**
+**Figura 148**
 
 *Selección de rama a desplegar*
 
@@ -9470,7 +9467,7 @@ El despliegue se realizará mediante GitHub Pages, una plataforma gratuita de Gi
 
 4. Guardar la configuración para que GitHub Pages genere automáticamente la página pública. 
 
-**Figura 148**
+**Figura 149**
 
 *Verificación de estado del despliegue*
 
@@ -9478,7 +9475,7 @@ El despliegue se realizará mediante GitHub Pages, una plataforma gratuita de Gi
 
 5. Una vez desplegado, el sitio estará disponible. 
 
-**Figura 149**
+**Figura 150**
 
 *Verificación del landing page desplegado*
 
@@ -9486,7 +9483,7 @@ El despliegue se realizará mediante GitHub Pages, una plataforma gratuita de Gi
 
 Cuando el proyecto esté en fase de mantenimiento, las actualizaciones se gestionarán mediante commits y merges hacia la rama main. Cada cambio publicado en esta rama generará automáticamente una nueva versión desplegada del sitio.
 
-**Figura 150**
+**Figura 151**
 
 *Versionamiento de despliegues de la landing page*
 
@@ -9500,7 +9497,7 @@ Base de datos — Aiven (Sprint 1):
 
 1. Acceder a aiven (Crear cuenta en caso no disponga de una)
 
-**Figura 151**
+**Figura 152**
 
 *Acceso a pestaña home de aiven*
 
@@ -9508,7 +9505,7 @@ Base de datos — Aiven (Sprint 1):
 
 2. Seleccionar opción "Create service"
 
-**Figura 152**
+**Figura 153**
 
 *Pestaña de creación de servicio en aiven*
 
@@ -9516,7 +9513,7 @@ Base de datos — Aiven (Sprint 1):
 
 3. Realizar la configuración de plan y nombre a usar
 
-**Figura 153**
+**Figura 154**
 
 *Pestaña de configuración de servicio en aiven*
 
@@ -9524,7 +9521,7 @@ Base de datos — Aiven (Sprint 1):
 
 4. Guardar configuración y esperar que se termine el despliegue
 
-**Figura 154**
+**Figura 155**
 
 *Base de datos desplegada*
 
@@ -9534,7 +9531,7 @@ Backend — Render (Sprint 1):
 
 1. Acceder a render (Crear cuenta en caso no disponga de una)
 
-**Figura 155**
+**Figura 156**
 
 *Acceder a Render*
 
@@ -9542,7 +9539,7 @@ Backend — Render (Sprint 1):
 
 2. Crear un proyecto
 
-**Figura 156**
+**Figura 157**
 
 *Crear proyecto en Render*
 
@@ -9550,7 +9547,7 @@ Backend — Render (Sprint 1):
 
 3. Seleccionar opción "Create new service"
 
-**Figura 157**
+**Figura 158**
 
 *Comenzar creación de servicio en Render*
 
@@ -9558,7 +9555,7 @@ Backend — Render (Sprint 1):
 
 4. Seleccionar opción "Web Services"
 
-**Figura 158**
+**Figura 159**
 
 *Comenzar creación de web service en Render*
 
@@ -9566,7 +9563,7 @@ Backend — Render (Sprint 1):
 
 5. Seleccionar repositorio de github que se va a desplegar
 
-**Figura 159**
+**Figura 160**
 
 *Seleccionar repositorio para despliegue del backend en Render*
 
@@ -9574,7 +9571,7 @@ Backend — Render (Sprint 1):
 
 6. Realizar configuración del web service, que incluya nombre, lenguaje, rama a desplegar, región, plan y variables de entorno
 
-**Figura 160**
+**Figura 161**
 
 *Configurar web service en Render*
 
@@ -9582,7 +9579,7 @@ Backend — Render (Sprint 1):
 
 7. Guardar y esperar que se termine el despliegue
 
-**Figura 161**
+**Figura 162**
 
 *Backend desplegado*
 
@@ -9591,7 +9588,7 @@ Backend — Render (Sprint 1):
 
 8. Verificación del despliegue del backend
 
-**Figura 162**
+**Figura 163**
 
 *Verificar despliegue del backend*
 
@@ -9602,17 +9599,17 @@ En el despliegue de Sprint 1, las solicitudes realizadas desde Swagger se reflej
 
 #### 4.2.1.9. Team Collaboration Insights during Sprint
 
-En esta sección se muestra los aportes de cada integrante en los repositorios respectivos de según el sprint, se muestra referente a la landing page, app android y backend
+Las siguientes capturas muestran las contribuciones del equipo a los repositorios de la Landing Page, Android y Backend durante el Sprint 1.
 
 **Sprint 1 - Landing page**
 
-**Figura 163**
+**Figura 164**
 
 *Evidencia de colaboración en el repositorio de la Landing Page durante el Sprint 1.*
 
 ![sprint1_Landing_page_evidence1](assets/img/figures/sprint1_Landing_page_evidence1.png)
 
-**Figura 164**
+**Figura 165**
 
 *Evidencia adicional de colaboración en el repositorio de la Landing Page durante el Sprint 1.*
 
@@ -9620,13 +9617,13 @@ En esta sección se muestra los aportes de cada integrante en los repositorios r
 
 **Sprint 1 - App Android**
 
-**Figura 165**
+**Figura 166**
 
 *Evidencia de colaboración en el repositorio de Android durante el Sprint 1.*
 
 ![sprint1_android_evidence1](assets/img/figures/sprint1_android_evidence1.png)
 
-**Figura 166**
+**Figura 167**
 
 *Evidencia adicional de colaboración en el repositorio de Android durante el Sprint 1.*
 
@@ -9634,13 +9631,13 @@ En esta sección se muestra los aportes de cada integrante en los repositorios r
 
 **Sprint 1 - Backend**
 
-**Figura 167**
+**Figura 168**
 
 *Evidencia de colaboración en el repositorio del Backend durante el Sprint 1.*
 
 ![sprint1_backend_evidence1](assets/img/figures/sprint1_backend_evidence1.png)
 
-**Figura 168**
+**Figura 169**
 
 *Evidencia adicional de colaboración en el repositorio del Backend durante el Sprint 1.*
 
@@ -9693,7 +9690,7 @@ El Sprint Backlog 2 retoma los pendientes del Sprint 1 para completar la aplicac
 
 Link: https://trello.com/invite/b/6aab0c88ceb4dbbd587813e8/ATTI7a418a77844bbcbb6af417af4269d40dF11B3E7B/app-movil-ecomind
 
-**Figura 169**
+**Figura 170**
 
 *Organización del sprint 2 en Trello*
 
@@ -10741,7 +10738,7 @@ Los resultados de la tabla 242 se atribuyen únicamente a las revisiones ejecuta
 
 #### 4.2.2.6. Execution Evidence for Sprint Review
 
-En esta sección se presentan las evidencias de ejecución de EcoMind correspondientes al Sprint 2, mediante un video demostrativo y capturas de las principales funcionalidades de la aplicación móvil. Las evidencias se organizan por bounded context y muestran los flujos implementados para el acceso de usuarios, la realización de retos, el aprendizaje ambiental, la participación comunitaria y la gestión del progreso y las recompensas.
+El video y las capturas del Sprint 2 muestran las funciones de acceso, retos, aprendizaje, comunidad, progreso y recompensas, organizadas por bounded context.
 
 [Video de ejecución del Sprint 2](https://youtu.be/Tgp8eGX5J5Q)
 
@@ -10751,17 +10748,17 @@ En esta sección se presentan las evidencias de ejecución de EcoMind correspond
 <table align="center" style="break-inside: avoid; page-break-inside: avoid;">
   <tr style="break-inside: avoid; page-break-inside: avoid;">
     <td align="center" valign="top">
-      <strong>Figura 170</strong><br>
+      <strong>Figura 171</strong><br>
       <em>Registro de cuenta</em><br>
       <a href="assets/img/figures/sprint-2/execution_sign_up.png"><img src="assets/img/figures/sprint-2/execution_sign_up.png" alt="Registro de cuenta" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
     <td align="center" valign="top">
-      <strong>Figura 171</strong><br>
+      <strong>Figura 172</strong><br>
       <em>Inicio de sesión</em><br>
       <a href="assets/img/figures/sprint-2/execution_sign_in.png"><img src="assets/img/figures/sprint-2/execution_sign_in.png" alt="Inicio de sesión" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
     <td align="center" valign="top">
-      <strong>Figura 172</strong><br>
+      <strong>Figura 173</strong><br>
       <em>Recuperación de contraseña</em><br>
       <a href="assets/img/figures/sprint-2/execution_forgot_password.png"><img src="assets/img/figures/sprint-2/execution_forgot_password.png" alt="Recuperación de contraseña" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
@@ -10772,7 +10769,7 @@ En esta sección se presentan las evidencias de ejecución de EcoMind correspond
 Android y Flutter consumen el mismo Backend API. Las ejecuciones de IAM incluyeron solicitud de recuperación, apertura del enlace, confirmación de contraseña, inicio de sesión y cierre de sesión. Flutter verificó además la recuperación ante pérdida de respuesta sin repetir el cambio de contraseña. Las ejecuciones registradas se realizaron en emuladores.
 
 <div style="break-inside: avoid; page-break-inside: avoid;">
-  <p><strong>Figura 173</strong><br>
+  <p><strong>Figura 174</strong><br>
   <em>Confirmación de recuperación y retorno a inicio de sesión en Android con API local, registro del 5 de noviembre de 2026.</em></p>
   <p align="center">
   <a href="assets/evidence/iam-account-access/password-updated.png"><img src="assets/evidence/iam-account-access/password-updated.png" alt="Contraseña actualizada en Android" width="200" height="444" style="height: auto; max-height: none; vertical-align: top;"></a>
@@ -10788,17 +10785,17 @@ El [registro de clientes](assets/evidence/iam-account-access/azure-clients-2026-
 <table align="center" style="break-inside: avoid; page-break-inside: avoid;">
   <tr style="break-inside: avoid; page-break-inside: avoid;">
     <td align="center" valign="top">
-      <strong>Figura 174</strong><br>
+      <strong>Figura 175</strong><br>
       <em>Inicio de retos</em><br>
       <a href="assets/img/figures/sprint-2/execution_quest_home.png"><img src="assets/img/figures/sprint-2/execution_quest_home.png" alt="Inicio de retos" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
     <td align="center" valign="top">
-      <strong>Figura 175</strong><br>
+      <strong>Figura 176</strong><br>
       <em>Detalle del reto</em><br>
       <a href="assets/img/figures/sprint-2/execution_quest_tasks.png"><img src="assets/img/figures/sprint-2/execution_quest_tasks.png" alt="Detalle del reto" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
     <td align="center" valign="top">
-      <strong>Figura 176</strong><br>
+      <strong>Figura 177</strong><br>
       <em>Animación de inicio del reto</em><br>
       <a href="assets/img/figures/sprint-2/execution_quest_animation.png"><img src="assets/img/figures/sprint-2/execution_quest_animation.png" alt="Animación de inicio del reto" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
@@ -10810,12 +10807,12 @@ El [registro de clientes](assets/evidence/iam-account-access/azure-clients-2026-
 <table align="center" style="break-inside: avoid; page-break-inside: avoid;">
   <tr style="break-inside: avoid; page-break-inside: avoid;">
     <td align="center" valign="top">
-      <strong>Figura 177</strong><br>
+      <strong>Figura 178</strong><br>
       <em>Reto en curso</em><br>
       <a href="assets/img/figures/sprint-2/execution_quest_tasks_completing.png"><img src="assets/img/figures/sprint-2/execution_quest_tasks_completing.png" alt="Reto en curso" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
     <td align="center" valign="top">
-      <strong>Figura 178</strong><br>
+      <strong>Figura 179</strong><br>
       <em>Reto completado</em><br>
       <a href="assets/img/figures/sprint-2/execution_quest_completed.png"><img src="assets/img/figures/sprint-2/execution_quest_completed.png" alt="Reto completado" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
@@ -10827,12 +10824,12 @@ El [registro de clientes](assets/evidence/iam-account-access/azure-clients-2026-
 <table align="center" style="break-inside: avoid; page-break-inside: avoid;">
   <tr style="break-inside: avoid; page-break-inside: avoid;">
     <td align="center" valign="top">
-      <strong>Figura 179</strong><br>
+      <strong>Figura 180</strong><br>
       <em>Minijuego</em><br>
       <a href="assets/img/figures/sprint-2/execution_quest_minigame.png"><img src="assets/img/figures/sprint-2/execution_quest_minigame.png" alt="Minijuego" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
     <td align="center" valign="top">
-      <strong>Figura 180</strong><br>
+      <strong>Figura 181</strong><br>
       <em>Historial de actividades</em><br>
       <a href="assets/img/figures/sprint-2/execution_historial_activity.png"><img src="assets/img/figures/sprint-2/execution_historial_activity.png" alt="Historial de actividades" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
@@ -10846,12 +10843,12 @@ El [registro de clientes](assets/evidence/iam-account-access/azure-clients-2026-
 <table align="center" style="break-inside: avoid; page-break-inside: avoid;">
   <tr style="break-inside: avoid; page-break-inside: avoid;">
     <td align="center" valign="top">
-      <strong>Figura 181</strong><br>
+      <strong>Figura 182</strong><br>
       <em>Catálogo de materiales</em><br>
       <a href="assets/img/figures/sprint-2/execution_learning.png"><img src="assets/img/figures/sprint-2/execution_learning.png" alt="Catálogo de materiales" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
     <td align="center" valign="top">
-      <strong>Figura 182</strong><br>
+      <strong>Figura 183</strong><br>
       <em>Detalle del material</em><br>
       <a href="assets/img/figures/sprint-2/execution_learning_detail.png"><img src="assets/img/figures/sprint-2/execution_learning_detail.png" alt="Detalle del material" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
@@ -10865,12 +10862,12 @@ El [registro de clientes](assets/evidence/iam-account-access/azure-clients-2026-
 <table align="center" style="break-inside: avoid; page-break-inside: avoid;">
   <tr style="break-inside: avoid; page-break-inside: avoid;">
     <td align="center" valign="top">
-      <strong>Figura 183</strong><br>
+      <strong>Figura 184</strong><br>
       <em>Ranking local</em><br>
       <a href="assets/img/figures/sprint-2/execution_ranking_local.png"><img src="assets/img/figures/sprint-2/execution_ranking_local.png" alt="Ranking local" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
     <td align="center" valign="top">
-      <strong>Figura 184</strong><br>
+      <strong>Figura 185</strong><br>
       <em>Ranking global</em><br>
       <a href="assets/img/figures/sprint-2/execution_ranking_global.png"><img src="assets/img/figures/sprint-2/execution_ranking_global.png" alt="Ranking global" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
@@ -10882,12 +10879,12 @@ El [registro de clientes](assets/evidence/iam-account-access/azure-clients-2026-
 <table align="center" style="break-inside: avoid; page-break-inside: avoid;">
   <tr style="break-inside: avoid; page-break-inside: avoid;">
     <td align="center" valign="top">
-      <strong>Figura 185</strong><br>
+      <strong>Figura 186</strong><br>
       <em>Configuración</em><br>
       <a href="assets/img/figures/sprint-2/execution_config.png"><img src="assets/img/figures/sprint-2/execution_config.png" alt="Configuración" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
     <td align="center" valign="top">
-      <strong>Figura 186</strong><br>
+      <strong>Figura 187</strong><br>
       <em>Notificaciones</em><br>
       <a href="assets/img/figures/sprint-2/execution_notification.png"><img src="assets/img/figures/sprint-2/execution_notification.png" alt="Notificaciones" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
@@ -10903,17 +10900,17 @@ En Gamification, Android consulta rankings, puntos, rachas, medallas e historial
 <table align="center" style="break-inside: avoid; page-break-inside: avoid;">
   <tr style="break-inside: avoid; page-break-inside: avoid;">
     <td align="center" valign="top">
-      <strong>Figura 187</strong><br>
+      <strong>Figura 188</strong><br>
       <em>Comunidades locales</em><br>
       <a href="assets/img/figures/sprint-2/execution_community_local_list.png"><img src="assets/img/figures/sprint-2/execution_community_local_list.png" alt="Comunidades locales" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
     <td align="center" valign="top">
-      <strong>Figura 188</strong><br>
+      <strong>Figura 189</strong><br>
       <em>Inscripción a una comunidad</em><br>
       <a href="assets/img/figures/sprint-2/execution_community_join.png"><img src="assets/img/figures/sprint-2/execution_community_join.png" alt="Inscripción a una comunidad" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
     <td align="center" valign="top">
-      <strong>Figura 189</strong><br>
+      <strong>Figura 190</strong><br>
       <em>Eventos de la comunidad</em><br>
       <a href="assets/img/figures/sprint-2/execution_community_events.png"><img src="assets/img/figures/sprint-2/execution_community_events.png" alt="Eventos de la comunidad" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
@@ -10925,17 +10922,17 @@ En Gamification, Android consulta rankings, puntos, rachas, medallas e historial
 <table align="center" style="break-inside: avoid; page-break-inside: avoid;">
   <tr style="break-inside: avoid; page-break-inside: avoid;">
     <td align="center" valign="top">
-      <strong>Figura 190</strong><br>
+      <strong>Figura 191</strong><br>
       <em>Creación de un evento</em><br>
       <a href="assets/img/figures/sprint-2/execution_community_create_event.png"><img src="assets/img/figures/sprint-2/execution_community_create_event.png" alt="Creación de un evento" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
     <td align="center" valign="top">
-      <strong>Figura 191</strong><br>
+      <strong>Figura 192</strong><br>
       <em>Mis eventos</em><br>
       <a href="assets/img/figures/sprint-2/execution_community_my_events.png"><img src="assets/img/figures/sprint-2/execution_community_my_events.png" alt="Mis eventos" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
     <td align="center" valign="top">
-      <strong>Figura 192</strong><br>
+      <strong>Figura 193</strong><br>
       <em>Chat del evento</em><br>
       <a href="assets/img/figures/sprint-2/execution_community_chat.png"><img src="assets/img/figures/sprint-2/execution_community_chat.png" alt="Chat del evento" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
@@ -10947,12 +10944,12 @@ En Gamification, Android consulta rankings, puntos, rachas, medallas e historial
 <table align="center" style="break-inside: avoid; page-break-inside: avoid;">
   <tr style="break-inside: avoid; page-break-inside: avoid;">
     <td align="center" valign="top">
-      <strong>Figura 193</strong><br>
+      <strong>Figura 194</strong><br>
       <em>Logros comunitarios</em><br>
       <a href="assets/img/figures/sprint-2/execution_community_awards.png"><img src="assets/img/figures/sprint-2/execution_community_awards.png" alt="Logros comunitarios" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
     <td align="center" valign="top">
-      <strong>Figura 194</strong><br>
+      <strong>Figura 195</strong><br>
       <em>Noticias de la comunidad</em><br>
       <a href="assets/img/figures/sprint-2/execution_community_news.png"><img src="assets/img/figures/sprint-2/execution_community_news.png" alt="Noticias de la comunidad" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
@@ -10964,12 +10961,12 @@ En Gamification, Android consulta rankings, puntos, rachas, medallas e historial
 <table align="center" style="break-inside: avoid; page-break-inside: avoid;">
   <tr style="break-inside: avoid; page-break-inside: avoid;">
     <td align="center" valign="top">
-      <strong>Figura 195</strong><br>
+      <strong>Figura 196</strong><br>
       <em>Comunidades temáticas</em><br>
       <a href="assets/img/figures/sprint-2/execution_community_topic_list.png"><img src="assets/img/figures/sprint-2/execution_community_topic_list.png" alt="Comunidades temáticas" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
     <td align="center" valign="top">
-      <strong>Figura 196</strong><br>
+      <strong>Figura 197</strong><br>
       <em>Creación de una comunidad</em><br>
       <a href="assets/img/figures/sprint-2/execution_community_create.png"><img src="assets/img/figures/sprint-2/execution_community_create.png" alt="Creación de una comunidad" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
@@ -10983,17 +10980,17 @@ En Gamification, Android consulta rankings, puntos, rachas, medallas e historial
 <table align="center" style="break-inside: avoid; page-break-inside: avoid;">
   <tr style="break-inside: avoid; page-break-inside: avoid;">
     <td align="center" valign="top">
-      <strong>Figura 197</strong><br>
+      <strong>Figura 198</strong><br>
       <em>Tienda de cosméticos</em><br>
       <a href="assets/img/figures/sprint-2/execution_store_cosmetics.png"><img src="assets/img/figures/sprint-2/execution_store_cosmetics.png" alt="Tienda de cosméticos" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
     <td align="center" valign="top">
-      <strong>Figura 198</strong><br>
+      <strong>Figura 199</strong><br>
       <em>Tienda de mejoras</em><br>
       <a href="assets/img/figures/sprint-2/execution_store_multipliers.png"><img src="assets/img/figures/sprint-2/execution_store_multipliers.png" alt="Tienda de mejoras" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
     <td align="center" valign="top">
-      <strong>Figura 199</strong><br>
+      <strong>Figura 200</strong><br>
       <em>Tienda de gemas</em><br>
       <a href="assets/img/figures/sprint-2/execution_store_gems.png"><img src="assets/img/figures/sprint-2/execution_store_gems.png" alt="Tienda de gemas" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
@@ -11007,17 +11004,17 @@ En Gamification, Android consulta rankings, puntos, rachas, medallas e historial
 <table align="center" style="break-inside: avoid; page-break-inside: avoid;">
   <tr style="break-inside: avoid; page-break-inside: avoid;">
     <td align="center" valign="top">
-      <strong>Figura 200</strong><br>
+      <strong>Figura 201</strong><br>
       <em>Perfil</em><br>
       <a href="assets/img/figures/sprint-2/execution_user_profile.png"><img src="assets/img/figures/sprint-2/execution_user_profile.png" alt="Perfil" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
     <td align="center" valign="top">
-      <strong>Figura 201</strong><br>
+      <strong>Figura 202</strong><br>
       <em>Amigos</em><br>
       <a href="assets/img/figures/sprint-2/execution_user_friends.png"><img src="assets/img/figures/sprint-2/execution_user_friends.png" alt="Amigos" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
     <td align="center" valign="top">
-      <strong>Figura 202</strong><br>
+      <strong>Figura 203</strong><br>
       <em>Familia</em><br>
       <a href="assets/img/figures/sprint-2/execution_user_family.png"><img src="assets/img/figures/sprint-2/execution_user_family.png" alt="Familia" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
@@ -11038,7 +11035,7 @@ Se realizó una evaluación exploratoria de EcoMind en un dispositivo físico Xi
 
 Los resultados corresponden al dispositivo, la versión y las condiciones descritas. La compilación depurable y el uso del Profiler pueden influir en las mediciones. Por ello, los tiempos de navegación y el dato de batería se presentan como observaciones de esta sesión y no como resultados generalizables a otros dispositivos.
 
-**Figura 203**
+**Figura 204**
 
 *Captura de Android Studio Profiler utilizada para observar la fluidez y la memoria.*
 
@@ -11223,7 +11220,7 @@ Los endpoints protegidos reciben `Authorization: Bearer <token>`. Son públicos 
 
 El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta la creación de una comunidad y evento dentro de ella. Para ello vamos a utilizar endpoints dentro de dos bounded context: Iam y Community.
 
-**Figura 204**
+**Figura 205**
 
 *Documentación de los endpoints de Iam en Swagger UI*
 
@@ -11233,7 +11230,7 @@ El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta 
 
 *Nota. Captura de Swagger UI.*
 
-**Figura 205**
+**Figura 206**
 
 *Body Sign Up POST endpoint*
 
@@ -11243,7 +11240,7 @@ El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta 
 
 *Nota. Captura de Swagger UI.*
 
-**Figura 206**
+**Figura 207**
 
 *Response Sign Up POST endpoint*
 
@@ -11253,7 +11250,7 @@ El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta 
 
 *Nota. Captura de Swagger UI.*
 
-**Figura 207**
+**Figura 208**
 
 *Body Verify Email POST endpoint*
 
@@ -11263,7 +11260,7 @@ El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta 
 
 *Nota. Captura de Swagger UI.*
 
-**Figura 208**
+**Figura 209**
 
 *Response Verify Email POST endpoint*
 
@@ -11273,7 +11270,7 @@ El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta 
 
 *Nota. Captura de Swagger UI.*
 
-**Figura 209**
+**Figura 210**
 
 *Body Sign In POST endpoint*
 
@@ -11283,7 +11280,7 @@ El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta 
 
 *Nota. Captura de Swagger UI.*
 
-**Figura 210**
+**Figura 211**
 
 *Response Sign In POST endpoint*
 
@@ -11293,7 +11290,7 @@ El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta 
 
 *Nota. Captura de Swagger UI.*
 
-**Figura 211**
+**Figura 212**
 
 *Documentación de los endpoints de Community en Swagger UI*
 
@@ -11305,7 +11302,7 @@ El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta 
 
 *Nota: Tras hacer sign in hay que usar el token brindado*
 
-**Figura 212**
+**Figura 213**
 
 *Body Topic Community POST endpoint*
 
@@ -11315,7 +11312,7 @@ El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta 
 
 *Nota. Captura de Swagger UI.*
 
-**Figura 213**
+**Figura 214**
 
 *Response Topic Community POST endpoint*
 
@@ -11325,7 +11322,7 @@ El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta 
 
 *Nota. Captura de Swagger UI.*
 
-**Figura 214**
+**Figura 215**
 
 *Body Event POST endpoint*
 
@@ -11335,7 +11332,7 @@ El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta 
 
 *Nota. Captura de Swagger UI.*
 
-**Figura 215**
+**Figura 216**
 
 *Response Event POST endpoint*
 
@@ -11362,7 +11359,7 @@ El backend se desplegó en Azure Container Apps con PostgreSQL privado. GitHub A
 | Azure Communication Services Email | Correos de verificación y recuperación de contraseña. |
 | Log Analytics | Registros de ejecución del backend. |
 
-**Figura 216**
+**Figura 217**
 
 *Pruebas y despliegue del Backend API: ejecución 43382634408, revisión 38939f5, 13 de noviembre de 2026.*
 
@@ -11370,31 +11367,31 @@ El backend se desplegó en Azure Container Apps con PostgreSQL privado. GitHub A
 
 Configuración registrada en el portal de Azure el 13 de noviembre de 2026.
 
-**Figura 217**
+**Figura 218**
 
 *Recursos de EcoMind en Azure.*
 
 ![Recursos de EcoMind en Azure](assets/img/figures/sprint-2/resource-group.png)
 
-**Figura 218**
+**Figura 219**
 
 *Backend API desplegado en Azure Container Apps.*
 
 ![Información general de la API en Azure Container Apps](assets/img/figures/sprint-2/container-app-overview.png)
 
-**Figura 219**
+**Figura 220**
 
 *Revisión activa del Backend API, asociada a la ejecución 43382634408.*
 
 ![Revisión activa del Backend API](assets/img/figures/sprint-2/container-app-revisions.png)
 
-**Figura 220**
+**Figura 221**
 
 *Servidor PostgreSQL de EcoMind en West US 2.*
 
 ![Servidor PostgreSQL de EcoMind](assets/img/figures/sprint-2/postgresql-overview.png)
 
-**Figura 221**
+**Figura 222**
 
 *Acceso privado de PostgreSQL mediante red virtual y DNS privado.*
 
@@ -11409,7 +11406,7 @@ El backend lleva más de siete días desplegado en Azure. En la actualización m
 
 *Comprobación del backend después del despliegue en Azure.*
 
-**Figura 222**
+**Figura 223**
 
 ![Comprobación del backend después del despliegue en Azure](https://i.postimg.cc/g2sZFBpG/disponibilidad.jpg)
 
@@ -11423,13 +11420,13 @@ En esta sección se muestran los aportes de cada integrante en los repositorios 
 
 **Sprint 2 - Landing page**
 
-**Figura 223**
+**Figura 224**
 
 *Contribuciones a la Landing Page durante el Sprint 2.*
 
 ![Sprint2_Contributors](assets/img/figures/LandingSprint2Contributors.png)
 
-**Figura 224**
+**Figura 225**
 
 *Actividad del repositorio de la Landing Page durante el Sprint 2.*
 
@@ -11437,13 +11434,13 @@ En esta sección se muestran los aportes de cada integrante en los repositorios 
 
 **Sprint 2 - App Android**
 
-**Figura 225**
+**Figura 226**
 
 *Contribuciones a la aplicación Android durante el Sprint 2.*
 
 ![Sprint2_Contributors](assets/img/figures/AndroidSprint2Contributors.png)
 
-**Figura 226**
+**Figura 227**
 
 *Actividad del repositorio de Android durante el Sprint 2.*
 
@@ -11452,13 +11449,13 @@ En esta sección se muestran los aportes de cada integrante en los repositorios 
 
 **Sprint 2 - App Flutter**
 
-**Figura 227**
+**Figura 228**
 
 *Contribuciones a la aplicación Flutter durante el Sprint 2.*
 
 ![Sprint2_Contributors](assets/img/figures/FlutterSprint2Contributors.png)
 
-**Figura 228**
+**Figura 229**
 
 *Actividad del repositorio de Flutter durante el Sprint 2.*
 
@@ -11466,13 +11463,13 @@ En esta sección se muestran los aportes de cada integrante en los repositorios 
 
 **Sprint 2 - Backend**
 
-**Figura 229**
+**Figura 230**
 
 *Contribuciones al Backend durante el Sprint 2.*
 
 ![Sprint2_Contributors](assets/img/figures/CollabSprint2Backend1.png)
 
-**Figura 230**
+**Figura 231**
 
 *Actividad del repositorio del Backend durante el Sprint 2.*
 
@@ -11521,11 +11518,11 @@ Se conserva la organización por aspectos utilizada en el Sprint 2. El equipo di
 
 #### 4.2.3.3. Sprint Backlog 3
 
-El backlog organiza la implementación de Flutter por historia y tarea técnica. Los planes familiares y los retos colaborativos articulan la participación del hogar, mientras que la sincronización conserva el progreso y la gestión de amigos y los módulos de comunidad, aprendizaje y gamificación complementan el recorrido.
+El Sprint Backlog 3 detalla las tareas de Flutter para planes familiares, retos colaborativos, sincronización, amigos, comunidad, aprendizaje, tienda y gamificación. Incluye las estimaciones, los responsables y el estado de cada tarea.
 
 Link: https://trello.com/invite/b/6aab0c88ceb4dbbd587813e8/ATTI7a418a77844bbcbb6af417af4269d40dF11B3E7B/app-movil-ecomind
 
-**Figura 231**
+**Figura 232**
 
 *Organización del sprint 3 en Trello*
 
@@ -11576,7 +11573,7 @@ Link: https://trello.com/invite/b/6aab0c88ceb4dbbd587813e8/ATTI7a418a77844bbcbb6
 
 #### 4.2.3.4. Development Evidence for Sprint Review
 
-La implementación del Sprint 3 se encuentra en los repositorios [EcoMind_Flutter](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter), y [EcoMind_Backend](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Backend). Los commits del periodo incorporan las funciones familiares y comunitarias, amplían la integración de aprendizaje y monetización y actualizan las vistas de gamificación. Como aportes que incorporan el flujo de amigos e invitaciones, las preferencias de idioma y tema, la ayuda y las notificaciones. El módulo de comunidad añade la creación y participación en metas, los eventos con chat temporal y la persistencia de localidad. El backend expone la consulta del próximo bono semanal de racha. La revisión de referencia utilizada en las pruebas del Sprint 3 es [f4abc39](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/f4abc3968af1747aef4b3d41c311da5f0a93e574).
+Los cambios del Sprint 3 se encuentran en [EcoMind_Flutter](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter) y [EcoMind_Backend](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Backend). Incluyen funciones familiares, amigos e invitaciones, aprendizaje, tienda, gamificación, preferencias, ayuda y notificaciones. En comunidad se añadieron metas, eventos con chat temporal y persistencia de la localidad. El backend incorporó la consulta del próximo bono semanal de racha. Las pruebas de Flutter se ejecutaron sobre la revisión [f4abc39](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/f4abc3968af1747aef4b3d41c311da5f0a93e574).
 
 **Tabla 248**
 
@@ -11684,12 +11681,12 @@ Esta sección presenta las evidencias de ejecución de EcoMind en Flutter corres
 <table align="center" style="break-inside: avoid; page-break-inside: avoid;">
   <tr style="break-inside: avoid; page-break-inside: avoid;">
     <td align="center" valign="top">
-      <strong>Figura 232</strong><br>
+      <strong>Figura 233</strong><br>
       <em>Sign in Flutter</em><br>
       <a href="assets/img/figures/sprint-3/execution_flutter_sign_in.png"><img src="assets/img/figures/sprint-3/execution_flutter_sign_in.png" alt="Sign in flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
     <td align="center" valign="top">
-      <strong>Figura 233</strong><br>
+      <strong>Figura 234</strong><br>
       <em>Sign up Flutter</em><br>
       <a href="assets/img/figures/sprint-3/execution_flutter_sign_up.png"><img src="assets/img/figures/sprint-3/execution_flutter_sign_up.png" alt="Sign up flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
@@ -11701,12 +11698,12 @@ Esta sección presenta las evidencias de ejecución de EcoMind en Flutter corres
 <table align="center" style="break-inside: avoid; page-break-inside: avoid;">
   <tr style="break-inside: avoid; page-break-inside: avoid;">
     <td align="center" valign="top">
-      <strong>Figura 234</strong><br>
+      <strong>Figura 235</strong><br>
       <em>Verification account Flutter</em><br>
       <a href="assets/img/figures/sprint-3/execution_flutter_verification.png"><img src="assets/img/figures/sprint-3/execution_flutter_verification.png" alt="Verification Account flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
     <td align="center" valign="top">
-      <strong>Figura 235</strong><br>
+      <strong>Figura 236</strong><br>
       <em>Recovery password Flutter</em><br>
       <a href="assets/img/figures/sprint-3/execution_flutter_forgot_password.png"><img src="assets/img/figures/sprint-3/execution_flutter_forgot_password.png" alt="Recoery password flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
@@ -11720,17 +11717,17 @@ Esta sección presenta las evidencias de ejecución de EcoMind en Flutter corres
 <table align="center" style="break-inside: avoid; page-break-inside: avoid;">
   <tr style="break-inside: avoid; page-break-inside: avoid;">
     <td align="center" valign="top">
-      <strong>Figura 236</strong><br>
+      <strong>Figura 237</strong><br>
       <em>Quests home Flutter</em><br>
       <a href="assets/img/figures/sprint-3/execution_flutter_quest_home.png"><img src="assets/img/figures/sprint-3/execution_flutter_quest_home.png" alt="Quests home flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
     <td align="center" valign="top">
-      <strong>Figura 237</strong><br>
+      <strong>Figura 238</strong><br>
       <em>Quests search Flutter</em><br>
       <a href="assets/img/figures/sprint-3/execution_flutter_quest_search.png"><img src="assets/img/figures/sprint-3/execution_flutter_quest_search.png" alt="Quests search flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
     <td align="center" valign="top">
-      <strong>Figura 238</strong><br>
+      <strong>Figura 239</strong><br>
       <em>Quest Flutter</em><br>
       <a href="assets/img/figures/sprint-3/execution_flutter_quest.png"><img src="assets/img/figures/sprint-3/execution_flutter_quest.png" alt="Quest flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
@@ -11744,12 +11741,12 @@ Esta sección presenta las evidencias de ejecución de EcoMind en Flutter corres
 <table align="center" style="break-inside: avoid; page-break-inside: avoid;">
   <tr style="break-inside: avoid; page-break-inside: avoid;">
     <td align="center" valign="top">
-      <strong>Figura 239</strong><br>
+      <strong>Figura 240</strong><br>
       <em>Learning Flutter</em><br>
       <a href="assets/img/figures/sprint-3/execution_flutter_learning.png"><img src="assets/img/figures/sprint-3/execution_flutter_learning.png" alt="Learning flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
     <td align="center" valign="top">
-      <strong>Figura 240</strong><br>
+      <strong>Figura 241</strong><br>
       <em>Specific Material Flutter</em><br>
       <a href="assets/img/figures/sprint-3/execution_flutter_learning_specific.png"><img src="assets/img/figures/sprint-3/execution_flutter_learning_specific.png" alt="Specific material flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
@@ -11763,12 +11760,12 @@ Esta sección presenta las evidencias de ejecución de EcoMind en Flutter corres
 <table align="center" style="break-inside: avoid; page-break-inside: avoid;">
   <tr style="break-inside: avoid; page-break-inside: avoid;">
     <td align="center" valign="top">
-      <strong>Figura 241</strong><br>
+      <strong>Figura 242</strong><br>
       <em>Ranking Flutter</em><br>
       <a href="assets/img/figures/sprint-3/execution_flutter_ranking.png"><img src="assets/img/figures/sprint-3/execution_flutter_ranking.png" alt="Ranking flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
     <td align="center" valign="top">
-      <strong>Figura 242</strong><br>
+      <strong>Figura 243</strong><br>
       <em>Progress Flutter</em><br>
       <a href="assets/img/figures/sprint-3/execution_flutter_progress.png"><img src="assets/img/figures/sprint-3/execution_flutter_progress.png" alt="Progress flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
@@ -11780,12 +11777,12 @@ Esta sección presenta las evidencias de ejecución de EcoMind en Flutter corres
 <table align="center" style="break-inside: avoid; page-break-inside: avoid;">
   <tr style="break-inside: avoid; page-break-inside: avoid;">
     <td align="center" valign="top">
-      <strong>Figura 243</strong><br>
+      <strong>Figura 244</strong><br>
       <em>Achivements Flutter</em><br>
       <a href="assets/img/figures/sprint-3/execution_flutter_achivements.png"><img src="assets/img/figures/sprint-3/execution_flutter_achivements.png" alt="Achivements flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
     <td align="center" valign="top">
-      <strong>Figura 244</strong><br>
+      <strong>Figura 245</strong><br>
       <em>Notifications Flutter</em><br>
       <a href="assets/img/figures/sprint-3/execution_flutter_notifications.png"><img src="assets/img/figures/sprint-3/execution_flutter_notifications.png" alt="Notifications flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
@@ -11799,17 +11796,17 @@ Esta sección presenta las evidencias de ejecución de EcoMind en Flutter corres
 <table align="center" style="break-inside: avoid; page-break-inside: avoid;">
   <tr style="break-inside: avoid; page-break-inside: avoid;">
     <td align="center" valign="top">
-      <strong>Figura 245</strong><br>
+      <strong>Figura 246</strong><br>
       <em>Community home Flutter</em><br>
       <a href="assets/img/figures/sprint-3/execution_flutter_community_home.png"><img src="assets/img/figures/sprint-3/execution_flutter_community_home.png" alt="Community home flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
     <td align="center" valign="top">
-      <strong>Figura 246</strong><br>
+      <strong>Figura 247</strong><br>
       <em>Create event Flutter</em><br>
       <a href="assets/img/figures/sprint-3/execution_flutter_create_event.png"><img src="assets/img/figures/sprint-3/execution_flutter_create_event.png" alt="Create event flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
     <td align="center" valign="top">
-      <strong>Figura 247</strong><br>
+      <strong>Figura 248</strong><br>
       <em>Topic communities list Flutter</em><br>
       <a href="assets/img/figures/sprint-3/execution_flutter_topic_communities.png"><img src="assets/img/figures/sprint-3/execution_flutter_topic_communities.png" alt="Topic communities list flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
@@ -11821,12 +11818,12 @@ Esta sección presenta las evidencias de ejecución de EcoMind en Flutter corres
 <table align="center" style="break-inside: avoid; page-break-inside: avoid;">
   <tr style="break-inside: avoid; page-break-inside: avoid;">
     <td align="center" valign="top">
-      <strong>Figura 248</strong><br>
+      <strong>Figura 249</strong><br>
       <em>Create topic community Flutter</em><br>
       <a href="assets/img/figures/sprint-3/execution_flutter_create_community.png"><img src="assets/img/figures/sprint-3/execution_flutter_create_community.png" alt="Create topic community flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
     <td align="center" valign="top">
-      <strong>Figura 249</strong><br>
+      <strong>Figura 250</strong><br>
       <em>Temporal chat Flutter</em><br>
       <a href="assets/img/figures/sprint-3/execution_flutter_chat.png"><img src="assets/img/figures/sprint-3/execution_flutter_chat.png" alt="Temporal chat flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
@@ -11840,17 +11837,17 @@ Esta sección presenta las evidencias de ejecución de EcoMind en Flutter corres
 <table align="center" style="break-inside: avoid; page-break-inside: avoid;">
   <tr style="break-inside: avoid; page-break-inside: avoid;">
     <td align="center" valign="top">
-      <strong>Figura 250</strong><br>
+      <strong>Figura 251</strong><br>
       <em>Cosmetics shop Flutter</em><br>
       <a href="assets/img/figures/sprint-3/execution_flutter_cosmetics.png"><img src="assets/img/figures/sprint-3/execution_flutter_cosmetics.png" alt="Cosmetics shop flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
     <td align="center" valign="top">
-      <strong>Figura 251</strong><br>
+      <strong>Figura 252</strong><br>
       <em>Multipliers shop Flutter</em><br>
       <a href="assets/img/figures/sprint-3/execution_flutter_multipliers.png"><img src="assets/img/figures/sprint-3/execution_flutter_multipliers.png" alt="Multipliers shop flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
     <td align="center" valign="top">
-      <strong>Figura 252</strong><br>
+      <strong>Figura 253</strong><br>
       <em>Gems shop Flutter</em><br>
       <a href="assets/img/figures/sprint-3/execution_flutter_gems.png"><img src="assets/img/figures/sprint-3/execution_flutter_gems.png" alt="Gems shop flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
@@ -11864,17 +11861,17 @@ Esta sección presenta las evidencias de ejecución de EcoMind en Flutter corres
 <table align="center" style="break-inside: avoid; page-break-inside: avoid;">
   <tr style="break-inside: avoid; page-break-inside: avoid;">
     <td align="center" valign="top">
-      <strong>Figura 253</strong><br>
+      <strong>Figura 254</strong><br>
       <em>Profile Flutter</em><br>
       <a href="assets/img/figures/sprint-3/execution_flutter_profile.png"><img src="assets/img/figures/sprint-3/execution_flutter_profile.png" alt="Profile flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
     <td align="center" valign="top">
-      <strong>Figura 254</strong><br>
+      <strong>Figura 255</strong><br>
       <em>Friends Flutter</em><br>
       <a href="assets/img/figures/sprint-3/execution_flutter_friends.png"><img src="assets/img/figures/sprint-3/execution_flutter_friends.png" alt="Friends flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
     <td align="center" valign="top">
-      <strong>Figura 255</strong><br>
+      <strong>Figura 256</strong><br>
       <em>Family Flutter</em><br>
       <a href="assets/img/figures/sprint-3/execution_flutter_family.png"><img src="assets/img/figures/sprint-3/execution_flutter_family.png" alt="Family flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
@@ -11917,9 +11914,13 @@ Las siguientes capturas muestran la configuración del entorno de publicación d
 
 **Landing Page en GitHub Pages**
 
+**Figura 257**
+
 *Despliegue de la Landing Page en GitHub Pages.*
 
 ![Despliegue de la Landing Page en GitHub Pages](assets/img/figures/Landing_Deployed.png)
+
+**Figura 258**
 
 *Vista de la Landing Page publicada.*
 
@@ -11927,9 +11928,13 @@ Las siguientes capturas muestran la configuración del entorno de publicación d
 
 **Backend API en Azure**
 
+**Figura 259**
+
 *Entorno de Azure Container Apps compartido por Android y Flutter.*
 
 ![Entorno compartido del Backend API en Azure Container Apps](assets/img/figures/sprint-2/container-app-overview.png)
+
+**Figura 260**
 
 *Automatización de pruebas y despliegue mediante GitHub Actions.*
 
@@ -11941,25 +11946,25 @@ La documentación pública del servicio se encuentra en [Swagger UI](https://ca-
 
 Esta sección reúne los aportes del equipo durante el Sprint 3 en la aplicación Flutter de EcoMind y su backend. La colaboración se organiza por los aspectos de retos, comunidad, gamificación, monetización, aprendizaje y perfil, manteniendo la distribución de responsabilidades y la integración con los servicios compartidos del proyecto.
 
-**Figura 256**
+**Figura 261**
 
 *Pulso en el repositorio de la aplicación flutter.*
 
 ![sprint3_flutter_evidence1](assets/img/figures/flutterpulse.png)
 
-**Figura 257**
+**Figura 262**
 
 *Colaboradores en el repositorio de la aplicación flutter.*
 
 ![sprint3_flutter_evidence2](assets/img/figures/fluttercontributors.png)
 
-**Figura 258**
+**Figura 263**
 
 *Pulso en el repositorio del Backend*
 
 ![sprint3_back_evidence1](assets/img/figures/backsprint3pulse.png)
 
-**Figura 259**
+**Figura 264**
 
 *Colaboradores en el repositorio del Backend*
 
@@ -12221,7 +12226,7 @@ Los errores serán puntuados tomando en cuenta la siguiente escala de severidad
 
 Al completar retos o actividades, el sistema actualiza las rachas y puntos obtenidos; sin embargo, estos cambios no se muestran de una forma suficientemente visible para el usuario. Esto reduce la sensación de logro y dificulta percibir el avance dentro de la aplicación.
 
-**Figura 256**
+**Figura 265**
 
 *Visibilidad del progreso al completar actividades.*
 
@@ -12241,7 +12246,7 @@ Implementar animaciones, barras de progreso o indicadores visuales que muestren 
 
 Los eventos mostrados en la sección de comunidad presentan información resumida, lo que dificulta conocer todos los detalles relevantes antes de participar. El usuario debe inferir información o explorar más de lo necesario para comprender completamente cada evento.
 
-**Figura 257**
+**Figura 266**
 
 *Información disponible sobre eventos comunitarios.*
 
@@ -12264,7 +12269,7 @@ El commit [0fdaee6](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_A
 
 Las actividades disponibles dentro de la aplicación se presentan principalmente como formularios o cuestionarios, sin comunicar con suficiente claridad qué acción debe realizar el usuario para cumplir el reto. Esta presentación dificulta relacionar la actividad con un desafío ambiental concreto y comprender su objetivo, más allá de responder preguntas.
 
-**Figura 258**
+**Figura 267**
 
 *Presentación de las actividades y retos.*
 
@@ -12278,7 +12283,7 @@ Presentar cada reto con un objetivo ambiental concreto, instrucciones en lenguaj
 
 En el Sprint 2 se incorporó el minijuego «Recoge residuos» mediante el commit [ee75120](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Android/commit/ee751208fd657a03a996e21b9cb888b7891373b4), del 11/11/2026, incluido en Android `v2.0.0`. El minijuego presenta instrucciones, un puntaje objetivo y un límite de tiempo, e introduce una dinámica de desafío basada en la acción.
 
-**Figura 259**
+**Figura 268**
 
 *Minijuego «Recoge residuos».*
 
@@ -12293,7 +12298,7 @@ En el Sprint 2 se incorporó el minijuego «Recoge residuos» mediante el commit
 
 En la sección de familia, las tarjetas de los miembros se presentan con un diseño visual idéntico en cuanto a color, tamaño y estructura. Aunque incluyen una etiqueta de rol, el usuario debe leer cada tarjeta para distinguir a los padres de los hijos, lo que dificulta reconocer rápidamente los roles al revisar el grupo familiar.
 
-**Figura 260**
+**Figura 269**
 
 *Tarjetas de integrantes de la familia.*
 
@@ -12312,7 +12317,7 @@ Incorporar un distintivo visual consistente para cada rol familiar, como un íco
 
 Durante la primera entrevista de validación, la apariencia del avatar en el perfil no reflejaba los accesorios que se indicaban como equipados. Esta diferencia impide al usuario comprobar visualmente cuál es el estado actual de su avatar. La evaluación considera la visualización del perfil, sin revisar el proceso de equipamiento de accesorios.
 
-**Figura 261**
+**Figura 270**
 
 *Visualización del avatar en el perfil.*
 
@@ -12325,7 +12330,7 @@ Mostrar en el perfil una representación coherente con la apariencia actual del 
 
 **Seguimiento:** La visualización de los accesorios equipados se corrigió en Android mediante el commit [bccc7ca](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Android/commit/bccc7cab81d7b9359b7134bdfee9b1960a51b73d), del 12/11/2026, incluido en la versión `v2.0.0`. El cambio permite representar en el perfil los cosméticos equipados en cabeza, cuerpo y accesorios.
 
-**Figura 262**
+**Figura 271**
 
 *Perfil con los cosméticos equipados después de la corrección.*
 
@@ -12345,11 +12350,11 @@ Android y Flutter se integraron con un Backend API compartido en Azure, conserva
 
 El Sprint 3 amplió la aplicación Flutter para que los padres puedan organizar planes familiares, participar en retos colaborativos y conservar progreso local para su posterior sincronización. También incorporó la consulta de materiales y tutoriales, la compra de gemas y el equipamiento de cosméticos, las comunidades y sus metas, los rankings y los logros familiares. La gestión de amigos e invitaciones completó el recorrido social con búsqueda, solicitudes, consulta de perfiles y uso de códigos personales.
 
-La ejecución específica de pruebas del Sprint 3, realizada el 2 de diciembre de 2026, registró 213 pruebas aprobadas en Core, Quests, Community, Gamification y Users. Las pruebas unitarias, de contratos HTTP y de widgets aportaron evidencia sobre la persistencia, la sincronización y el comportamiento de las vistas incluidas en esa ejecución. Su alcance corresponde a los módulos documentados y debe complementarse con la revisión de los recorridos completos en dispositivos físicos.
+El 2 de diciembre de 2026 se aprobaron 213 pruebas de Core, Quests, Community, Gamification y Users. Estas pruebas verificaron contratos HTTP, persistencia, sincronización y comportamiento de widgets en los módulos evaluados.
 
-La validación de Flutter con Pedro Eulogio Pablo, realizada el 1 de diciembre de 2026, permitió recoger observaciones sobre información familiar, seguimiento del progreso, eventos, ranking y tienda. El participante comprendió el propósito de EcoMind y calificó con 4 sobre 5 su probabilidad de utilizarla con su familia; también solicitó más detalle del progreso de su hijo y de los beneficios de las compras. Estos resultados aportan evidencia de utilidad percibida y orientan las siguientes mejoras, aunque una sesión no permite generalizar la aceptación a todo el segmento.
+En la validación de Flutter del 1 de diciembre de 2026, Pedro Eulogio Pablo comprendió el propósito de EcoMind y calificó con 4 sobre 5 su probabilidad de utilizarla con su familia. Sus observaciones señalaron la necesidad de mostrar más detalle del progreso de su hijo y de explicar mejor los beneficios de las compras.
 
-El desarrollo incremental durante los tres sprints permitió conectar la planificación con la implementación, las pruebas y la validación. La actualización del Student Outcome 7 recoge los conocimientos adquiridos y aplicados por cada integrante. Al cierre del informe, se mantienen oportunidades de mejora en la visibilidad del progreso, la diferenciación de roles familiares y la información de los eventos, conforme al seguimiento de la evaluación heurística.
+El trabajo en tres sprints permitió implementar y probar las funciones de forma progresiva, incorporando las observaciones de los usuarios. El Student Outcome 7 resume los conocimientos que cada integrante aplicó durante el proyecto. La evaluación heurística mantiene pendientes en la visibilidad del progreso, la diferenciación de roles familiares y la información de los eventos.
 
 ## Recomendaciones
 
@@ -12357,7 +12362,7 @@ Se recomienda revisar periódicamente que los nombres, relaciones y responsabili
 
 También se recomienda validar las integraciones entre bounded contexts durante la implementación y actualizar la documentación cuando cambien las reglas del dominio.
 
-Se recomienda incorporar al Roadmap del producto el seguimiento del aprendizaje de los hijos y la comunicación entre los integrantes de la familia. Se sugiere priorizar estas mejoras en el Product Backlog según el valor que los padres les asignen en las siguientes validaciones, y confirmar su alcance con los otros participantes antes de implementarlas.
+Se recomienda ampliar el detalle del progreso de los hijos y evaluar funciones de comunicación familiar. Estas mejoras deben priorizarse en el Product Backlog a partir de nuevas validaciones con padres de familia.
 
 Se recomienda ampliar la validación de los recorridos finales de Android y Flutter en dispositivos físicos y con usuarios de ambos segmentos. Esta revisión debe complementar las pruebas automatizadas y las sesiones registradas, incluyendo la pérdida y recuperación de conexión, las compras, los permisos y la continuidad de la sesión.
 
@@ -12365,9 +12370,7 @@ Se recomienda ampliar la validación de los recorridos finales de Android y Flut
 
 # Videos de presentación del producto y del equipo
 
-Las grabaciones de validación con usuarios se encuentran en la sección 4.3.2. Los siguientes videos presentan el producto y al equipo y no sustituyen esas sesiones.
-
-Durante la validación de EcoMind, los participantes probaron las funcionalidades de la aplicación y comentaron las dificultades que encontraron. Las grabaciones y los resultados de estas sesiones se presentan en el apartado 4.3.2. Registro de Entrevistas. Los problemas de usabilidad identificados y su seguimiento se detallan en el apartado 4.3.3. Evaluaciones según heurísticas.
+Los videos About the Product y About the Team presentan EcoMind y el trabajo de GreenMinds. Las grabaciones de validación con usuarios se encuentran en [4.3.2. Registro de Entrevistas](#432-registro-de-entrevistas), y los hallazgos de usabilidad en [4.3.3. Evaluaciones según heurísticas](#433-evaluaciones-según-heurísticas).
 
 ## About the Product
 
@@ -12390,7 +12393,7 @@ El video comienza con la Landing Page y continúa con la aplicación Android, mo
 </p>
 
 <p align="center">
-  <strong>Figura 263.</strong> Video About the Product de EcoMind.<br>
+  <strong>Figura 272.</strong> Video About the Product de EcoMind.<br>
   <strong>Nota.</strong> Elaboración propia.
 </p>
 
@@ -12431,7 +12434,7 @@ Posteriormente, los integrantes presentan sus testimonios individuales, en los q
 </p>
 
 <p align="center">
-  <strong>Figura 264.</strong> Video About the Team de GreenMinds.<br>
+  <strong>Figura 273.</strong> Video About the Team de GreenMinds.<br>
   <strong>Nota.</strong> Elaboración propia.
 </p>
 
