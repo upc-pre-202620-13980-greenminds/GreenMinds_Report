@@ -10991,8 +10991,7 @@ Los resultados corresponden al dispositivo, la versión y las condiciones descri
 
 *Captura de Android Studio Profiler utilizada para observar la fluidez y la memoria.*
 
-![Evidencia de rendimiento de EcoMind Android](assets/img/figures/sprint-2/evidencia_rendimiento.jpeg)
-
+<img src="assets/img/figures/sprint-2/evidencia_rendimiento.jpeg" alt="Evidencia de rendimiento de EcoMind Android" width="500">
 
 #### 4.2.2.7. Services Documentation Evidence for Sprint Review
 
@@ -11696,13 +11695,6 @@ Incorporar una pantalla de detalle accesible al seleccionar cada evento, donde s
 
 El commit [0fdaee6](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Android/commit/0fdaee6), del 12/11/2026, incorporó imágenes y aforo en las tarjetas de eventos. La mejora está incluida en Android `v2.0.0`.
 
-**Figura 233**
-
-*Tarjetas de eventos comunitarios con imágenes y aforo.*
-
-![Eventos_comunitarios](assets/img/figures/sprint-2/DespliegueCom.jpg)
-
-
 **PROBLEMA #3: Los retos se presentan como cuestionarios y no comunican claramente la dinámica de un desafío**
 
 **Severidad:** 2 <br>
@@ -11712,7 +11704,7 @@ El commit [0fdaee6](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_A
 
 Las actividades disponibles dentro de la aplicación se presentan principalmente como formularios o cuestionarios, sin comunicar con suficiente claridad qué acción debe realizar el usuario para cumplir el reto. Esta presentación dificulta relacionar la actividad con un desafío ambiental concreto y comprender su objetivo, más allá de responder preguntas.
 
-**Figura 234**
+**Figura 233**
 
 *Presentación de las actividades y retos.*
 
@@ -11726,12 +11718,11 @@ Presentar cada reto con un objetivo ambiental concreto, instrucciones en lenguaj
 
 En el Sprint 2 se incorporó el minijuego «Recoge residuos» mediante el commit [ee75120](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Android/commit/ee751208fd657a03a996e21b9cb888b7891373b4), del 11/11/2026, incluido en Android `v2.0.0`. El minijuego presenta instrucciones, un puntaje objetivo y un límite de tiempo, e introduce una dinámica de desafío basada en la acción.
 
-**Figura 235**
+**Figura 234**
 
 *Minijuego «Recoge residuos».*
 
-![Minijuego_Recoge_residuos](assets/img/figures/sprint-2/Minijuegos.jpeg)
-
+<img src="assets/img/figures/sprint-2/Minijuegos.jpeg" alt="Minijuego Recoge residuos" width="200">
 
 **PROBLEMA #4: Las tarjetas de miembros de familia no permiten diferenciar roles visualmente**
 
@@ -11742,7 +11733,7 @@ En el Sprint 2 se incorporó el minijuego «Recoge residuos» mediante el commit
 
 En la sección de familia, las tarjetas de los miembros se presentan con un diseño visual idéntico en cuanto a color, tamaño y estructura. Aunque incluyen una etiqueta de rol, el usuario debe leer cada tarjeta para distinguir a los padres de los hijos, lo que dificulta reconocer rápidamente los roles al revisar el grupo familiar.
 
-**Figura 236**
+**Figura 235**
 
 *Tarjetas de integrantes de la familia.*
 
@@ -11761,27 +11752,7 @@ Incorporar un distintivo visual consistente para cada rol familiar, como un íco
 
 Durante la primera entrevista de validación, la apariencia del avatar en el perfil no reflejaba los accesorios que se indicaban como equipados. Esta diferencia impide al usuario comprobar visualmente cuál es el estado actual de su avatar. La evaluación considera la visualización del perfil, sin revisar el proceso de equipamiento de accesorios.
 
-**Figura 237**
-
-*Visualización del avatar en el perfil.*
-
-![Problema_5](assets/img/figures/problema5.png)
-
-**Recomendación:**
-
-Mostrar en el perfil una representación coherente con la apariencia actual del avatar. Mientras la visualización de accesorios no esté disponible, incluir una indicación clara de esa limitación para evitar que el usuario interprete la falta de cambios como un error o como la pérdida de su selección.
-
-
-**PROBLEMA #5: El perfil no permite distinguir claramente la apariencia actual del avatar**
-
-**Severidad:** 1 <br>
-**Heurística violada:** Usabilidad - Visibilidad del estado del sistema
-
-**Problema:**
-
-Durante la primera entrevista de validación, la apariencia del avatar en el perfil no reflejaba los accesorios que se indicaban como equipados. Esta diferencia impide al usuario comprobar visualmente cuál es el estado actual de su avatar. La evaluación considera la visualización del perfil, sin revisar el proceso de equipamiento de accesorios.
-
-**Figura 238**
+**Figura 236**
 
 *Visualización del avatar en el perfil.*
 
@@ -11794,6 +11765,11 @@ Mostrar en el perfil una representación coherente con la apariencia actual del 
 
 **Seguimiento:** La visualización de los accesorios equipados se corrigió en Android mediante el commit [bccc7ca](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Android/commit/bccc7cab81d7b9359b7134bdfee9b1960a51b73d), del 12/11/2026, incluido en la versión `v2.0.0`. El cambio permite representar en el perfil los cosméticos equipados en cabeza, cuerpo y accesorios.
 
+**Figura 237**
+
+*Perfil con los cosméticos equipados después de la corrección.*
+
+<img src="assets/img/figures/sprint-2/perfilquipado.png" alt="Perfil con cosméticos equipados" width="200">
 
 <div style="page-break-before: always;"></div>
 
