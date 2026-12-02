@@ -12341,21 +12341,24 @@ El video comienza con la Landing Page y continúa con la aplicación Android, mo
 
 ## About the Team
 
-En esta sección se presenta el video **About the Team** de GreenMinds, en el cual se resumen el proceso de trabajo, las actividades desarrolladas y los principales aprendizajes obtenidos durante la construcción de EcoMind.
+En esta sección se presenta el video **About the Team** de GreenMinds, en el que se resumen el proceso de trabajo, las actividades desarrolladas y los aprendizajes obtenidos durante la construcción de EcoMind.
 
-La primera parte del video presenta una retrospectiva del proyecto, incluyendo la investigación con usuarios, el diseño de las interfaces, la arquitectura de software, la implementación del backend y de las aplicaciones móviles, la documentación técnica, las pruebas y el trabajo colaborativo realizado durante los sprints.
+La primera parte presenta una retrospectiva del proyecto mediante evidencias de planificación, investigación y validación con usuarios, diseño de interfaces, desarrollo del backend, implementación móvil, documentación y trabajo colaborativo.
 
-Posteriormente, los integrantes presentan sus testimonios individuales, en los que describen las actividades que realizaron, las competencias profesionales fortalecidas y el cumplimiento del **ABET – EAC – Student Outcome 7**: adquirir y aplicar nuevos conocimientos cuando sea necesario mediante estrategias de aprendizaje apropiadas.
+Posteriormente, los cinco integrantes presentan sus testimonios individuales sobre sus aportes, las dificultades enfrentadas y las competencias fortalecidas. Estas reflexiones se relacionan con el **ABET – EAC – Student Outcome 7**: adquirir y aplicar nuevos conocimientos cuando sea necesario mediante estrategias de aprendizaje apropiadas.
 
-- **Proyecto:** EcoMind
-- **Duración:** 10:18
-- **Microsoft Stream:** https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241e158_upc_edu_pe/IQCtJKtufwXvRqf7tq9Es2a_AQlCUL5lay9e-xPkfunyjCE?e=V1EpXZ&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
-- **YouTube:** https://youtu.be/CCD8kZNfLDo?si=NGhDRwPDWi9ZU-xQ
+- **Proyecto:** EcoMind.
+- **Equipo:** GreenMinds.
+- **Duración:** 10:24.
+- **Microsoft Stream:** https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241e158_upc_edu_pe/IQCzPhbr-qg4S6rndo5kG8aiAZo_T8DxZwP9PQFbFgG4Cz8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Xvt79C
+- **YouTube:** https://youtu.be/nv0QHosn2mE?si=cIP_Pu7Ok0uIT52l
 
 ### Evidencia del video
 
 <p align="center">
-  <img src="assets/img/figures/aboutTheTeam.jpeg" alt="Video About the Team de GreenMinds" width="700">
+  <a href="https://postimg.cc/GHY5WNMr">
+    <img src="https://i.postimg.cc/fTgQ9Qm3/Whats-App-Image-2026-12-02-at-18-46-07.jpg" alt="Video About the Team de GreenMinds" width="700">
+  </a>
 </p>
 
 <p align="center">
@@ -12367,26 +12370,27 @@ Posteriormente, los integrantes presentan sus testimonios individuales, en los q
 
 **Tabla 261**
 
-*Secuencia del video About the Team.*
+*Secuencia del video About the Team. Los tiempos son aproximados.*
 
-| Inicio | Sección | Contenido |
+| Tiempo | Sección | Contenido |
 |---|---|---|
-| 00:00:00 | Presentación | Introducción al proyecto EcoMind y al equipo GreenMinds. |
-| 00:00:20 | Investigación y planificación | Presentación del problema, las entrevistas, las necesidades identificadas y la organización del trabajo. |
-| 00:01:00 | Diseño UX/UI | Exposición de wireframes, mock-ups, flujos de usuario y diseño de las aplicaciones móviles. |
-| 00:01:30 | Arquitectura y backend | Presentación de los bounded contexts, la arquitectura, los endpoints y la documentación de servicios mediante Swagger. |
-| 00:02:00 | Implementación móvil | Evidencias del desarrollo de EcoMind y de la integración de las aplicaciones móviles con el backend. |
-| 00:02:30 | Desarrollo colaborativo | Presentación del código, repositorios, documentación y herramientas utilizadas por el equipo. |
-| 00:03:00 | Persistencia e integración | Evidencias de la base de datos, configuración de servicios e integración de los módulos de EcoMind. |
-| 00:03:30 | Pruebas y mejoras | Revisión de funcionalidades, solución de dificultades técnicas y mejoras realizadas durante los sprints. |
-| 00:04:00 | Retrospectiva | Resumen del proceso de trabajo, los resultados obtenidos y los principales aprendizajes del equipo. |
-| 00:04:39 | Presentación de testimonios | Transición hacia los testimonios individuales de los integrantes. |
-| 00:04:53 | Alejandra Astocondor | Actividades realizadas, competencias desarrolladas y cumplimiento del Student Outcome 7. |
-| 00:05:54 | Mauricio Pajes | Participación en el proyecto, aprendizajes alcanzados y competencias fortalecidas. |
-| 00:06:59 | Katty Philco | Aportes realizados, experiencia de trabajo y aprendizaje permanente. |
-| 00:07:59 | Isabel Aponte | Trabajo realizado durante los sprints, competencias desarrolladas y cumplimiento del Student Outcome 7. |
-| 00:09:05 | Leo Dulanto | Actividades desarrolladas, dificultades superadas y conocimientos adquiridos durante el proyecto. |
-| 00:10:15 | Cierre | Reflexión final y presentación de GreenMinds como equipo responsable de EcoMind. |
+| 00:00–00:20 | Presentación | Introducción a EcoMind y a su propuesta de aprendizaje ambiental en familia. |
+| 00:20–00:40 | Planificación y aportes | Organización del trabajo y contribuciones de los integrantes. |
+| 00:40–01:00 | Pruebas de servicios | Solicitudes y comprobaciones del backend mediante Postman. |
+| 01:00–01:20 | Validación con usuarios | Evidencias de entrevistas y revisión de la propuesta con los participantes. |
+| 01:20–01:40 | Tecnologías del proyecto | Presentación de herramientas y tecnologías, como Spring y PostgreSQL. |
+| 01:40–02:00 | Diseño UX/UI | Interfaces, prototipos y organización visual de la aplicación. |
+| 02:00–02:40 | Implementación y servicios | Código y documentación de los endpoints mediante Swagger. |
+| 02:40–03:20 | Desarrollo móvil | Demostración de funcionalidades de Android, incluidos retos y materiales educativos. |
+| 03:20–04:00 | Competencias y contribuciones | Relación entre las actividades, los aportes individuales y el aprendizaje permanente. |
+| 04:00–04:40 | Documentación y despliegue | Evidencias del informe, planificación de sprints y herramientas de publicación. |
+| 04:40–04:58 | Trabajo colaborativo | Herramientas de colaboración y cierre de la retrospectiva. |
+| 04:58–05:05 | Presentación de testimonios | Transición hacia las reflexiones individuales de los integrantes. |
+| 05:05–06:00 | Alejandra Astocondor | Participación, competencias desarrolladas y aprendizajes del proyecto. |
+| 06:00–07:08 | Mauricio Pajes | Aportes, conocimientos adquiridos y experiencia de trabajo. |
+| 07:08–08:13 | Katty Philco | Actividades realizadas y competencias fortalecidas. |
+| 08:13–09:12 | Isabel Aponte | Trabajo realizado, dificultades enfrentadas y aprendizaje durante el desarrollo. |
+| 09:12–10:24 | Leo Dulanto | Contribuciones y conocimientos adquiridos; cierre del video. |
 
 # Glosario
 
