@@ -12287,19 +12287,22 @@ Durante la validación de EcoMind, los participantes probaron las funcionalidade
 
 ## About the Product
 
-En esta sección se presenta el video About the Product de EcoMind, elaborado con una orientación promocional y dirigido principalmente a los visitantes de la Landing Page, estudiantes y padres de familia interesados en conocer la propuesta de la plataforma.
+En esta sección se presenta el video About the Product de EcoMind, elaborado con una orientación promocional y dirigido a estudiantes, padres de familia y visitantes de la Landing Page interesados en conocer la propuesta.
 
-El video comienza mostrando la Landing Page y sus principales secciones informativas. Posteriormente, presenta la interacción con la aplicación móvil, incluyendo el acceso a la cuenta, el desarrollo de retos, la consulta de materiales educativos, la personalización del perfil, la tienda virtual, las comunidades y el seguimiento del progreso. Finalmente, incluye el testimonio de un padre de familia que destaca el valor de EcoMind para aprender y realizar actividades sostenibles en familia.
+El video comienza con la Landing Page y continúa con la aplicación Android, mostrando retos, recompensas, materiales educativos, tienda, perfil, progreso y comunidad. Luego presenta la aplicación Flutter para padres, incluyendo el acceso a la cuenta, la gestión familiar, los retos colaborativos, el ranking y la tienda. Finalmente, incorpora el testimonio de un padre de familia sobre el valor de aprender y realizar actividades ambientales juntos.
 
-- **Público objetivo:** padres de familia, estudiantes y visitantes de la Landing Page.
-- **Elaboración:** Elaboración propia.
-- **OneDrive:** https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241e158_upc_edu_pe/IQAm-bbQdtuwR7clFjl4SpRaAbkZsP7XZNGdzmSYpESSkE4?e=a1bF4w&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
-- **YouTube:** https://youtu.be/ncnP-2C8w-0?si=_yzorFEw2-XiaPrd
+- **Público objetivo:** Padres de familia, estudiantes y visitantes de la Landing Page.
+- **Elaboración:** propia.
+- **Duración:** 02:29.
+- **OneDrive:** https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241e158_upc_edu_pe/IQA7YyUZd1FvT4cD3LJ-O2E_Afq7O8QNBfJZbF0JjTYInqo?e=2feEJv&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
+- **YouTube:** https://youtu.be/HaixCXpEEE0?si=AqWEuKWV021Lvz0g
 
 ### Evidencia del video
 
 <p align="center">
-  <img src="assets/img/figures/aboutTheProduct.jpeg" alt="Video About the Product de EcoMind" width="700">
+  <a href="https://postimg.cc/KK1Wc614">
+    <img src="https://i.postimg.cc/vmhwhMM7/about-The-Product.png" alt="Video About the Product de EcoMind: aplicaciones Android y Flutter" width="700">
+  </a>
 </p>
 
 <p align="center">
@@ -12311,18 +12314,18 @@ El video comienza mostrando la Landing Page y sus principales secciones informat
 
 **Tabla 260**
 
-*Secuencia del video About the Product.*
+*Secuencia del video About the Product. Los tiempos son aproximados.*
 
 | Tiempo | Contenido |
 |---|---|
-| 00:00–00:05 | Presentación del logotipo de EcoMind. |
-| 00:05–00:25 | Presentación de la Landing Page, sus beneficios, preguntas frecuentes, guía para padres y comunidad EcoMind. |
-| 00:25–00:40 | Inicio de sesión e ingreso a la aplicación móvil. |
-| 00:40–00:55 | Presentación de retos y materiales educativos. |
-| 00:55–01:15 | Navegación por las funcionalidades de aprendizaje y tienda virtual. |
-| 01:15–01:35 | Personalización del perfil, favoritos y progreso. |
-| 01:35–01:54 | Presentación de Comunidad y Ranking. |
-| 01:54–02:07 | Testimonio de un padre de familia y cierre del video. |
+| 00:00–00:13 | Presentación de la Landing Page y sus secciones informativas. |
+| 00:13–00:57 | Recorrido por Android: retos, recompensas, aprendizaje, tienda, perfil, progreso y comunidad. |
+| 00:57–01:26 | Presentación de Flutter: inicio de sesión, pantalla principal, gestión familiar , retos colaborativos y aprendizaje. |
+| 01:26–01:37 | Continuación de los retos familiares y presentación del ranking. |
+| 01:37–02:01 | Tienda en Flutter: cosméticos, compra de gemas y equipamiento de elementos. |
+| 02:01–02:16 | Eventos y publicaciones de la comunidad. |
+| 02:16–02:29 | Testimonio de Pedro Eulogio, padre de familia, y cierre del video. |
+
 
 ## About the Team
 
