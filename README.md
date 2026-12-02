@@ -8353,6 +8353,7 @@ En esta sección se describe la configuración del despliegue de EcoMind, incluy
 
 | Servicio | URL |
 |---|---|
+| Landing Page | [EcoMind — sitio público](https://upc-pre-202620-13980-greenminds.github.io/EcoMind_LandingPage/#landing) |
 | Backend API | [API de EcoMind](https://ca-ecomind-api.icybush-bd135296.westus2.azurecontainerapps.io/api/v1/) |
 | Swagger UI | [Documentación interactiva](https://ca-ecomind-api.icybush-bd135296.westus2.azurecontainerapps.io/swagger-ui/index.html) |
 | OpenAPI | [Contrato JSON](https://ca-ecomind-api.icybush-bd135296.westus2.azurecontainerapps.io/v3/api-docs) |
@@ -11908,7 +11909,33 @@ Los contratos del backend mantienen como referencia la documentación de servici
 
 #### 4.2.3.8. Software Deployment Evidence for Sprint Review
 
-Durante el Sprint 3 se mantiene el entorno de despliegue utilizado en el [Sprint 2](#4228-software-deployment-evidence-for-sprint-review): Backend API en Azure Container Apps, persistencia en Azure Database for PostgreSQL y publicación del backend mediante GitHub Actions. Flutter consume el mismo servicio HTTPS configurado en [ApiConfig](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/blob/f4abc3968af1747aef4b3d41c311da5f0a93e574/lib/core/api_config.dart): https://ca-ecomind-api.icybush-bd135296.westus2.azurecontainerapps.io. La aplicación conserva el identificador pe.greenminds.ecomind_parents y la versión 0.1.0+1.
+Durante el Sprint 3 se mantiene la infraestructura de despliegue de EcoMind: Backend API en Azure Container Apps, persistencia en Azure Database for PostgreSQL y publicación del backend mediante GitHub Actions. Flutter consume el mismo servicio HTTPS configurado en [ApiConfig](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/blob/f4abc3968af1747aef4b3d41c311da5f0a93e574/lib/core/api_config.dart): https://ca-ecomind-api.icybush-bd135296.westus2.azurecontainerapps.io. La aplicación conserva el identificador pe.greenminds.ecomind_parents y la versión 0.1.0+1.
+
+La Landing Page se mantiene publicada en GitHub Pages y presenta la propuesta de EcoMind a estudiantes y padres de familia. Se puede acceder desde el siguiente enlace: [Landing Page de EcoMind](https://upc-pre-202620-13980-greenminds.github.io/EcoMind_LandingPage/#landing).
+
+Las siguientes capturas muestran la configuración del entorno de publicación de EcoMind.
+
+**Landing Page en GitHub Pages**
+
+*Despliegue de la Landing Page en GitHub Pages.*
+
+![Despliegue de la Landing Page en GitHub Pages](assets/img/figures/Landing_Deployed.png)
+
+*Vista de la Landing Page publicada.*
+
+![Landing Page de EcoMind publicada](assets/img/figures/Verify_landing.png)
+
+**Backend API en Azure**
+
+*Entorno de Azure Container Apps compartido por Android y Flutter.*
+
+![Entorno compartido del Backend API en Azure Container Apps](assets/img/figures/sprint-2/container-app-overview.png)
+
+*Automatización de pruebas y despliegue mediante GitHub Actions.*
+
+![Pipeline de pruebas y despliegue del Backend API](assets/img/figures/sprint-2/backend-pipeline.png)
+
+La documentación pública del servicio se encuentra en [Swagger UI](https://ca-ecomind-api.icybush-bd135296.westus2.azurecontainerapps.io/swagger-ui/index.html) y el contrato en [OpenAPI](https://ca-ecomind-api.icybush-bd135296.westus2.azurecontainerapps.io/v3/api-docs). La configuración de PostgreSQL, los recursos de Azure y la comprobación del backend después del despliegue se detallan en la [documentación de la infraestructura](#4228-software-deployment-evidence-for-sprint-review).
 
 #### 4.2.3.9. Team Collaboration Insights during Sprint
 
