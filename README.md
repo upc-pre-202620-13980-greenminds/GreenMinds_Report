@@ -11553,10 +11553,20 @@ En esta sección se registran las entrevistas de validación realizadas a usuari
 | **Entrevistada:** Victoria Margarita Espino Huatay<br>**Edad:** 48 años<br>**Ubicación:** Cercado de Lima, Lima<br>**Entrevistador:** Leo Dulanto<br>**Fecha de la entrevista:** 13/11/2026<br>**Plataforma evaluada:** Android<br><br>**Entrevista:** [Video de la entrevista de validación Nro. 3 - Victoria Margarita Espino Huatay](https://www.youtube.com/watch?v=ka64mrSBZTc)<br>**Instante del que inicia:** 00:00<br>**Duración:** 16:13.<br><br>**Resumen:**<br><br>Victoria Margarita Espino consideró que la aplicación estaba bastante completa y que sus contenidos eran apropiados para los segmentos propuestos. Sugirió ampliar el rango de edad del público objetivo para llegar a más usuarios. Durante el recorrido por las funciones de la aplicación, señaló que no tuvo dificultades. |
 
 
+**Tabla 248**
+
+*Entrevista de validación 4 del segmento de padres de familia — Pedro Eulogio Pablo, diciembre de 2026 (Sprint 3).*
+
+| **Entrevista de validación Nro. 4 — Diciembre de 2026 (Sprint 3)** |
+|---|
+| <a href="https://postimg.cc/R33fXHC7"><img src="https://i.postimg.cc/N0D4G6Wz/Validacion4.jpg" width="335" hspace="240"></a> |
+| **Entrevistado:** Pedro Eulogio Pablo<br>**Edad:** 49 años<br>**Ubicación:** Barranca, Barranca, Lima<br>**Entrevistadora:** Isabel Luisa Aponte Pablo<br>**Fecha de la entrevista:** 01/12/2026<br>**Plataforma evaluada:** Flutter<br><br>**Entrevista:** [Video de la entrevista de validación Nro. 4 - Pedro Eulogio Pablo](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241e158_upc_edu_pe/IQAGzivIcAkpQ5WKUnEu6931ASAIyQXoqzxUW1fcVKmqxc4?e=8cfd1K&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)<br>**Instante del que inicia:** 00:00<br>**Duración:** 12:03<br><br>**Resumen:**<br><br>Pedro comprendió el propósito de EcoMind y consideró útiles los consejos para padres. Encontró la información familiar y entendió cómo inscribir a su familia en un evento, aunque quisiera ver más detalles sobre el progreso de su hijo. Ubicó su posición en el ranking y consideró que podría motivar a los niños. En la tienda entendió las categorías, pero pidió más información sobre lo que recibe antes de comprar. Vio la aplicación como útil también para los padres; señaló que algunos íconos no fueron claros al principio, pero luego comprendio. Calificó 4 sobre 5 su probabilidad de usarla con su familia. |
+
+
 #### Segmento: Niños de primaria
 <br>
 
-**Tabla 248**
+**Tabla 249**
 
 *Entrevista de validación 1 del segmento de niños de primaria — octubre de 2026.*
 
@@ -11566,7 +11576,7 @@ En esta sección se registran las entrevistas de validación realizadas a usuari
 | **Entrevistado:** Pablo Abel Astocondor Bazan<br>**Edad:** 12 años<br>**Ubicación:** Pueblo Libre, Lima<br>**Entrevistadora:** Alejandra Astocondor<br>**Fecha de la entrevista:** 10/10/2026<br>**Plataforma evaluada:** Android<br><br>**Entrevista:** [Video de la entrevista de validación Nro. 1 - Pablo Astocondor](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410678_upc_edu_pe/IQB2Yd017FxJSLhZ88neGjwnAQdHxG3BwQITo458cL7Xk9s?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=lgMuR5)<br>**Instante del que inicia:** 00:00<br>**Duración:** 07:20<br><br>**Resumen:**<br><br>El participante Pablo Abel Astocondor Bazan, de 12 años y residente de Pueblo Libre, valoró positivamente las mejoras visuales del Landing Page y destacó la propuesta dirigida a los padres como la parte que más llamó su atención. Al probar la aplicación, comprendió el flujo para completar las actividades, aunque señaló que las instrucciones podrían ser más claras. Durante la navegación por el perfil y las secciones de progreso, amigos y familia, mencionó haberse perdido en una ocasión y observó que algunas funciones todavía no estaban disponibles; aun así, no encontró botones o pantallas cuya función desconociera por completo. Respecto al ranking, recomendó hacerlo más dinámico e incorporar ligas similares a las de Duolingo para fomentar la competencia. La prueba de personalización del avatar estuvo limitada porque los accesorios aún no se visualizaban en el perfil. En general, sus observaciones apuntan a mejorar las instrucciones, completar las funciones pendientes y ofrecer una dinámica de competencia más atractiva. |
 
 
-**Tabla 249**
+**Tabla 250**
 
 *Entrevista de validación 2 del segmento de niños de primaria — noviembre de 2026 (Sprint 2).*
 
@@ -11577,13 +11587,13 @@ En esta sección se registran las entrevistas de validación realizadas a usuari
 
 
 
-Las entrevistas permitieron observar cómo los participantes usaban EcoMind y recoger sus opiniones. Los niños probaron las miniactividades y retos, consultaron su progreso y ranking, navegaron por el perfil y exploraron la comunidad, los eventos y la personalización del avatar. Las madres revisaron la información familiar, el perfil de sus hijos, las actividades completadas y pendientes, los eventos y las categorías de la tienda.
+Las entrevistas permitieron observar el uso de EcoMind y recoger las opiniones de los participantes. Los niños probaron las miniactividades y los retos, consultaron su progreso y ranking, y exploraron el perfil, la comunidad, los eventos y la personalización del avatar. Las madres y el padre entrevistado revisaron la información familiar, las actividades, los eventos y la tienda.
 
-En octubre se identificaron dificultades con las instrucciones, la navegación y la visualización de accesorios. En noviembre se volvió a revisar la aplicación durante el Sprint 2 y se recogieron nuevas observaciones, descritas en las fichas correspondientes.
+En octubre se identificaron dificultades con las instrucciones, la navegación y la visualización de accesorios. En noviembre, durante el Sprint 2, se recogieron nuevas observaciones. En diciembre, durante el Sprint 3, Pedro Eulogio Pablo evaluó Flutter. Encontró clara la inscripción familiar a eventos y sugirió mostrar más detalles del progreso de su hijo, añadir recordatorios y explicar mejor las compras.
 
-Las madres expresaron disposición a utilizar EcoMind con sus familias, y el niño señaló que las recompensas y el ranking podrían animarlo a volver. Estas respuestas muestran interés, pero no confirman un uso regular. Las sesiones permitieron detectar dificultades de interacción; no incluyeron un registro de uso fuera de las entrevistas ni un seguimiento de las acciones ambientales en casa. Por ello, todavía no se puede afirmar que se hayan consolidado hábitos ambientales.
+Los adultos expresaron interés en utilizar EcoMind con sus familias; Pedro indicó una probabilidad de uso de entre 4 y 5 sobre 5. El niño señaló que las recompensas y el ranking podrían animarlo a volver. Estas respuestas reflejan interés, pero no confirman un uso regular. Las entrevistas no incluyeron seguimiento de uso ni de acciones ambientales en casa, por lo que no permiten afirmar que se hayan consolidado hábitos.
 
-Todas las sesiones se realizaron con la aplicación Android publicada en la rama `main`: la versión `v1.0.0` en octubre y la versión `v2.0.0` en noviembre.
+Las sesiones de octubre y noviembre se realizaron con Android publicado en main: v1.0.0 y v2.0.0, respectivamente. La entrevista de diciembre se realizó con Flutter durante el Sprint 3.
 
 
 ### 4.3.3. Evaluaciones según heurísticas
@@ -11623,7 +11633,7 @@ No están incluidas en esta versión de la evaluación las siguientes tareas:
 **ESCALA DE SEVERIDAD:**
 Los errores serán puntuados tomando en cuenta la siguiente escala de severidad
 
-**Tabla 250**
+**Tabla 251**
 
 *Escala de severidad de los problemas de usabilidad.*
 
@@ -11637,7 +11647,7 @@ Los errores serán puntuados tomando en cuenta la siguiente escala de severidad
 
 **TABLA RESUMEN:**
 
-**Tabla 251**
+**Tabla 252**
 
 *Resumen de hallazgos de la evaluación heurística.*
 
@@ -11722,7 +11732,7 @@ En el Sprint 2 se incorporó el minijuego «Recoge residuos» mediante el commit
 
 *Minijuego «Recoge residuos».*
 
-<img src="assets/img/figures/sprint-2/Minijuegos.jpeg" alt="Minijuego Recoge residuos" width="200">
+<img src="assets/img/figures/sprint-2/Minijuegos.jpeg" alt="Minijuego Recoge residuos" width="300">
 
 **PROBLEMA #4: Las tarjetas de miembros de familia no permiten diferenciar roles visualmente**
 
@@ -11769,7 +11779,7 @@ Mostrar en el perfil una representación coherente con la apariencia actual del 
 
 *Perfil con los cosméticos equipados después de la corrección.*
 
-<img src="assets/img/figures/sprint-2/perfilquipado.png" alt="Perfil con cosméticos equipados" width="200">
+<img src="assets/img/figures/sprint-2/perfilquipado.png" alt="Perfil con cosméticos equipados" width="300">
 
 <div style="page-break-before: always;"></div>
 
@@ -11836,7 +11846,7 @@ El video comienza mostrando la Landing Page y sus principales secciones informat
 
 ### Secuencia de contenido
 
-**Tabla 252**
+**Tabla 253**
 
 *Secuencia del video About the Product.*
 
@@ -11877,7 +11887,7 @@ Posteriormente, los integrantes presentan sus testimonios individuales, en los q
 
 ### Secuencia de contenido
 
-**Tabla 253**
+**Tabla 254**
 
 *Secuencia del video About the Team.*
 
@@ -11904,7 +11914,7 @@ Posteriormente, los integrantes presentan sus testimonios individuales, en los q
 
 En esta sección se presentan los principales términos técnicos, metodológicos y de negocio utilizados durante el desarrollo de EcoMind. Su propósito es facilitar la comprensión del documento y mantener una terminología común entre el equipo, los usuarios y demás stakeholders.
 
-**Tabla 254**
+**Tabla 255**
 
 | Término | Definición |
 |---|---|
