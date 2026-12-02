@@ -61,7 +61,7 @@ Proyecto <br>
 
 **Período 202620**
 
-**Noviembre 2026**
+**Diciembre 2026**
 
 </div>
 
@@ -96,6 +96,10 @@ Proyecto <br>
 | 3.0.0    | 13/11/2026     | Leo Dulanto | docs: agregar y actualizar user stories <br> docs: actualizar Sprint Backlog 2 <br> docs: actualizar Product Backlog <br> docs: agregar Services Documentation Evidence for Sprint Review |
 | 3.0.0    | 13/11/2026     | Isabel Aponte | docs: agregar Video About the Product <br> docs: agregar Video About the Team <br> docs: actualizar descripciones de los videos y su evidencia |
 | 3.0.0    | 13/11/2026     | Katty Philco | docs: actualizar Student Outcome <br> docs: actualizar conclusiones y recomendaciones <br> docs: actualizar Project Report Collaboration Insights <br> docs: actualizar registro de versiones |
+| 4.0.0    | 18/11/2026     | Leo Dulanto | docs: agregar estructura del Sprint 3 |
+| 4.0.0    | 30/11/2026     | Isabel Aponte | docs: levantar observaciones de la retroalimentación y actualizar evidencias de validación |
+| 4.0.0    | 01/12/2026     | Isabel Aponte | docs: agregar evidencias de rendimiento de la aplicación Android <br> fix: corregir instrucciones de medición de rendimiento en Android <br> docs: corregir imagen |
+| 4.0.0    | 02/12/2026     | Isabel Aponte, Alejandra Astocondor, Leo Dulanto, Katty Philco | docs: agregar entrevista de validación de la aplicación Flutter del Sprint 3 <br> docs: levantar observaciones <br> docs: agregar Sprint 3 <br> docs: actualizar Sprint 3 <br> docs: actualizar Student Outcome <br> docs: agregar entrevistado Pedro en el resumen de entrevistas <br> docs: actualizar video About the Product, enlaces y evidencias <br> docs: agregar Execution Evidence for Sprint Review del Sprint 3 <br> docs: agregar evidencias del Sprint Backlog 3 <br> docs: actualizar registro de versiones |
 
 <div style="page-break-before: always;"></div>
 
