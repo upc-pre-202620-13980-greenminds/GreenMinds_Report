@@ -172,7 +172,7 @@ Se incorporaron la planificación, el Sprint Backlog 3, los commits, las pruebas
 
 **Capítulo I: Presentación**  
 1.1. [Startup Profile](#11-startup-profile)  
-1.1.1. [Descripción de la Startup](#111-descripción-de-la-startup)  
+1.1.1. [Descripción de la Startup](#111-descripción-del-startup)  
 1.1.2. [Perfiles de integrantes del equipo](#112-perfiles-de-integrantes-del-equipo)  
 1.2. [Solution Profile](#12-solution-profile)  
 1.2.1. [Antecedentes y problemática](#121-antecedentes-y-problemática)  
@@ -10702,7 +10702,7 @@ La tabla incluye los commits que modificaron archivos de prueba durante el Sprin
 | Android | f273074 | beabf47 | La revisión ejecutada es ancestro de la revisión de referencia. |
 | Flutter | 2ab1e5a | 5c53468 | La revisión ejecutada es ancestro de la revisión de referencia. |
 
-Los resultados de la Tabla 242 corresponden a las revisiones ejecutadas. El [registro de trazabilidad](assets/evidence/revision-docente/trazabilidad.json) conserva los hashes completos y los cambios entre esas revisiones y las de referencia.
+Los resultados de la Tabla 242 corresponden a las revisiones ejecutadas, identificadas en el [registro de pruebas del Sprint 2](assets/evidence/sprint-2/test-results.json). La tabla anterior relaciona esas revisiones con las utilizadas como referencia en el informe.
 
 **Ejecución de la suite**
 
@@ -11778,19 +11778,19 @@ Esta sección presenta las evidencias de ejecución de EcoMind en Flutter corres
   <tr style="break-inside: avoid; page-break-inside: avoid;">
     <td align="center" valign="top">
       <strong>Figura 244</strong><br>
-      <em>Achivements Flutter</em><br>
+      <em>Logros en Flutter</em><br>
       <a href="assets/img/figures/sprint-3/execution_flutter_achivements.png"><img src="assets/img/figures/sprint-3/execution_flutter_achivements.png" alt="Achivements flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
     <td align="center" valign="top">
       <strong>Figura 245</strong><br>
-      <em>Notifications Flutter</em><br>
+      <em>Notificaciones en Flutter</em><br>
       <a href="assets/img/figures/sprint-3/execution_flutter_notifications.png"><img src="assets/img/figures/sprint-3/execution_flutter_notifications.png" alt="Notifications flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
     </td>
   </tr>
 </table>
 </div>
 
-**Bounded Context Community:** Comunidad esta dividido en 2 tipos de comunidades, locales y de tópicos, las cuales se diferencian por ciertas reglas dentro de ellas. Funcionalidades que tiene cada comunidad es creación y participación en eventos, adquirir logros comunitarios, post comunitarios y participación en metas comunitarias.
+**Bounded Context Community:** Incluye comunidades locales y por tópico, con sus respectivas reglas de participación. Las capturas muestran la creación de comunidades y eventos, el chat y la consulta de publicaciones.
 
 <div style="break-inside: avoid; page-break-inside: avoid;">
 <table align="center" style="break-inside: avoid; page-break-inside: avoid;">
