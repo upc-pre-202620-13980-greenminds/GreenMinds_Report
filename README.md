@@ -11455,7 +11455,7 @@ En esta sección se muestran los aportes de cada integrante en los repositorios 
 
 ![Sprint2_Contributors](assets/img/figures/CollabSprint2Backend1.png)
 
-**Figura 231**
+**Figura 230**
 
 *Actividad del repositorio del Backend durante el Sprint 2.*
 
@@ -11636,6 +11636,212 @@ Comando de ejecución: <code>flutter test test/core test/features/quests test/fe
 
 Esta sección presenta las evidencias de ejecución de EcoMind en Flutter correspondientes al Sprint 3. El recorrido se centra en las funciones dirigidas a padres de familia: planificación y participación en retos, consulta de aprendizaje, personalización del avatar, gestión de amigos e invitaciones, participación en comunidades y metas, y seguimiento del progreso, los rankings y las recompensas.
 
+[Video de ejecución del Sprint 3](https://youtu.be/KIBbEMm6ALs)
+
+**Bounded Context IAM:** Se tienen las pantallas de registro, inicio de sesión, verificación de cuenta y recuperar contraseña.
+
+<div style="break-inside: avoid; page-break-inside: avoid;">
+<table align="center" style="break-inside: avoid; page-break-inside: avoid;">
+  <tr style="break-inside: avoid; page-break-inside: avoid;">
+    <td align="center" valign="top">
+      <strong>Figura 231</strong><br>
+      <em>Sign in Flutter</em><br>
+      <a href="assets/img/figures/sprint-3/execution_flutter_sign_in.png"><img src="assets/img/figures/sprint-3/execution_flutter_sign_in.png" alt="Sign in flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
+    </td>
+    <td align="center" valign="top">
+      <strong>Figura 232</strong><br>
+      <em>Sign up Flutter</em><br>
+      <a href="assets/img/figures/sprint-3/execution_flutter_sign_up.png"><img src="assets/img/figures/sprint-3/execution_flutter_sign_up.png" alt="Sign up flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
+    </td>
+  </tr>
+</table>
+</div>
+
+<div style="break-inside: avoid; page-break-inside: avoid;">
+<table align="center" style="break-inside: avoid; page-break-inside: avoid;">
+  <tr style="break-inside: avoid; page-break-inside: avoid;">
+    <td align="center" valign="top">
+      <strong>Figura 233</strong><br>
+      <em>Verification account Flutter</em><br>
+      <a href="assets/img/figures/sprint-3/execution_flutter_verification.png"><img src="assets/img/figures/sprint-3/execution_flutter_verification.png" alt="Verification Account flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
+    </td>
+    <td align="center" valign="top">
+      <strong>Figura 234</strong><br>
+      <em>Recovery password Flutter</em><br>
+      <a href="assets/img/figures/sprint-3/execution_flutter_forgot_password.png"><img src="assets/img/figures/sprint-3/execution_flutter_forgot_password.png" alt="Recoery password flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
+    </td>
+  </tr>
+</table>
+</div>
+
+**Bounded Context Quest:** Esta el recorrido para realizar actividades, minujuegos, y más según las preferencias del usuario. Además tras culminar alguno se brinda las recompensas especificadas al usuario.
+
+<div style="break-inside: avoid; page-break-inside: avoid;">
+<table align="center" style="break-inside: avoid; page-break-inside: avoid;">
+  <tr style="break-inside: avoid; page-break-inside: avoid;">
+    <td align="center" valign="top">
+      <strong>Figura 235</strong><br>
+      <em>Quests home Flutter</em><br>
+      <a href="assets/img/figures/sprint-3/execution_flutter_quest_home.png"><img src="assets/img/figures/sprint-3/execution_flutter_quest_home.png" alt="Quests home flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
+    </td>
+    <td align="center" valign="top">
+      <strong>Figura 236</strong><br>
+      <em>Quests search Flutter</em><br>
+      <a href="assets/img/figures/sprint-3/execution_flutter_quest_search.png"><img src="assets/img/figures/sprint-3/execution_flutter_quest_search.png" alt="Quests search flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
+    </td>
+    <td align="center" valign="top">
+      <strong>Figura 237</strong><br>
+      <em>Quest Flutter</em><br>
+      <a href="assets/img/figures/sprint-3/execution_flutter_quest.png"><img src="assets/img/figures/sprint-3/execution_flutter_quest.png" alt="Quest flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
+    </td>
+  </tr>
+</table>
+</div>
+
+**Bounded Context Learning:** El usuario puede acceder a distintos tipos de materiales educativos, y cuenta con filtros para una búsqueda más sencilla al igual que la posibilidad de marcar como favorito los materiales que desee.
+
+<div style="break-inside: avoid; page-break-inside: avoid;">
+<table align="center" style="break-inside: avoid; page-break-inside: avoid;">
+  <tr style="break-inside: avoid; page-break-inside: avoid;">
+    <td align="center" valign="top">
+      <strong>Figura 238</strong><br>
+      <em>Learning Flutter</em><br>
+      <a href="assets/img/figures/sprint-3/execution_flutter_learning.png"><img src="assets/img/figures/sprint-3/execution_flutter_learning.png" alt="Learning flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
+    </td>
+    <td align="center" valign="top">
+      <strong>Figura 239</strong><br>
+      <em>Specific Material Flutter</em><br>
+      <a href="assets/img/figures/sprint-3/execution_flutter_learning_specific.png"><img src="assets/img/figures/sprint-3/execution_flutter_learning_specific.png" alt="Specific material flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
+    </td>
+  </tr>
+</table>
+</div>
+
+**Bounded Context Gamification:** Tenemos 4 tipos de ranking especificos (local, global, amigos y familia), dentro de cada uno se puede filtrar por un apartado de tiempo, de forma que los usuarios tengas distintas posibilidades de motivación con una competencia sana. Además de el manejo de logros, progreso y ajustes.
+
+<div style="break-inside: avoid; page-break-inside: avoid;">
+<table align="center" style="break-inside: avoid; page-break-inside: avoid;">
+  <tr style="break-inside: avoid; page-break-inside: avoid;">
+    <td align="center" valign="top">
+      <strong>Figura 240</strong><br>
+      <em>Ranking Flutter</em><br>
+      <a href="assets/img/figures/sprint-3/execution_flutter_ranking.png"><img src="assets/img/figures/sprint-3/execution_flutter_ranking.png" alt="Ranking flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
+    </td>
+    <td align="center" valign="top">
+      <strong>Figura 241</strong><br>
+      <em>Progress Flutter</em><br>
+      <a href="assets/img/figures/sprint-3/execution_flutter_progress.png"><img src="assets/img/figures/sprint-3/execution_flutter_progress.png" alt="Progress flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
+    </td>
+  </tr>
+</table>
+</div>
+
+<div style="break-inside: avoid; page-break-inside: avoid;">
+<table align="center" style="break-inside: avoid; page-break-inside: avoid;">
+  <tr style="break-inside: avoid; page-break-inside: avoid;">
+    <td align="center" valign="top">
+      <strong>Figura 242</strong><br>
+      <em>Achivements Flutter</em><br>
+      <a href="assets/img/figures/sprint-3/execution_flutter_achivements.png"><img src="assets/img/figures/sprint-3/execution_flutter_achivements.png" alt="Achivements flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
+    </td>
+    <td align="center" valign="top">
+      <strong>Figura 243</strong><br>
+      <em>Notifications Flutter</em><br>
+      <a href="assets/img/figures/sprint-3/execution_flutter_notifications.png"><img src="assets/img/figures/sprint-3/execution_flutter_notifications.png" alt="Notifications flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
+    </td>
+  </tr>
+</table>
+</div>
+
+**Bounded Context Community:** Comunidad esta dividido en 2 tipos de comunidades, locales y de tópicos, las cuales se diferencian por ciertas reglas dentro de ellas. Funcionalidades que tiene cada comunidad es creación y participación en eventos, adquirir logros comunitarios, post comunitarios y participación en metas comunitarias.
+
+<div style="break-inside: avoid; page-break-inside: avoid;">
+<table align="center" style="break-inside: avoid; page-break-inside: avoid;">
+  <tr style="break-inside: avoid; page-break-inside: avoid;">
+    <td align="center" valign="top">
+      <strong>Figura 244</strong><br>
+      <em>Community home Flutter</em><br>
+      <a href="assets/img/figures/sprint-3/execution_flutter_community_home.png"><img src="assets/img/figures/sprint-3/execution_flutter_community_home.png" alt="Community home flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
+    </td>
+    <td align="center" valign="top">
+      <strong>Figura 245</strong><br>
+      <em>Create event Flutter</em><br>
+      <a href="assets/img/figures/sprint-3/execution_flutter_create_event.png"><img src="assets/img/figures/sprint-3/execution_flutter_create_event.png" alt="Create event flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
+    </td>
+    <td align="center" valign="top">
+      <strong>Figura 246</strong><br>
+      <em>Topic communities list Flutter</em><br>
+      <a href="assets/img/figures/sprint-3/execution_flutter_topic_communities.png"><img src="assets/img/figures/sprint-3/execution_flutter_topic_communities.png" alt="Topic communities list flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
+    </td>
+  </tr>
+</table>
+</div>
+
+<div style="break-inside: avoid; page-break-inside: avoid;">
+<table align="center" style="break-inside: avoid; page-break-inside: avoid;">
+  <tr style="break-inside: avoid; page-break-inside: avoid;">
+    <td align="center" valign="top">
+      <strong>Figura 247</strong><br>
+      <em>Create topic community Flutter</em><br>
+      <a href="assets/img/figures/sprint-3/execution_flutter_create_community.png"><img src="assets/img/figures/sprint-3/execution_flutter_create_community.png" alt="Create topic community flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
+    </td>
+    <td align="center" valign="top">
+      <strong>Figura 248</strong><br>
+      <em>Temporal chat Flutter</em><br>
+      <a href="assets/img/figures/sprint-3/execution_flutter_chat.png"><img src="assets/img/figures/sprint-3/execution_flutter_chat.png" alt="Temporal chat flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
+    </td>
+  </tr>
+</table>
+</div>
+
+**Bounded Context Monetization:** En monetizacion hay 3 vistas donde el usuario puede adquirir distintos articulos, la primera para la compra cósmeticos, la segunda de mutiplicadores o beneficios a la cuenta y la tercera para adquisición de gemas.
+
+<div style="break-inside: avoid; page-break-inside: avoid;">
+<table align="center" style="break-inside: avoid; page-break-inside: avoid;">
+  <tr style="break-inside: avoid; page-break-inside: avoid;">
+    <td align="center" valign="top">
+      <strong>Figura 249</strong><br>
+      <em>Cosmetics shop Flutter</em><br>
+      <a href="assets/img/figures/sprint-3/execution_flutter_cosmetics.png"><img src="assets/img/figures/sprint-3/execution_flutter_cosmetics.png" alt="Cosmetics shop flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
+    </td>
+    <td align="center" valign="top">
+      <strong>Figura 250</strong><br>
+      <em>Multipliers shop Flutter</em><br>
+      <a href="assets/img/figures/sprint-3/execution_flutter_multipliers.png"><img src="assets/img/figures/sprint-3/execution_flutter_multipliers.png" alt="Multipliers shop flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
+    </td>
+    <td align="center" valign="top">
+      <strong>Figura 251</strong><br>
+      <em>Gems shop Flutter</em><br>
+      <a href="assets/img/figures/sprint-3/execution_flutter_gems.png"><img src="assets/img/figures/sprint-3/execution_flutter_gems.png" alt="Gems shop flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
+    </td>
+  </tr>
+</table>
+</div>
+
+**Bounded Context Users:** En users cuenta con 3 pestañas principales, en las cuales cada usuario administra su perfil: Perfil, amigos y familia.
+
+<div style="break-inside: avoid; page-break-inside: avoid;">
+<table align="center" style="break-inside: avoid; page-break-inside: avoid;">
+  <tr style="break-inside: avoid; page-break-inside: avoid;">
+    <td align="center" valign="top">
+      <strong>Figura 252</strong><br>
+      <em>Profile Flutter</em><br>
+      <a href="assets/img/figures/sprint-3/execution_flutter_profile.png"><img src="assets/img/figures/sprint-3/execution_flutter_profile.png" alt="Profile flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
+    </td>
+    <td align="center" valign="top">
+      <strong>Figura 253</strong><br>
+      <em>Friends Flutter</em><br>
+      <a href="assets/img/figures/sprint-3/execution_flutter_friends.png"><img src="assets/img/figures/sprint-3/execution_flutter_friends.png" alt="Friends flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
+    </td>
+    <td align="center" valign="top">
+      <strong>Figura 254</strong><br>
+      <em>Family Flutter</em><br>
+      <a href="assets/img/figures/sprint-3/execution_flutter_family.png"><img src="assets/img/figures/sprint-3/execution_flutter_family.png" alt="Family flutter" width="200" height="445" style="height: auto; max-height: none; vertical-align: top;"></a>
+    </td>
+  </tr>
+</table>
+</div>
+
 #### 4.2.3.7. Services Documentation Evidence for Sprint Review
 
 Flutter utiliza los servicios de EcoMind mediante solicitudes HTTP autenticadas con JWT. Los repositorios de cada módulo traducen las respuestas de la API a sus modelos de dominio y coordinan el estado presentado en las pantallas.
@@ -11787,7 +11993,7 @@ En el Sprint 3, la validación se centró en el segmento de padres de familia, a
 | **Entrevistada N°1:** Yolanda Nely Mota Granados<br>**Edad:** 52 años<br>**Ubicación:** Surquillo, Lima<br>**Entrevistadora:** Katty Philco<br>**Fecha de la entrevista:** 09/10/2026<br>**Plataforma evaluada:** Android<br><br>**Entrevista:** [Video de la entrevista de validación Nro. 1 - Yolanda Nely Mota Granados](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202416107_upc_edu_pe/IQD6MW-bHvTgTLIvTWB1yt1yAdBEq5G0st9w9zk0MEyuoXs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=BSMdpw)<br>**Instante del que inicia:** 00:58<br>**Duración:** 05:48<br><br>**Resumen:**<br><br>La entrevistada es Yolanda Nely Mota Granados, una madre de familia de 52 años que vive en Surquillo. Tras explorar la Landing Page, comprendió con claridad que EcoMind busca enseñar a los niños y a la familia a adoptar hábitos de cuidado del medio ambiente.<br><br>Al usar la aplicación, identificó sin dificultad la información familiar y el perfil de su hijo, y valoró positivamente la variedad de contenidos, retos, reuniones y comunidades. Indicó que el seguimiento al aprendizaje de su hija necesita mejoras para ser más efectivo. En comunidad logró crear comunidades, pero no comprendió el flujo para inscribir a su familia en los eventos del mapa.<br><br>Respecto a la gamificación, encontró con facilidad su posición en el ranking y señaló que ver los puestos la motiva a seguir participando. Le pareció atractiva la dinámica de la tienda y las gemas, aunque manifestó desconfianza ante el uso de tarjetas de crédito o pagos de dinero dentro de la plataforma.<br><br>Consideró que la aplicación es relevante tanto para los padres como para los niños, pero sintió confusión al navegar para encontrar secciones específicas. Por ello sugirió simplificar la interfaz para que los adultos aprendan a usarla más rápido. Propuso además incluir una función de comunicación familiar que permita enviarse recordatorios directos sobre acciones sostenibles en el hogar, como apagar las luces o cerrar los caños.<br><br>Calificó con 5 sobre 5 la probabilidad de usar EcoMind con regularidad junto a su familia, por su interés en promover la conservación ambiental y por el ahorro práctico de recursos en su hogar. |
 
  
-**Tabla 246**
+**Tabla 253**
 
 *Entrevista de validación 2 del segmento de padres de familia — Victoria Margarita Espino, sesión de Octubre de 2026.*
 
@@ -11797,7 +12003,7 @@ En el Sprint 3, la validación se centró en el segmento de padres de familia, a
 | **Entrevistada N°2:** Victoria Margarita Espino Huatay<br>**Edad:** 48 años<br>**Ubicación:** Cercado de Lima, Lima<br>**Entrevistador:** Leo Dulanto<br>**Fecha de la entrevista:** 10/10/2026<br>**Plataforma evaluada:** Android<br><br>**Entrevista:** [Video de la entrevista de validación Nro. 2 - Victoria Margarita Espino Huatay](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410254_upc_edu_pe/IQC9SgS6nYfDTp7hD7eLSh_MAc0A8W4XPyXCXk_WpS7A6EA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=CaeIDB)<br>**Instante del que inicia:** 00:00<br>**Duración:** 07:13<br><br>**Resumen:**<br><br>La participante Margarita Espino, residente del Cercado de Lima, consideró que la aplicación promueve el trabajo en equipo, la competencia sana y la participación de toda la familia. Le pareció intuitivo y gráfico el seguimiento del progreso y las actividades, y valoró que los eventos permitan inscripciones individuales o familiares. También señaló que el ranking podría motivar a los niños a participar en actividades ambientales y alejarse un poco de los videojuegos. Calificó con 5 de 5 su probabilidad de usar la aplicación con su familia y dijo que estaría dispuesta a realizar compras dentro de ella. Como principal mejora, recomendó añadir etiquetas o indicaciones a algunos botones e íconos para que los nuevos usuarios comprendan su función; en general, considera que la aplicación está bien orientada y no cambiaría su enfoque. |
 
 
-**Tabla 247**
+**Tabla 254**
 
 *Entrevista de validación 3 del segmento de padres de familia — Victoria Margarita Espino, sesión de noviembre de 2026 (Sprint 2).*
 
@@ -11807,7 +12013,7 @@ En el Sprint 3, la validación se centró en el segmento de padres de familia, a
 | **Entrevistada:** Victoria Margarita Espino Huatay<br>**Edad:** 48 años<br>**Ubicación:** Cercado de Lima, Lima<br>**Entrevistador:** Leo Dulanto<br>**Fecha de la entrevista:** 13/11/2026<br>**Plataforma evaluada:** Android<br><br>**Entrevista:** [Video de la entrevista de validación Nro. 3 - Victoria Margarita Espino Huatay](https://www.youtube.com/watch?v=ka64mrSBZTc)<br>**Instante del que inicia:** 00:00<br>**Duración:** 16:13.<br><br>**Resumen:**<br><br>Victoria Margarita Espino consideró que la aplicación estaba bastante completa y que sus contenidos eran apropiados para los segmentos propuestos. Sugirió ampliar el rango de edad del público objetivo para llegar a más usuarios. Durante el recorrido por las funciones de la aplicación, señaló que no tuvo dificultades. |
 
 
-**Tabla 248**
+**Tabla 255**
 
 *Entrevista de validación 4 del segmento de padres de familia — Pedro Eulogio Pablo, diciembre de 2026 (Sprint 3).*
 
@@ -11820,7 +12026,7 @@ En el Sprint 3, la validación se centró en el segmento de padres de familia, a
 #### Segmento: Niños de primaria
 <br>
 
-**Tabla 249**
+**Tabla 256**
 
 *Entrevista de validación 1 del segmento de niños de primaria — octubre de 2026.*
 
@@ -11830,7 +12036,7 @@ En el Sprint 3, la validación se centró en el segmento de padres de familia, a
 | **Entrevistado:** Pablo Abel Astocondor Bazan<br>**Edad:** 12 años<br>**Ubicación:** Pueblo Libre, Lima<br>**Entrevistadora:** Alejandra Astocondor<br>**Fecha de la entrevista:** 10/10/2026<br>**Plataforma evaluada:** Android<br><br>**Entrevista:** [Video de la entrevista de validación Nro. 1 - Pablo Astocondor](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410678_upc_edu_pe/IQB2Yd017FxJSLhZ88neGjwnAQdHxG3BwQITo458cL7Xk9s?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=lgMuR5)<br>**Instante del que inicia:** 00:00<br>**Duración:** 07:20<br><br>**Resumen:**<br><br>El participante Pablo Abel Astocondor Bazan, de 12 años y residente de Pueblo Libre, valoró positivamente las mejoras visuales del Landing Page y destacó la propuesta dirigida a los padres como la parte que más llamó su atención. Al probar la aplicación, comprendió el flujo para completar las actividades, aunque señaló que las instrucciones podrían ser más claras. Durante la navegación por el perfil y las secciones de progreso, amigos y familia, mencionó haberse perdido en una ocasión y observó que algunas funciones todavía no estaban disponibles; aun así, no encontró botones o pantallas cuya función desconociera por completo. Respecto al ranking, recomendó hacerlo más dinámico e incorporar ligas similares a las de Duolingo para fomentar la competencia. La prueba de personalización del avatar estuvo limitada porque los accesorios aún no se visualizaban en el perfil. En general, sus observaciones apuntan a mejorar las instrucciones, completar las funciones pendientes y ofrecer una dinámica de competencia más atractiva. |
 
 
-**Tabla 250**
+**Tabla 257**
 
 *Entrevista de validación 2 del segmento de niños de primaria — noviembre de 2026 (Sprint 2).*
 
@@ -11887,7 +12093,7 @@ No están incluidas en esta versión de la evaluación las siguientes tareas:
 **ESCALA DE SEVERIDAD:**
 Los errores serán puntuados tomando en cuenta la siguiente escala de severidad
 
-**Tabla 257**
+**Tabla 258**
 
 *Escala de severidad de los problemas de usabilidad.*
 
@@ -11901,7 +12107,7 @@ Los errores serán puntuados tomando en cuenta la siguiente escala de severidad
 
 **TABLA RESUMEN:**
 
-**Tabla 258**
+**Tabla 259**
 
 *Resumen de hallazgos de la evaluación heurística.*
 
@@ -11925,7 +12131,7 @@ Los errores serán puntuados tomando en cuenta la siguiente escala de severidad
 
 Al completar retos o actividades, el sistema actualiza las rachas y puntos obtenidos; sin embargo, estos cambios no se muestran de una forma suficientemente visible para el usuario. Esto reduce la sensación de logro y dificulta percibir el avance dentro de la aplicación.
 
-**Figura 229**
+**Figura 255**
 
 *Visibilidad del progreso al completar actividades.*
 
@@ -11945,7 +12151,7 @@ Implementar animaciones, barras de progreso o indicadores visuales que muestren 
 
 Los eventos mostrados en la sección de comunidad presentan información resumida, lo que dificulta conocer todos los detalles relevantes antes de participar. El usuario debe inferir información o explorar más de lo necesario para comprender completamente cada evento.
 
-**Figura 232**
+**Figura 256**
 
 *Información disponible sobre eventos comunitarios.*
 
@@ -11968,7 +12174,7 @@ El commit [0fdaee6](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_A
 
 Las actividades disponibles dentro de la aplicación se presentan principalmente como formularios o cuestionarios, sin comunicar con suficiente claridad qué acción debe realizar el usuario para cumplir el reto. Esta presentación dificulta relacionar la actividad con un desafío ambiental concreto y comprender su objetivo, más allá de responder preguntas.
 
-**Figura 233**
+**Figura 257**
 
 *Presentación de las actividades y retos.*
 
@@ -11982,7 +12188,7 @@ Presentar cada reto con un objetivo ambiental concreto, instrucciones en lenguaj
 
 En el Sprint 2 se incorporó el minijuego «Recoge residuos» mediante el commit [ee75120](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Android/commit/ee751208fd657a03a996e21b9cb888b7891373b4), del 11/11/2026, incluido en Android `v2.0.0`. El minijuego presenta instrucciones, un puntaje objetivo y un límite de tiempo, e introduce una dinámica de desafío basada en la acción.
 
-**Figura 234**
+**Figura 258**
 
 *Minijuego «Recoge residuos».*
 
@@ -11997,7 +12203,7 @@ En el Sprint 2 se incorporó el minijuego «Recoge residuos» mediante el commit
 
 En la sección de familia, las tarjetas de los miembros se presentan con un diseño visual idéntico en cuanto a color, tamaño y estructura. Aunque incluyen una etiqueta de rol, el usuario debe leer cada tarjeta para distinguir a los padres de los hijos, lo que dificulta reconocer rápidamente los roles al revisar el grupo familiar.
 
-**Figura 235**
+**Figura 259**
 
 *Tarjetas de integrantes de la familia.*
 
@@ -12016,7 +12222,7 @@ Incorporar un distintivo visual consistente para cada rol familiar, como un íco
 
 Durante la primera entrevista de validación, la apariencia del avatar en el perfil no reflejaba los accesorios que se indicaban como equipados. Esta diferencia impide al usuario comprobar visualmente cuál es el estado actual de su avatar. La evaluación considera la visualización del perfil, sin revisar el proceso de equipamiento de accesorios.
 
-**Figura 236**
+**Figura 260**
 
 *Visualización del avatar en el perfil.*
 
@@ -12029,7 +12235,7 @@ Mostrar en el perfil una representación coherente con la apariencia actual del 
 
 **Seguimiento:** La visualización de los accesorios equipados se corrigió en Android mediante el commit [bccc7ca](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Android/commit/bccc7cab81d7b9359b7134bdfee9b1960a51b73d), del 12/11/2026, incluido en la versión `v2.0.0`. El cambio permite representar en el perfil los cosméticos equipados en cabeza, cuerpo y accesorios.
 
-**Figura 237**
+**Figura 261**
 
 *Perfil con los cosméticos equipados después de la corrección.*
 
@@ -12097,13 +12303,13 @@ El video comienza mostrando la Landing Page y sus principales secciones informat
 </p>
 
 <p align="center">
-  <strong>Figura 234.</strong> Video About the Product de EcoMind.<br>
+  <strong>Figura 262.</strong> Video About the Product de EcoMind.<br>
   <strong>Nota.</strong> Elaboración propia.
 </p>
 
 ### Secuencia de contenido
 
-**Tabla 253**
+**Tabla 260**
 
 *Secuencia del video About the Product.*
 
@@ -12138,13 +12344,13 @@ Posteriormente, los integrantes presentan sus testimonios individuales, en los q
 </p>
 
 <p align="center">
-  <strong>Figura 235.</strong> Video About the Team de GreenMinds.<br>
+  <strong>Figura 263.</strong> Video About the Team de GreenMinds.<br>
   <strong>Nota.</strong> Elaboración propia.
 </p>
 
 ### Secuencia de contenido
 
-**Tabla 254**
+**Tabla 261**
 
 *Secuencia del video About the Team.*
 
@@ -12171,7 +12377,7 @@ Posteriormente, los integrantes presentan sus testimonios individuales, en los q
 
 En esta sección se presentan los principales términos técnicos, metodológicos y de negocio utilizados durante el desarrollo de EcoMind. Su propósito es facilitar la comprensión del documento y mantener una terminología común entre el equipo, los usuarios y demás stakeholders.
 
-**Tabla 255**
+**Tabla 262**
 
 | Término | Definición |
 |---|---|
