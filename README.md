@@ -11590,6 +11590,7 @@ La implementación del Sprint 3 se encuentra en los repositorios [EcoMind_Flutte
 | EcoMind_Flutter | [e18d549](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/e18d54936a780bd0c86651a0d739453145c2e4c6) | style(learning): improve tutorial design | IsabelAponte234 | 2026-11-30 |
 | EcoMind_Flutter | [764bbd4](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/764bbd4a9bab2a5b0faf6ffe13137649e2f3b804) | fix(flutter): correct tutorial counter and gem package images | ialuisa-lab | 2026-11-30 |
 | EcoMind_Flutter | [da540d7](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/da540d723dd149613f09bfb9ce10c4e2a9f78cf7) | feat: create topic communities by parents | Leotens | 2026-11-30 |
+| EcoMind_Backend | [565fff1](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Backend/commit/565fff1d6f0edcb6505e9a7fa59ad5a3dcec03d2) | fix(payments): validate PayPal order amount | IsabelAponte234 | 2026-11-30 |
 | EcoMind_Flutter | [0bc5aa5](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/0bc5aa5461fdb39c597cac18e2ab268deca6b7d5) | feat: collaborative quests | AleeAsto | 2026-12-01 |
 | EcoMind_Flutter | [5190b86](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/5190b86ef4f88a0c412c8cd84b1d94e1ec168a3b) | feat: family plan | AleeAsto | 2026-12-01 |
 | EcoMind_Flutter | [a836aa0](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/a836aa03af126518df472c87cd632f5c284511b2) | fix: reduce repeated loading and adjust home layout | AleeAsto | 2026-12-01 |
@@ -11631,7 +11632,6 @@ La implementación del Sprint 3 se encuentra en los repositorios [EcoMind_Flutte
 | EcoMind_Flutter | [09bd33b](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/09bd33bb59688d4b0e5e303e9aba857c09dddf9a) | feat(settings): open the original EcoMind support contacts | Mauricio Pajes | 2026-12-02 |
 | EcoMind_Flutter | [08c429a](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/08c429ab75277a84b7a4a8868ed9cdc3eb8f097b) | refactor: align community structure | Leotens | 2026-12-02 |
 | EcoMind_Flutter | [b902b8a](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Flutter/commit/b902b8a76c567e35ed45a8a830d87b14dd1116c8) | fix: improve event modal | Leotens | 2026-12-02 |
-| EcoMind_Backend | [565fff1](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Backend/commit/565fff1d6f0edcb6505e9a7fa59ad5a3dcec03d2) | fix(payments): validate PayPal order amount | IsabelAponte234 | 2026-11-30 |
 | EcoMind_Backend | [ab13da5](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Backend/commit/ab13da53be265a11cbd6ac46e45065afad67fe42) | feat(gamification): expose the next weekly streak bonus | Mauricio Pajes | 2026-12-02 |
 
 La tabla reúne 50 commits de implementación: 48 de Flutter y 2 del backend excluyendo los commits de fusión.
