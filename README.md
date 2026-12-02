@@ -151,6 +151,18 @@ Asimismo, los integrantes revisaron y complementaron las secciones del informe p
 
 ![av2_report](assets/img/figures/av2_report.png)
 
+*TB2*
+
+Durante la entrega TB2, el equipo actualizó el informe para documentar el Sprint 3 y la ampliación de EcoMind en Flutter para padres de familia. La distribución por aspectos permitió reunir los aportes de retos, comunidad, gamificación, monetización, aprendizaje y perfil, relacionando las funcionalidades con las historias de usuario, las tareas del sprint y sus evidencias de implementación.
+
+El trabajo de documentación incorporó la planificación, el Sprint Backlog 3, las referencias a commits, las pruebas y las capturas de ejecución de Flutter. También se actualizaron el Student Outcome 7, las conclusiones, los anexos y las secciones de validación y presentación del producto y del equipo. La documentación de servicios y despliegue conserva la relación entre el cliente Flutter y el Backend API compartido en Azure.
+
+**Figura 4**
+
+*Contribuciones del equipo al informe durante TB2.*
+
+![tb2_report](assets/img/figures/tb2_report.png)
+
 <div style="page-break-before: always;"></div>
 
 # Tabla de contenidos
@@ -11900,7 +11912,31 @@ Durante el Sprint 3 se mantiene el entorno de despliegue utilizado en el [Sprint
 
 #### 4.2.3.9. Team Collaboration Insights during Sprint
 
-Esta sección reúne los aportes del equipo durante el Sprint 3 en la aplicación Flutter de EcoMind. La colaboración se organiza por los aspectos de retos, comunidad, gamificación, monetización, aprendizaje y perfil, manteniendo la distribución de responsabilidades y la integración con los servicios compartidos del proyecto.
+Esta sección reúne los aportes del equipo durante el Sprint 3 en la aplicación Flutter de EcoMind y su backend. La colaboración se organiza por los aspectos de retos, comunidad, gamificación, monetización, aprendizaje y perfil, manteniendo la distribución de responsabilidades y la integración con los servicios compartidos del proyecto.
+
+**Figura 256**
+
+*Pulso en el repositorio de la aplicación flutter.*
+
+![sprint3_flutter_evidence1](assets/img/figures/flutterpulse.png)
+
+**Figura 257**
+
+*Colaboradores en el repositorio de la aplicación flutter.*
+
+![sprint3_flutter_evidence2](assets/img/figures/fluttercontributors.png)
+
+**Figura 258**
+
+*Pulso en el repositorio del Backend*
+
+![sprint3_back_evidence1](assets/img/figures/backsprint3pulse.png)
+
+**Figura 259**
+
+*Colaboradores en el repositorio del Backend*
+
+![sprint3_back_evidence2](assets/img/figures/backsprint3contri.png)
 
 ## 4.3. Validation Interviews
 
@@ -12274,25 +12310,19 @@ Mostrar en el perfil una representación coherente con la apariencia actual del 
 
 ## Conclusiones
 
-La revisión del dominio permitió separar responsabilidades distintas y reunir aquellas que compartían un mismo propósito. Como resultado, se definieron bounded contexts con límites y funciones más claros.
+La investigación con estudiantes y padres de familia permitió orientar EcoMind hacia el aprendizaje ambiental mediante retos, materiales educativos y participación familiar. Las entrevistas, las User Personas y los flujos de usuario guiaron el diseño de Android para estudiantes y de Flutter para padres, manteniendo una propuesta común con recorridos adecuados a cada segmento.
 
-La documentación de capas, componentes, clases y bases de datos permitió registrar las principales decisiones de arquitectura y aclarar la comunicación entre los contextos.
+La aplicación de Domain-Driven Design permitió organizar la solución en siete bounded contexts: IAM, Users, Learning, Quests, Community, Gamification y Monetization. Los canvases, el Context Map y los diagramas de capas, componentes, clases y datos hicieron explícitas sus responsabilidades y facilitaron la distribución del trabajo entre los integrantes.
 
-El Context Map permitió comprobar que las integraciones planteadas mantienen separadas las reglas de cada dominio y favorecen una evolución independiente de los módulos.
+Android y Flutter se integraron con un Backend API compartido en Azure, conservando contratos comunes para el acceso a la cuenta y las funciones del dominio. La documentación con Swagger y OpenAPI, junto con la automatización del despliegue mediante GitHub Actions, permitió relacionar los servicios implementados con su configuración de publicación y sus pruebas. La Landing Page complementó la solución como medio de presentación de EcoMind.
 
-Con el despliegue de la Landing Page y el Backend publicado con su documentación en Swagger, el equipo cumplió con los requisitos para el TB1, gracias a ello, ahora los usuarios pueden conocer la propuesta de EcoMind desde un sitio público.
+El Sprint 3 amplió la aplicación Flutter para que los padres puedan organizar planes familiares, participar en retos colaborativos y conservar progreso local para su posterior sincronización. También incorporó la consulta de materiales y tutoriales, la compra de gemas y el equipamiento de cosméticos, las comunidades y sus metas, los rankings y los logros familiares. La gestión de amigos e invitaciones completó el recorrido social con búsqueda, solicitudes, consulta de perfiles y uso de códigos personales.
 
-Las pantallas principales de la aplicación Android se diseñaron a partir de las entrevistas y las User Personas de ambos segmentos. Esto permitió priorizar los retos y las recompensas para los estudiantes y una interfaz sencilla para los padres. Gracias a la arquitectura definida con DDD, logramos separar la solución en siete Bounded Contexts. Esta organización permitió repartir el trabajo entre todos los integrantes e hizo posible que cada módulo evolucione sin afectar a los demás.
+La ejecución específica de pruebas del Sprint 3, realizada el 2 de diciembre de 2026, registró 213 pruebas aprobadas en Core, Quests, Community, Gamification y Users. Las pruebas unitarias, de contratos HTTP y de widgets aportaron evidencia sobre la persistencia, la sincronización y el comportamiento de las vistas incluidas en esa ejecución. Su alcance corresponde a los módulos documentados y debe complementarse con la revisión de los recorridos completos en dispositivos físicos.
 
-La integración de IAM en Android y Flutter permitió conservar el mismo contrato de registro, recuperación y cierre de sesión. Las pruebas comprobaron la actualización de contraseña, el rechazo de enlaces consumidos y la limpieza de la sesión local.
+La validación de Flutter con Pedro Eulogio Pablo, realizada el 1 de diciembre de 2026, permitió recoger observaciones sobre información familiar, seguimiento del progreso, eventos, ranking y tienda. El participante comprendió el propósito de EcoMind y calificó con 4 sobre 5 su probabilidad de utilizarla con su familia; también solicitó más detalle del progreso de su hijo y de los beneficios de las compras. Estos resultados aportan evidencia de utilidad percibida y orientan las siguientes mejoras, aunque una sesión no permite generalizar la aceptación a todo el segmento.
 
-La conexión de Gamification con el Backend unificó XP y ecopoints, incorporó el bono semanal y vinculó la medalla del primer reto con una finalización validada. El despliegue en Azure y su automatización en GitHub Actions permitieron publicar estos cambios después de ejecutar las pruebas de integración.
-
-Con las funciones de Users, Quests, Community, Learning y Gamification conectadas al Backend, la aplicación Android quedó completa en sus principales funcionalidades core. En paralelo, se inició la aplicación Flutter para padres con acceso a la cuenta, perfil, gestión familiar, reporte semanal, notificaciones y retos, de modo que cada segmento cuenta con una aplicación orientada a sus necesidades.
-
-Android y Flutter consumen el mismo Backend API desplegado en Azure, lo que permitió mantener contratos comunes y detectar en cada cliente los errores de conexión y los reintentos. Esta organización mostró que el trabajo por bounded contexts se puede sostener con dos aplicaciones sin duplicar las reglas del dominio.
-
-Durante el Sprint 3, Flutter amplió el recorrido de los padres con planes familiares, retos colaborativos, sincronización offline y participación en comunidades y metas. La integración de amigos e invitaciones permitió consultar perfiles, gestionar solicitudes y compartir el código personal de invitación desde la aplicación.
+El desarrollo incremental durante los tres sprints permitió conectar la planificación con la implementación, las pruebas y la validación. La actualización del Student Outcome 7 recoge los conocimientos adquiridos y aplicados por cada integrante. Al cierre del informe, se mantienen oportunidades de mejora en la visibilidad del progreso, la diferenciación de roles familiares y la información de los eventos, conforme al seguimiento de la evaluación heurística.
 
 ## Recomendaciones
 
@@ -12302,7 +12332,7 @@ También se recomienda validar las integraciones entre bounded contexts durante 
 
 Se recomienda incorporar al Roadmap del producto el seguimiento del aprendizaje de los hijos y la comunicación entre los integrantes de la familia. Se sugiere priorizar estas mejoras en el Product Backlog según el valor que los padres les asignen en las siguientes validaciones, y confirmar su alcance con los otros participantes antes de implementarlas.
 
-Se recomienda validar las funcionalidades del Sprint 2 en dispositivos físicos y con usuarios de ambos segmentos, ya que las ejecuciones registradas se realizaron en emuladores. 
+Se recomienda ampliar la validación de los recorridos finales de Android y Flutter en dispositivos físicos y con usuarios de ambos segmentos. Esta revisión debe complementar las pruebas automatizadas y las sesiones registradas, incluyendo la pérdida y recuperación de conexión, las compras, los permisos y la continuidad de la sesión.
 
 <div style="page-break-before: always;"></div>
 
@@ -12510,3 +12540,29 @@ En esta sección se presentan los principales términos técnicos, metodológico
 ## Anexo 2. Evidencia de acceso y sesión (AV2)
 
 El [registro de implementación y validación de IAM](assets/evidence/iam-account-access/README.md) relaciona HU-058 y HU-059 con sus contratos, commits y pruebas. La [integración de Android y Flutter con Azure](assets/evidence/iam-account-access/azure-clients-2026-11-12.md) reúne las verificaciones de recuperación, términos y sesión en emuladores.
+
+<div style="page-break-before: always;"></div>
+
+## Anexo 3. Evidencias de implementación y pruebas de Flutter — Sprint 3 (TB2)
+
+Las evidencias del Sprint 3 se organizan en las siguientes secciones del informe:
+
+- [Sprint Backlog 3](#4233-sprint-backlog-3): historias de usuario, tareas, responsables y estados del trabajo realizado.
+- [Development Evidence for Sprint Review](#4234-development-evidence-for-sprint-review): referencias al código y a los cambios implementados en Flutter.
+- [Testing Suite Evidence for Sprint Review](#4235-testing-suite-evidence-for-sprint-review): pruebas por funcionalidad y resultados de la ejecución específica de 213 pruebas aprobadas del 2 de diciembre de 2026.
+- [Execution Evidence for Sprint Review](#4236-execution-evidence-for-sprint-review): capturas de los recorridos de Flutter. Las imágenes se conservan en [assets/img/figures/sprint-3](assets/img/figures/sprint-3).
+- [Services Documentation Evidence for Sprint Review](#4237-services-documentation-evidence-for-sprint-review): rutas consumidas y repositorios que integran las operaciones con el Backend API.
+- [Software Deployment Evidence for Sprint Review](#4238-software-deployment-evidence-for-sprint-review): configuración del servicio compartido en Azure y referencia a la configuración de conexión de Flutter.
+
+## Anexo 4. Video de validación de la aplicación Flutter — Sprint 3
+
+La sesión con Pedro Eulogio Pablo, realizada el 1 de diciembre de 2026 por Isabel Luisa Aponte Pablo, tiene una duración de 12:03. La grabación y su resumen se encuentran en [4.3.2. Registro de Entrevistas](#432-registro-de-entrevistas), bajo el título «Entrevista de validación Nro. 4 — Diciembre de 2026 (Sprint 3)».
+
+La validación recoge la experiencia del participante con la información familiar, el seguimiento del progreso, los eventos, el ranking y la tienda. El seguimiento de los problemas de usabilidad se presenta en [4.3.3. Evaluaciones según heurísticas](#433-evaluaciones-según-heurísticas).
+
+## Anexo 5. Videos de presentación del producto y del equipo
+
+| Video | Duración | Enlace | Descripción en el informe |
+|---|---|---|---|
+| About the Product | 02:29 | [Ver video](https://youtu.be/HaixCXpEEE0) | [Presentación y secuencia de contenido](#about-the-product). Incluye la Landing Page, Android, Flutter y el testimonio de un padre de familia. |
+| About the Team | 10:18 | [Ver video](https://youtu.be/CCD8kZNfLDo) | [Presentación y secuencia de contenido](#about-the-team). Incluye la retrospectiva del proyecto y los testimonios de los integrantes sobre sus aportes y el Student Outcome 7. |
