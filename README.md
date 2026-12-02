@@ -11768,6 +11768,7 @@ En esta sección se registran las entrevistas de validación realizadas a usuari
 | P1 | Yolanda Mota, 09/10/2026 | Octubre, Sprint 1 | Perfil, familia, comunidad, ranking y tienda. |
 | P2 | Victoria Margarita Espino, 10/10/2026 | Octubre, Sprint 1 | Progreso, eventos, ranking y navegación. |
 | P3 | Victoria Margarita Espino, 13/11/2026 | Noviembre, Sprint 2 | Exploración del contenido de la aplicación. |
+| P4 | Pedro Eulogio Pablo, 01/12/2026 | Diciembre, Sprint 3 | Validación en Flutter: información familiar, seguimiento del progreso, eventos, ranking y tienda. |
 | N1 | Pablo Astocondor, 10/10/2026 | Octubre, Sprint 1 | Retos, perfil, progreso, ranking y avatar. |
 | N2 | Pablo Astocondor, 13/11/2026 | Noviembre, Sprint 2 | Tienda, avatar, perfil, invitación a desafío, compromiso, ranking y formulario de eventos. |
 
