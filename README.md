@@ -10974,6 +10974,26 @@ En Gamification, Android consulta rankings, puntos, rachas, medallas e historial
 </table>
 </div>
 
+**Medición de rendimiento en Android**
+
+Se realizó una evaluación exploratoria de EcoMind en un dispositivo físico Xiaomi 25062RN2DL con Android 15 (API 35). La aplicación se ejecutó en una compilación depurable y se utilizó Android Studio Profiler para observar la memoria y los fotogramas durante la navegación por las pantallas principales. Los tiempos de carga se estimaron visualmente y el consumo de batería se registró durante una sesión sin el dispositivo conectado al cargador.
+
+| Aspecto evaluado | Condiciones y procedimiento | Resultado |
+|---|---|---|
+| Tiempo de navegación | Se recorrieron las pantallas de inicio, retos, perfil y tienda. | La primera carga se estimó entre 1 y 1,5 segundos. Al volver a pantallas ya cargadas, la navegación se percibió inmediata, excepto en progreso, donde se observó una espera aproximada de 1 segundo. Son estimaciones visuales, no mediciones con cronómetro. |
+| Memoria | Android Studio Profiler, durante el recorrido en el dispositivo indicado. | En el punto seleccionado de la captura, a los 42,664 segundos, se observaron 229,4 MB. |
+| Fluidez | System Trace de Android Studio Profiler durante una captura de 32,48 segundos. | Se registraron 359 fotogramas; 199 fueron clasificados como *janky frames* (55,43 %). La captura evidenció retrasos durante el recorrido. |
+| Batería | Sesión de uso de EcoMind entre las 17:13 y las 17:24, con el Xiaomi desconectado del cargador. | El indicador pasó de 90 % a 89 %, una disminución de 1 punto porcentual. Es el consumo total observado en el dispositivo durante la sesión y no se atribuye exclusivamente a EcoMind. |
+
+Los resultados corresponden al dispositivo, la versión y las condiciones descritas. La compilación depurable y el uso del Profiler pueden influir en las mediciones. Por ello, los tiempos de navegación y el dato de batería se presentan como observaciones de esta sesión y no como resultados generalizables a otros dispositivos.
+
+**Figura 203**
+
+*Captura de Android Studio Profiler utilizada para observar la fluidez y la memoria.*
+
+![Evidencia de rendimiento de EcoMind Android](assets/img/figures/sprint-2/evidencia_rendimiento.jpeg)
+
+
 #### 4.2.2.7. Services Documentation Evidence for Sprint Review
 
 Durante el Sprint 2 se consolidó la documentación de los Web Services del Backend API de EcoMind mediante OpenAPI y Swagger UI, organizada por bounded context. Se amplió la relación de servicios presentada en el Sprint 1 con operaciones de autenticación y recuperación de cuentas, gestión de usuarios y familias, retos, comunidades, eventos y chat, gamificación, monetización, aprendizaje y notificaciones.
@@ -11153,7 +11173,7 @@ Los endpoints protegidos reciben `Authorization: Bearer <token>`. Son públicos 
 
 El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta la creación de una comunidad y evento dentro de ella. Para ello vamos a utilizar endpoints dentro de dos bounded context: Iam y Community.
 
-**Figura 203**
+**Figura 204**
 
 *Documentación de los endpoints de Iam en Swagger UI*
 
@@ -11163,7 +11183,7 @@ El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta 
 
 *Nota. Captura de Swagger UI.*
 
-**Figura 204**
+**Figura 205**
 
 *Body Sign Up POST endpoint*
 
@@ -11173,7 +11193,7 @@ El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta 
 
 *Nota. Captura de Swagger UI.*
 
-**Figura 205**
+**Figura 206**
 
 *Response Sign Up POST endpoint*
 
@@ -11183,7 +11203,7 @@ El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta 
 
 *Nota. Captura de Swagger UI.*
 
-**Figura 206**
+**Figura 207**
 
 *Body Verify Email POST endpoint*
 
@@ -11193,7 +11213,7 @@ El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta 
 
 *Nota. Captura de Swagger UI.*
 
-**Figura 207**
+**Figura 208**
 
 *Response Verify Email POST endpoint*
 
@@ -11203,7 +11223,7 @@ El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta 
 
 *Nota. Captura de Swagger UI.*
 
-**Figura 208**
+**Figura 209**
 
 *Body Sign In POST endpoint*
 
@@ -11213,7 +11233,7 @@ El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta 
 
 *Nota. Captura de Swagger UI.*
 
-**Figura 209**
+**Figura 210**
 
 *Response Sign In POST endpoint*
 
@@ -11223,7 +11243,7 @@ El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta 
 
 *Nota. Captura de Swagger UI.*
 
-**Figura 210**
+**Figura 211**
 
 *Documentación de los endpoints de Community en Swagger UI*
 
@@ -11235,7 +11255,7 @@ El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta 
 
 *Nota: Tras hacer sign in hay que usar el token brindado*
 
-**Figura 211**
+**Figura 212**
 
 *Body Topic Community POST endpoint*
 
@@ -11245,7 +11265,7 @@ El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta 
 
 *Nota. Captura de Swagger UI.*
 
-**Figura 212**
+**Figura 213**
 
 *Response Topic Community POST endpoint*
 
@@ -11255,7 +11275,7 @@ El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta 
 
 *Nota. Captura de Swagger UI.*
 
-**Figura 213**
+**Figura 214**
 
 *Body Event POST endpoint*
 
@@ -11265,7 +11285,7 @@ El siguiente flujo de ejecución muestra desde la creación de una cuenta hasta 
 
 *Nota. Captura de Swagger UI.*
 
-**Figura 214**
+**Figura 215**
 
 *Response Event POST endpoint*
 
@@ -11292,7 +11312,7 @@ El backend se desplegó en Azure Container Apps con PostgreSQL privado. GitHub A
 | Azure Communication Services Email | Correos de verificación y recuperación de contraseña. |
 | Log Analytics | Registros de ejecución del backend. |
 
-**Figura 215**
+**Figura 216**
 
 *Pruebas y despliegue del Backend API: ejecución 43382634408, revisión 38939f5, 13 de noviembre de 2026.*
 
@@ -11300,31 +11320,31 @@ El backend se desplegó en Azure Container Apps con PostgreSQL privado. GitHub A
 
 Configuración registrada en el portal de Azure el 13 de noviembre de 2026.
 
-**Figura 216**
+**Figura 217**
 
 *Recursos de EcoMind en Azure.*
 
 ![Recursos de EcoMind en Azure](assets/img/figures/sprint-2/resource-group.png)
 
-**Figura 217**
+**Figura 218**
 
 *Backend API desplegado en Azure Container Apps.*
 
 ![Información general de la API en Azure Container Apps](assets/img/figures/sprint-2/container-app-overview.png)
 
-**Figura 218**
+**Figura 219**
 
 *Revisión activa del Backend API, asociada a la ejecución 43382634408.*
 
 ![Revisión activa del Backend API](assets/img/figures/sprint-2/container-app-revisions.png)
 
-**Figura 219**
+**Figura 220**
 
 *Servidor PostgreSQL de EcoMind en West US 2.*
 
 ![Servidor PostgreSQL de EcoMind](assets/img/figures/sprint-2/postgresql-overview.png)
 
-**Figura 220**
+**Figura 221**
 
 *Acceso privado de PostgreSQL mediante red virtual y DNS privado.*
 
@@ -11339,9 +11359,9 @@ El backend lleva más de siete días desplegado en Azure. En la actualización m
 
 *Comprobación del backend después del despliegue en Azure.*
 
-<div align="center">
-  <img src="https://i.postimg.cc/g2sZFBpG/disponibilidad.jpg" alt="Comprobación del backend después del despliegue en Azure" width="100%">
-</div>
+**Figura 222**
+
+![Comprobación del backend después del despliegue en Azure](https://i.postimg.cc/g2sZFBpG/disponibilidad.jpg)
 
 *Nota. Resultados de la verificación ejecutada mediante GitHub Actions.*
 
@@ -11353,13 +11373,13 @@ En esta sección se muestran los aportes de cada integrante en los repositorios 
 
 **Sprint 2 - Landing page**
 
-**Figura 221**
+**Figura 223**
 
 *Contribuciones a la Landing Page durante el Sprint 2.*
 
 ![Sprint2_Contributors](assets/img/figures/LandingSprint2Contributors.png)
 
-**Figura 222**
+**Figura 224**
 
 *Actividad del repositorio de la Landing Page durante el Sprint 2.*
 
@@ -11367,13 +11387,13 @@ En esta sección se muestran los aportes de cada integrante en los repositorios 
 
 **Sprint 2 - App Android**
 
-**Figura 223**
+**Figura 225**
 
 *Contribuciones a la aplicación Android durante el Sprint 2.*
 
 ![Sprint2_Contributors](assets/img/figures/AndroidSprint2Contributors.png)
 
-**Figura 224**
+**Figura 226**
 
 *Actividad del repositorio de Android durante el Sprint 2.*
 
@@ -11382,13 +11402,13 @@ En esta sección se muestran los aportes de cada integrante en los repositorios 
 
 **Sprint 2 - App Flutter**
 
-**Figura 225**
+**Figura 227**
 
 *Contribuciones a la aplicación Flutter durante el Sprint 2.*
 
 ![Sprint2_Contributors](assets/img/figures/FlutterSprint2Contributors.png)
 
-**Figura 226**
+**Figura 228**
 
 *Actividad del repositorio de Flutter durante el Sprint 2.*
 
@@ -11396,13 +11416,13 @@ En esta sección se muestran los aportes de cada integrante en los repositorios 
 
 **Sprint 2 - Backend**
 
-**Figura 227**
+**Figura 229**
 
 *Contribuciones al Backend durante el Sprint 2.*
 
 ![Sprint2_Contributors](assets/img/figures/CollabSprint2Backend1.png)
 
-**Figura 228**
+**Figura 231**
 
 *Actividad del repositorio del Backend durante el Sprint 2.*
 
@@ -11662,9 +11682,7 @@ Implementar animaciones, barras de progreso o indicadores visuales que muestren 
 
 Los eventos mostrados en la sección de comunidad presentan información resumida, lo que dificulta conocer todos los detalles relevantes antes de participar. El usuario debe inferir información o explorar más de lo necesario para comprender completamente cada evento.
 
-**Seguimiento:** El commit [0fdaee6](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Android/commit/0fdaee6), del 12/11/2026, incorporó imágenes y aforo en las tarjetas de eventos, ampliando la información disponible para los usuarios. Esta mejora está incluida en Android `v2.0.0`.
-
-**Figura 230**
+**Figura 232**
 
 *Información disponible sobre eventos comunitarios.*
 
@@ -11674,20 +11692,27 @@ Los eventos mostrados en la sección de comunidad presentan información resumid
 
 Incorporar una pantalla de detalle accesible al seleccionar cada evento, donde se muestre información ampliada como descripción, objetivos, ubicación, fecha y requisitos de participación.
 
+**Seguimiento:**
+
+El commit [0fdaee6](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Android/commit/0fdaee6), del 12/11/2026, incorporó imágenes y aforo en las tarjetas de eventos. La mejora está incluida en Android `v2.0.0`.
+
+**Figura 233**
+
+*Tarjetas de eventos comunitarios con imágenes y aforo.*
+
+![Eventos_comunitarios](assets/img/figures/sprint-2/DespliegueCom.jpg)
+
 
 **PROBLEMA #3: Los retos se presentan como cuestionarios y no comunican claramente la dinámica de un desafío**
 
 **Severidad:** 2 <br>
 **Heurística violada:** Usabilidad - Correspondencia entre el sistema y el mundo real
 
-**Seguimiento:** En el Sprint 2 se incorporó el minijuego “Recoge residuos” mediante el commit [ee75120](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Android/commit/ee751208fd657a03a996e21b9cb888b7891373b4), del 11/11/2026, incluido en Android `v2.0.0`. Esta actividad presenta instrucciones, un puntaje objetivo y un tiempo límite, ofreciendo una dinámica de desafío distinta de los cuestionarios.
-
-
 **Problema:**
 
 Las actividades disponibles dentro de la aplicación se presentan principalmente como formularios o cuestionarios, sin comunicar con suficiente claridad qué acción debe realizar el usuario para cumplir el reto. Esta presentación dificulta relacionar la actividad con un desafío ambiental concreto y comprender su objetivo, más allá de responder preguntas.
 
-**Figura 231**
+**Figura 234**
 
 *Presentación de las actividades y retos.*
 
@@ -11696,6 +11721,16 @@ Las actividades disponibles dentro de la aplicación se presentan principalmente
 **Recomendación:**
 
 Presentar cada reto con un objetivo ambiental concreto, instrucciones en lenguaje familiar y pasos que indiquen qué acción debe realizar el usuario y cómo completar la actividad. Complementar estas indicaciones con ejemplos o ilustraciones que relacionen el reto con situaciones cotidianas, diferenciando las preguntas de conocimiento de las acciones prácticas.
+
+**Seguimiento:**
+
+En el Sprint 2 se incorporó el minijuego «Recoge residuos» mediante el commit [ee75120](https://github.com/upc-pre-202620-13980-greenminds/EcoMind_Android/commit/ee751208fd657a03a996e21b9cb888b7891373b4), del 11/11/2026, incluido en Android `v2.0.0`. El minijuego presenta instrucciones, un puntaje objetivo y un límite de tiempo, e introduce una dinámica de desafío basada en la acción.
+
+**Figura 235**
+
+*Minijuego «Recoge residuos».*
+
+![Minijuego_Recoge_residuos](assets/img/figures/sprint-2/Minijuegos.jpeg)
 
 
 **PROBLEMA #4: Las tarjetas de miembros de familia no permiten diferenciar roles visualmente**
@@ -11707,7 +11742,7 @@ Presentar cada reto con un objetivo ambiental concreto, instrucciones en lenguaj
 
 En la sección de familia, las tarjetas de los miembros se presentan con un diseño visual idéntico en cuanto a color, tamaño y estructura. Aunque incluyen una etiqueta de rol, el usuario debe leer cada tarjeta para distinguir a los padres de los hijos, lo que dificulta reconocer rápidamente los roles al revisar el grupo familiar.
 
-**Figura 232**
+**Figura 236**
 
 *Tarjetas de integrantes de la familia.*
 
@@ -11726,7 +11761,27 @@ Incorporar un distintivo visual consistente para cada rol familiar, como un íco
 
 Durante la primera entrevista de validación, la apariencia del avatar en el perfil no reflejaba los accesorios que se indicaban como equipados. Esta diferencia impide al usuario comprobar visualmente cuál es el estado actual de su avatar. La evaluación considera la visualización del perfil, sin revisar el proceso de equipamiento de accesorios.
 
-**Figura 233**
+**Figura 237**
+
+*Visualización del avatar en el perfil.*
+
+![Problema_5](assets/img/figures/problema5.png)
+
+**Recomendación:**
+
+Mostrar en el perfil una representación coherente con la apariencia actual del avatar. Mientras la visualización de accesorios no esté disponible, incluir una indicación clara de esa limitación para evitar que el usuario interprete la falta de cambios como un error o como la pérdida de su selección.
+
+
+**PROBLEMA #5: El perfil no permite distinguir claramente la apariencia actual del avatar**
+
+**Severidad:** 1 <br>
+**Heurística violada:** Usabilidad - Visibilidad del estado del sistema
+
+**Problema:**
+
+Durante la primera entrevista de validación, la apariencia del avatar en el perfil no reflejaba los accesorios que se indicaban como equipados. Esta diferencia impide al usuario comprobar visualmente cuál es el estado actual de su avatar. La evaluación considera la visualización del perfil, sin revisar el proceso de equipamiento de accesorios.
+
+**Figura 238**
 
 *Visualización del avatar en el perfil.*
 
